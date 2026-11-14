@@ -24,7 +24,7 @@ This page covers how Copus decides what to take on, what it hands back, and how 
 
 ## How it works
 
-Every 15 minutes, Copus reads what changed in your Gmail and decides which threads ask something of you. For each thread that does, Copus creates a task, does the work, and puts the result on the Home page. You review the result, ask for changes, and decide what happens next. Copus also reads your Google Calendar every hour and every morning, to prepare you for meetings and to start the work a meeting needs from you.
+Every 15 minutes, Copus reads what changed in your Gmail and Slack and decides which email threads and Slack conversations ask something of you. For each one that does, Copus creates a task, does the work, and puts the result on the Home page. You review the result, ask for changes, and decide what happens next. Copus also reads your Google Calendar every hour and every morning, to prepare you for meetings and to start the work a meeting needs from you.
 
 For example, when a colleague emails to ask for a comparison of two vendors by Friday, Copus might:
 
@@ -36,26 +36,27 @@ For example, when a colleague emails to ask for a comparison of two vendors by F
 
 You read the analysis, ask for a change with **Refine** if something is off, and select **Done** when you finish with it.
 
-Copus follows the same steps for every other kind of result: a document someone requests from you, a reply that needs thought, a proposed calendar event, or a set of choices when a decision is yours to make.
+Copus follows the same steps for every other kind of result: a document someone requests from you, a reply that needs thought, a Slack message to post, a proposed calendar event, or a set of choices when a decision is yours to make.
 
-Before its first task, Copus builds your People list from your sent mail. While Copus works on its first tasks, it writes a guide to how you write. Every week, Copus updates both from what you do with its results.
+Before its first task, Copus builds your People list from your sent mail and your own Slack messages. While Copus works on its first tasks, it writes a guide to how you write in each. Every week, Copus updates both from what you do with its results.
 
 ## Apps Copus works from
 
-Copus finds work in Gmail and Google Calendar. Google Drive and your other connected apps give Copus context while it works.
+Copus finds work in Gmail, Slack, and Google Calendar. Google Drive and your other connected apps give Copus context while it works.
 
 | App | What Copus does with it |
 |---|---|
 | Gmail | Reads every thread that changes, except mail Gmail files under Promotions, Social, or Forums, and starts or suggests a task when a thread asks something of you |
+| Slack | Reads new messages in your DMs and group DMs, threads you started or replied in, and the channels Copus reads, plus any message that tags you. Starts or suggests a task when a conversation asks something of you. Leaves out other channels, and messages from bots unless they tag you |
 | Google Calendar | Reads your upcoming meetings, writes prep for the ones that need it, and suggests the work a meeting needs from you. Shows your meetings in the **Coming up** box on the Home page, each with the prep document Copus wrote for it, if any. Also checks each proposed event for clashes |
 | Google Drive | Gives Copus access to your files while it works on a task |
 
-A plugin you add in **Settings** > **Integrations** can also bring a mailbox or a calendar, such as a company's Outlook. Turn on **Email for Home** or **Calendar for Home** on the plugin's app, and Copus finds work there too, as long as that mailbox or calendar is also on under **Sources** on the **What Copus handles** page. Each one is on there until you turn it off. While it's off, the plugin's panel says "Copus doesn't check it on its own."
+A plugin you add in **Settings** > **Integrations** can also bring a mailbox, a chat, or a calendar, such as a company's Outlook. Turn on **Email for Home**, **Messages for Home**, or **Calendar for Home** on the plugin's app, and Copus finds work there too, as long as that source is also on under **Sources** on the **What Copus handles** page. Each one is on there until you turn it off. While it's off, the plugin's panel says "Copus doesn't check it on its own."
 
 ## Requirements
 
 - You're signed in to an [AI provider](/concepts/ai-providers).
-- Google is connected.
+- Google is connected, or Slack with **Messages for Home** on. Meetings need Google.
 - Copus is open, and your Mac is awake.
 
 ## Connect your apps
@@ -69,6 +70,8 @@ Both open the same panel. Tick the agreement box, select **Connect**, and leave 
 
 If you skip Google during setup, you can connect it later from either place.
 
+To have Copus work from Slack, connect Slack on its card in **Settings** > **Integrations**. See [Integrations](/connections/integrations#connect-slack). Connecting Slack turns on **Messages for Home** on the Slack card, which lets Copus read Slack for Home.
+
 ### What Copus reads first
 
 When you first connect Google, Copus reads your mailbox once to learn about you:
@@ -76,24 +79,28 @@ When you first connect Google, Copus reads your mailbox once to learn about you:
 1. Copus reads your recent sent mail and builds your People list. The people you write to most, and most recently, rank highest.
 2. Copus reads your recent threads with the people at the top of your People list, and creates its first tasks from them. At the same time, Copus writes a guide to how you write and saves facts about you to your [memory](/context/memory).
 
+When **Messages for Home** turns on for Slack, Copus reads Slack once in the same way. It lists your channels, DMs, and group DMs, and reads up to 1,000 of your own messages from the last 90 days to rank your people and channels. Then it writes a guide to how you write in Slack, and creates its first tasks from the last 14 days of your DMs with people at the top of your People list, your threads, and messages that tag you.
+
 To see and edit what Copus learned, see [What Copus learns about you](/context/what-copus-learns).
 
 ## What Copus takes on
 
-Copus creates a task when a thread asks for thought or effort from you:
+Copus creates a task when an email thread or a Slack conversation asks for thought or effort from you:
 
 - A reply that needs thought, such as a decision you have to answer with care
 - A document, analysis, comparison, or research someone requests
 - A conversation where you're waiting on someone, or someone is waiting on you
 - A question only you can answer, such as a yes or no, a date, or a preference
 
-Copus skips mail that needs no work from you, such as a reply you'd write in seconds.
+Copus skips messages that need no work from you, such as a reply you'd write in seconds.
 
-Copus starts small, clear tasks right away. When a task is large or its scope is unclear, Copus suggests the task as an idea instead. Copus starts the idea when you select **Do it**, or when new mail on the idea's thread changes the work. Copus also suggests work nobody asked for, such as a summary of where a project stands, but only from conversations with the people at the top of your People list. That kind of work always arrives as an idea.
+Copus starts small, clear tasks right away. When a task is large or its scope is unclear, Copus suggests the task as an idea instead. Copus starts the idea when you select **Do it**, or when a new message on the idea's thread changes the work. Copus also suggests work nobody asked for, such as a summary of where a project stands, but only from conversations with the people at the top of your People list. That kind of work always arrives as an idea.
 
-Once a day, Copus looks for Gmail threads where nobody has replied for three days or more. When someone is waiting on you, Copus starts the reply or suggests it. When you're waiting on someone, Copus usually suggests a short follow-up for you to send. Copus leaves a quiet thread alone when the silence has a reason, such as a settled matter.
+Once a day, Copus looks back over the last 7 days for conversations that went quiet: email threads with no reply for three days or more, and Slack and other chat conversations with none for a day or more. When someone is waiting on you, Copus starts the reply or suggests it. When you're waiting on someone, Copus usually suggests a short follow-up for you to send. Copus leaves a quiet conversation alone when the silence has a reason, such as a settled matter.
 
-While a task is open, new mail on its thread goes to that task. When the new message changes what the task needs, Copus works on the task again with the new message in front of it. New mail on the thread of a closed task starts a new task.
+While a task is open, new messages on its thread go to that task. When a new message changes what the task needs, Copus works on the task again with the message in front of it. A new message on the thread of a closed task starts a new task.
+
+One task can hold both an email thread and a Slack conversation. When a Slack message is about work an email started, or the other way round, Copus adds the message to that open task.
 
 ### Meetings
 
@@ -112,6 +119,7 @@ When Copus finishes a task, the task on the Home page holds what Copus produced.
 | Result | What Copus hands you |
 |---|---|
 | Email draft | A reply to the thread in your writing style, with the recipients and subject filled in. Select **Send** to send it, or **Save as draft** to keep it in your Gmail drafts. |
+| Slack message | A message in your Slack writing style, shown as Slack will show it: a DM, a channel post, or a reply in a thread, with anyone it tags. Edit the words in its message box, then select **Send** to post it. A reply in a thread, or in a DM Copus read, shows the messages that came after the draft. Select **Redraft** to have Copus write it again from the conversation as it is now. If a new reply arrives that the card doesn't show yet, Copus asks before it posts. |
 | Analysis | A written answer to the request in the thread, with charts. When the thread needs a response, Copus adds a reply for you to send. |
 | Summary | Written findings, such as a synthesis, research or an overview of where something stands. When the thread needs a response, Copus adds a reply for you to send. |
 | Meeting prep | A prep document for an upcoming meeting. Copus shows the document next to the meeting in the **Coming up** box on the Home page. |
@@ -148,10 +156,11 @@ Copus closes a task you leave alone for 7 days, counted from when Copus suggeste
 Copus records what you do with each result: send it unchanged, edit it before sending, refine it, dismiss it, or decline it. Once a week, Copus reviews the week and updates:
 
 - **Your memory**, with facts about you and your work
-- **Your writing guide**, where your edits show a habit the guide doesn't describe yet
+- **Your writing guides**, where your edits show a habit a guide doesn't describe yet
 - **Your People list**, with notes on the people in that week's tasks
+- **Your channels**, with what each Slack channel is for and notes on it
 
-Copus saves a fact when it sees a pattern across your tasks. You find your writing guide on the **How you write** tab of the **About you** page, next to the **People** and **Memory** tabs. To review or edit what Copus saved, see [What Copus learns about you](/context/what-copus-learns).
+Copus saves a fact when it sees a pattern across your tasks. You find your writing guides on the **How you write** tab of the **About you** page, next to the **People**, **Channels**, and **Memory** tabs. To review or edit what Copus saved, see [What Copus learns about you](/context/what-copus-learns).
 
 The weekly review can also suggest up to four changes to the work Copus takes on, each asked as a yes-or-no question on the **Copus is learning** card on the Home page. Select **Yes** and Copus saves the change as a fact under **Proactive help**, which Copus reads only when it decides what work to start on its own. Select **No** and the review won't ask it again.
 
@@ -169,35 +178,36 @@ When Copus takes on work you'd rather it left alone, or skips work you want, cor
 
 | Schedule | What Copus does |
 |---|---|
-| Every 15 minutes | Reads what changed in each mailbox Copus checks since the last check |
+| Every 15 minutes | Reads what changed in each mailbox and chat Copus checks since the last check, in one run |
 | Every hour | Looks at your meetings in the next two hours, and writes prep for the ones that need it. At 8 PM, also looks at tomorrow's meetings before 10 AM |
-| Daily, at 8 AM | Looks at quiet threads in each mailbox Copus checks, and starts or suggests replies and follow-ups. Looks at your meetings in the next seven days, and suggests the work they need from you |
-| Weekly | Reviews the week's results and updates your memory, writing guide, and People list |
+| Daily, at 8 AM | Looks at quiet conversations in each mailbox and chat Copus checks, and starts or suggests replies and follow-ups. Looks at your meetings in the next seven days, and suggests the work they need from you |
+| Weekly | Reviews the week's results and updates your memory, writing guides, People list, and channel notes |
 
-On **What Copus handles**, the hourly look is **Meeting prep** and the morning look at meetings is **Work ahead**. To run the email check, the follow-up check, **Meeting prep**, or **Work ahead** straight away, select **Check now** under it there. To stop every check except the weekly review for a while, select **Pause checking** on the Home page. See [Stop Copus from starting tasks](#stop-copus-from-starting-tasks).
+On **What Copus handles**, the 15-minute check is **Mail and chat check**, the daily look at quiet conversations is **Follow-up check**, the hourly look is **Meeting prep**, and the morning look at meetings is **Work ahead**. To run any of these four straight away, select **Check now** under it there. To stop every check except the weekly review for a while, select **Pause checking** on the Home page. See [Stop Copus from starting tasks](#stop-copus-from-starting-tasks).
 
 ## Stop Copus from starting tasks
 
-To stop Copus from starting tasks for a while, select **Pause checking** on the Home page or on **What Copus handles**. On Home it sits next to the line that says when Copus last checked your mail, such as **Checked 5m ago**. While Copus is paused, it stops the 15-minute mail check, the daily look at quiet threads, the hourly and morning looks at your meetings, and its first read of your mailbox if that read hasn't finished. The line then reads **Checking paused**. Tasks you start, your scheduled tasks and digests, the **Coming up** box, and the weekly review keep running. Select **Resume** on Home, or **Resume checking** on **What Copus handles**, to start again. Copus checks your mail as soon as you resume.
+To stop Copus from starting tasks for a while, select **Pause checking** on the Home page or on **What Copus handles**. On Home it sits next to the line that says when Copus last checked your mail, such as **Checked 5m ago**. While Copus is paused, it stops the 15-minute check of your mail and Slack, the daily look at quiet conversations, the hourly and morning looks at your meetings, and its first read of your mailbox or Slack if that read hasn't finished. The line then reads **Checking paused**. Tasks you start, your scheduled tasks and digests, the **Coming up** box, and the weekly review keep running. Select **Resume** on Home, or **Resume checking** on **What Copus handles**, to start again. Copus checks your mail as soon as you resume.
 
-To stop Copus from finding work in one mailbox or calendar, turn that source off under **Sources** on **What Copus handles**. Copus then skips it in the email check, the follow-up check, **Meeting prep**, and **Work ahead**, and the tasks those checks start can't reach it, even when you refine one. When one plugin brings both a mailbox and a calendar, such as Outlook, those tasks keep that plugin's app while either one is on. Your own conversations, **Prep this meeting**, **Coming up**, and the buttons on a result (such as **Send** or **Create event**) still use the source. The tasks Copus already made from the source stay on the Home page. When you turn a mailbox back on, the 15-minute check reads only mail that arrives from then on. The daily follow-up check still looks back over the last 7 days for quiet threads, including ones from while the mailbox was off. With every mailbox off, the Home page reads **Not checking mail**, with **Customize** beside it.
+To stop Copus from finding work in one mailbox, chat, or calendar, turn that source off under **Sources** on **What Copus handles**. Copus then skips it in the mail and chat check, the follow-up check, **Meeting prep**, and **Work ahead**, and the tasks those checks start can't reach it, even when you refine one. When one plugin brings more than one source, such as Outlook's mailbox and calendar, those tasks keep that plugin's app while any one of them is on. Your own conversations, **Prep this meeting**, **Coming up**, and the buttons on a result (such as **Send** or **Create event**) still use the source. The tasks Copus already made from the source stay on the Home page. When you turn a mailbox or Slack back on, the 15-minute check reads only what arrives from then on. The daily follow-up check still looks back over the last 7 days for quiet conversations, including ones from while the source was off. With every mailbox and chat off, the Home page reads **Not checking mail**, with **Customize** beside it.
 
-To take Google out of Copus entirely, open the **Google** card in **Settings** > **Integrations** and select **Disconnect**. Copus then can't use Gmail, Google Calendar, or Google Drive in tasks you start either.
+To take Google out of Copus entirely, open the **Google** card in **Settings** > **Integrations** and select **Disconnect**. Copus then can't use Gmail, Google Calendar, or Google Drive in tasks you start either. To stop Copus reading Slack in the background and keep Slack for tasks you start, turn off **Messages for Home** on the **Slack** card.
 
 ## Limitations
 
-- **Copus finds work only in your mail and calendar.** That means Gmail and Google Calendar, and a plugin's mailbox or calendar you turned on for Home, each while it's on under **Sources**. Google Drive and your other connected apps support the tasks Copus starts.
+- **Copus finds work only in your mail, chat, and calendar.** That means Gmail, Slack, and Google Calendar, and a plugin's mailbox, chat, or calendar you turned on for Home, each while it's on under **Sources**. Google Drive and your other connected apps support the tasks Copus starts.
 - **Copus skips three Gmail tabs.** Mail that Gmail files under Promotions, Social, or Forums never becomes a task, including mailing-list mail that lands in Forums.
-- **Copus works only while it's open.** Checks run only while Copus is open and your Mac is awake. When you open Copus after a missed check, Copus runs that check once. If a mailbox's sign-in ends, Copus stops checking that mailbox, and the Home page shows a warning naming it, with **Sign in**. Copus checks the mailbox again once you sign in. See [Troubleshooting](/reference/troubleshooting#when-background-work-stalls).
+- **Copus reads only some Slack channels.** It reads a channel's new posts only when the channel's importance is 4 or 5, and only channels you're in. See [Channels](/context/what-copus-learns#review-and-edit-your-channels).
+- **Copus works only while it's open.** Checks run only while Copus is open and your Mac is awake. When you open Copus after a missed check, Copus runs that check once. If the sign-in of a mailbox or of Slack ends, Copus stops checking it, and the Home page shows a warning naming it, with **Sign in**. Copus checks it again once you sign in. See [Troubleshooting](/reference/troubleshooting#when-background-work-stalls).
 - **Copus can misjudge a thread.** Copus sometimes takes on a thread you'd ignore, or misses a thread you want handled. The weekly review reads every task you dismiss or decline.
-- **Copus changes nothing in your connected apps on its own.** While Copus works on a task by itself, it only reads your apps. You send every email, create every event, and make every other Google change yourself, with the button on the task, such as **Send**, **Save as draft**, or **Create event**. After you select **Do it**, **Refine**, or **Check in**, or type a message in the task, Copus works as it does on **Autopilot**: it makes ordinary changes, such as editing a Drive file, and asks before it sends, posts, deletes, or shares something.
-- **Copus writes only to people it knows.** A reply can go only to someone on a thread Copus read, or to someone in your People list.
-- **Your mail and meetings go to your AI provider.** To decide what needs work and to do it, Copus sends mail and meetings to your AI provider. The first read sends up to 60 of your most recent sent emails, and up to 40 threads from the last 14 days with the people at the top of your People list. Each 15-minute check sends every changed thread outside the Promotions, Social, and Forums tabs in full, with Copus's notes on the people in it, and contacts your provider only when a thread has changed. The daily check sends the quiet threads it looks at. The hourly and morning looks at your calendar send each meeting's title, time, organizer, guests with Copus's notes on them, and up to 1,500 characters of its description, along with what Copus finds about it in your mail, files, chats, and notes. The hourly look sends a meeting once, and the morning look sends it again only when it changes. The email check, the follow-up check, the morning look at meetings, and each task on the Home page may also send what they find in your conversations, projects, and tasks in Copus. See [Your data stays local](/control/your-data-stays-local).
+- **Copus changes nothing in your connected apps on its own.** While Copus works on a task by itself, it only reads your apps. You send every email and Slack message, create every event, and make every other Google change yourself, with the button on the task, such as **Send**, **Save as draft**, or **Create event**. After you select **Do it**, **Refine**, or **Check in**, or type a message in the task, Copus works as it does on **Autopilot**: it makes ordinary changes, such as editing a Drive file, and asks before it sends, posts, deletes, or shares something.
+- **Copus writes only to people it knows.** A reply can go only to someone, or a Slack channel, in a conversation Copus read, or to someone in your People list.
+- **Your mail, Slack messages, and meetings go to your AI provider.** To decide what needs work and to do it, Copus sends mail, Slack messages, and meetings to your AI provider. The first read of Gmail sends up to 60 of your most recent sent emails, and up to 40 threads from the last 14 days with the people at the top of your People list. The first read of Slack sends up to 300 of your own Slack messages, and up to 40 conversations from the last 14 days. Each 15-minute check sends every changed thread outside the Promotions, Social, and Forums tabs in full, and each Slack conversation it keeps with its new messages and some earlier ones, with Copus's notes on the people in each. It contacts your provider only when something has changed. The daily check sends the quiet conversations it looks at. The hourly and morning looks at your calendar send each meeting's title, time, organizer, guests with Copus's notes on them, and up to 1,500 characters of its description, along with what Copus finds about it in your mail, files, chats, and notes. The hourly look sends a meeting once, and the morning look sends it again only when it changes. The **Mail and chat check**, the **Follow-up check**, the morning look at meetings, and each task on the Home page may also send what they find in your conversations, projects, and tasks in Copus. See [Your data stays local](/control/your-data-stays-local).
 
 ## Related
 
 - [How Copus works](/concepts/how-copus-works): how a task you start runs, from your message to the finished result
-- [What Copus learns about you](/context/what-copus-learns): the People list, writing guide, and facts Copus builds from your mail
+- [What Copus learns about you](/context/what-copus-learns): the People list, channels, writing guides, and facts Copus builds from your mail and Slack
 - [Notifications](/working/notifications): which alerts reach you, and when
 - [Scheduled tasks](/autonomous/autonomous-tasks): tasks that run on a timetable you set
 - [Approvals and permissions](/control/approvals-and-permissions): what Copus asks before it acts in tasks you start

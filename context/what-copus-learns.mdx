@@ -1,19 +1,20 @@
 ---
 title: "What Copus learns about you"
 sidebarTitle: "What Copus learns"
-description: "Copus builds a People list, a guide to how you write, and facts about your work from your mail, your conversations, and what you do with its results. See what Copus keeps, edit it, and control what it learns."
+description: "Copus builds a People list, a list of your Slack channels, guides to how you write, and facts about your work from your mail, Slack, your conversations, and what you do with its results. See what Copus keeps, edit it, and control what it learns."
 ---
 
-Copus builds a People list, a guide to how you write, and a set of facts about your work. Copus learns from your mail when you connect Google, from your conversations with Copus, and from what you do with the work Copus starts for you. You review and edit what Copus keeps on the **About you** page in the sidebar.
+Copus builds a People list, a ranked list of your Slack channels, guides to how you write, and a set of facts about your work. Copus learns from your mail when you connect Google, from Slack when you connect it, from your conversations with Copus, and from what you do with the work Copus starts for you. You review and edit what Copus keeps on the **About you** page in the sidebar.
 
 This page covers how Copus learns about you and how you review what Copus keeps. For how Copus uses your memory, see [Memory](/context/memory).
 
 - [See what Copus learns](#what-copus-learns) and where each part comes from
-- [See when Copus learns](#when-copus-learns), from the first read of your mail to the weekly review
+- [See when Copus learns](#when-copus-learns), from the first read of your mail and Slack to the weekly review
 - [Review and edit your People list](#review-and-edit-your-people-list)
+- [Review and edit your channels](#review-and-edit-your-channels), and choose which ones Copus reads
 - [Review and edit your writing guide](#review-and-edit-your-writing-guide)
 - [See the facts Copus saves about you](#see-the-facts-copus-saves-about-you)
-- [Stop Copus from learning from your mail](#stop-copus-from-learning-from-your-mail)
+- [Stop Copus from learning from your mail or Slack](#stop-copus-from-learning-from-your-mail-or-slack)
 - [Limitations](#limitations)
 
 ## What Copus learns
@@ -22,18 +23,21 @@ Each kind of knowledge has its own tab on the **About you** page.
 
 | Tab | What Copus keeps |
 |---|---|
-| **People** | Each person you exchange mail with, ranked by how much and how recently you write to them. For the people at the top of the list, Copus writes notes on who they are, what you discuss, and how each of you writes to the other. |
-| **How you write** | A guide to your writing: how formal you are with different people, how you open and sign off, how long and how structured your messages are, and how you use emoji, exclamation marks, and formatting. Each point quotes mail you sent. |
+| **People** | Each person you exchange mail or Slack messages with, ranked by how much and how recently you write to them. For the people at the top of the list, Copus writes notes on who they are, what you discuss, and how each of you writes to the other. |
+| **Channels** | Each Slack channel you're in, ranked by how active you are there, with a line on what the channel is for and notes on it. The ranking decides which channels Copus reads for work. |
+| **How you write** | A guide to your writing for each app, one for Gmail and one for Slack: how formal you are with different people, how you open and sign off, how long and how structured your messages are, and how you use emoji, exclamation marks, and formatting. Each point quotes a message you sent. |
 | **Memory** | Short facts about your work and your life: what you do and where, your recurring projects and commitments, and the people and groups around you. |
 
 ## When Copus learns
 
 | When | What Copus does |
 |---|---|
-| When you connect Google | Reads your recent sent mail and builds your People list. Then writes your writing guide, saves facts about you to memory, and writes notes on the people at the top of your People list. |
-| Every 15 minutes | Adds the people in your new mail to your People list |
+| When you connect Google | Reads your recent sent mail and builds your People list. Then writes your Gmail writing guide, saves facts about you to memory, and writes notes on the people at the top of your People list. |
+| When you connect Slack | Lists your channels, DMs, and group DMs, and reads up to 1,000 of your own Slack messages from the last 90 days to rank your people and channels. Then writes your Slack writing guide from up to 300 of those messages, saves facts about you to memory, and writes notes on your top people and channels. |
+| Every 15 minutes | Adds the people in your new mail and Slack messages to your People list, and counts your Slack activity toward each channel's rank |
+| Daily | Refreshes your list of Slack channels and the Slack details of your people, and ranks your channels again |
 | During a conversation | Saves a fact to memory while it replies, when you tell Copus something worth keeping. A note in the conversation shows each save, with **Undo** and **Edit**. See [Memory](/context/memory). |
-| Weekly | Reviews that week's results and updates your writing guide, the notes on the people in that week's tasks, and your memory |
+| Weekly | Reviews that week's results and updates your writing guides, the notes on the people in that week's tasks, the notes on your channels, and your memory |
 
 In the weekly review, Copus reads which results you send unchanged, edit before sending, refine, dismiss, or decline. From that record, Copus can suggest up to four changes to the work it takes on, each as a yes-or-no question on the Home page. When you select **Yes**, Copus saves the change as a fact under **Proactive help**, and uses these facts only when it decides what work to start on its own. You see and edit them under **What Copus learned** on the **What Copus handles** page, which you open from **Customize** on the Home page. See [Work Copus starts before you ask](/working/before-you-ask#see-and-correct-what-copus-takes-on).
 
@@ -48,40 +52,56 @@ Select a person to open their details. You can edit two sections:
 
 To change either section, select the pencil icon (**Edit**), change the text, and select **Save**. Copus may revise your text in the weekly review. To see a section's earlier text, select the clock icon (**Earlier versions**). Each earlier version names who replaced the text: you or Copus.
 
-When Copus matches two entries to the same person, Copus merges them into one entry.
+When Copus matches two entries to the same person, Copus merges them into one entry. A Slack person whose Slack profile shows the email address of someone already on the list joins that person's entry. A Slack person whose profile hides their email gets an entry of their own, and the weekly review merges the two entries when it is sure they are the same person.
+
+## Review and edit your channels
+
+A channel's importance, from 1 to 5, decides whether Copus reads it. Every 15 minutes, Copus reads new posts in channels at 4 or 5. Whatever a channel's importance, Copus also reads your DMs, the threads you started or replied in, and any message that tags you.
+
+Open **About you** in the sidebar and select **Channels**. The tab lists your channels in two groups, most important first:
+
+- **Read by Copus**: the channels at 4 or 5. Select **Remove** on a channel to set it to 3, so Copus stops reading it.
+- **Other channels**: the rest. To have Copus read one of them, select **Add channel** and pick it. Copus sets it to 5.
+
+Copus sets each channel's importance from how active you are there: your posts and thread replies, the tasks that start there, and messages that tag you. Activity counts for half as much every 60 days, and a small channel ranks above a large one with the same activity. Copus ranks your active channels against each other, so only about the top 30% get 4 or 5, and never more than 20. Channels you set yourself don't count toward the 20.
+
+Select a channel to open its details. Under **Importance**, choose **Automatic**, which shows the number Copus picked, to let Copus set it, or pick a number from 5 to 1 yourself. A number you pick stays until you choose **Automatic** again, and the channel shows **Set by you**. You can also edit **What it is for** and **Notes**, the same way as a person's sections. The weekly review may revise those two sections, and never changes a channel's importance.
 
 ## Review and edit your writing guide
 
-Open **About you** in the sidebar and select **How you write**. Copus reads this guide before it drafts a reply or a message in your name.
+Open **About you** in the sidebar and select **How you write**, then choose Gmail or Slack. Copus reads the guide for an app before it drafts a reply or a message in your name there.
 
 To change a section, select the pencil icon (**Edit this section**), change the text, and select **Save**. To remove a section, delete its text and select **Save**. Copus may revise the guide in the weekly review.
 
 ## See the facts Copus saves about you
 
-Copus saves what it learns about you as facts in your memory. These facts come from your sent mail when you connect Google, from your conversations, and from the weekly review. To see these facts, open **About you** in the sidebar and select **Memory**. Facts under **Proactive help**, about the work Copus takes on by itself, sit on the **What Copus handles** page instead.
+Copus saves what it learns about you as facts in your memory. These facts come from your sent mail when you connect Google, from your Slack messages when you connect Slack, from your conversations, and from the weekly review. To see these facts, open **About you** in the sidebar and select **Memory**. Facts under **Proactive help**, about the work Copus takes on by itself, sit on the **What Copus handles** page instead.
 
 [Memory](/context/memory) covers how Copus uses your memory, and how to add, edit, and remove facts.
 
-## Stop Copus from learning from your mail
+## Stop Copus from learning from your mail or Slack
 
-To stop Copus from reading new mail for a while, select **Pause checking** on the Home page. Copus adds no one from new mail to your People list until you select **Resume**. The weekly review keeps running while Copus is paused, so Copus still learns from what you do with its results.
+To stop Copus from reading new mail and Slack messages for a while, select **Pause checking** on the Home page. Copus adds no one from new messages to your People list until you select **Resume**. The weekly review keeps running while Copus is paused, so Copus still learns from what you do with its results.
 
 To stop Copus from learning from one mailbox, such as a personal Gmail on a work laptop, turn it off under **Sources** on the **What Copus handles** page. Copus then adds no one from that mailbox to your People list. If Copus hasn't finished its first read of that mailbox, it stops the read and carries on from the same point when you turn the mailbox back on.
 
 To stop Copus from reading your mail for good, open the **Google** card in **Settings** > **Integrations** and select **Disconnect**. Copus keeps your People list, writing guide, and memory, and stops updating your People list and writing guide from Gmail. Copus also can't use Gmail, Google Calendar, or Google Drive in tasks you start.
 
-Copus keeps saving facts from your conversations after you disconnect Google. To stop Copus from keeping a particular fact, remove the fact.
+To stop Copus from learning from Slack, turn off **Messages for Home** on the **Slack** card in **Settings** > **Integrations**. Copus keeps what it already learned, and you can still use Slack in tasks you start.
+
+Copus keeps saving facts from your conversations after you disconnect Google or Slack. To stop Copus from keeping a particular fact, remove the fact.
 
 ## Limitations
 
-- **Copus learns how you write from Gmail only.** The **How you write** tab has a Slack option, and Copus leaves the Slack guide empty.
 - **You can edit only the notes on a person.** You can't delete a person, rename a person, change a person's rank, or separate two people Copus merged.
+- **Copus lists only channels you're in.** To have Copus read a channel, join it in Slack first. Copus refreshes the list once a day, and when you open the **Channels** tab if it hasn't refreshed in the last 10 minutes, so a channel you join shows up then.
+- **Copus can't see which Slack channels you muted.** Slack doesn't tell apps, so a muted channel can still rank high. Set its importance yourself.
 - **The How you write tab shows only the current guide.** Copus keeps earlier versions of your writing guide on your Mac.
-- **Copus sends what it learns to your AI provider when it uses it.** Copus stores your People list, writing guide, and memory on your Mac. Copus sends your memory with every task, a person's details with the threads that person is in, and your writing guide when Copus drafts in your name. When you connect Google, the first read of your mailbox also sends up to 60 of your most recent sent emails, and up to 40 threads from the last 14 days with the people at the top of your People list. See [Your data stays local](/control/your-data-stays-local).
+- **Copus sends what it learns to your AI provider when it uses it.** Copus stores your People list, channels, writing guides, and memory on your Mac. Copus sends your memory with every task, a person's details with the conversations that person is in, and your writing guide when Copus drafts in your name. When you connect Google, the first read of your mailbox also sends up to 60 of your most recent sent emails, and up to 40 threads from the last 14 days with the people at the top of your People list. When you connect Slack, the first read sends up to 300 of your own Slack messages, and up to 40 conversations from the last 14 days. See [Your data stays local](/control/your-data-stays-local).
 
 ## Related
 
 - [Memory](/context/memory): rules, categories, levels, and adding facts yourself
-- [Work Copus starts before you ask](/working/before-you-ask): the work Copus finds in your mail
+- [Work Copus starts before you ask](/working/before-you-ask): the work Copus finds in your mail and Slack
 - [Instructions and profile](/context/instructions-and-profile): your name, email, about-me note, and standing instructions
 - [Your data stays local](/control/your-data-stays-local): what stays on your Mac and what goes to your AI provider
