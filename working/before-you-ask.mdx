@@ -50,6 +50,8 @@ Copus finds work in Gmail and Google Calendar. Google Drive and your other conne
 | Google Calendar | Reads your upcoming meetings, writes prep for the ones that need it, and suggests the work a meeting needs from you. Shows your meetings in the **Coming up** box on the Home page, each with the prep document Copus wrote for it, if any. Also checks each proposed event for clashes |
 | Google Drive | Gives Copus access to your files while it works on a task |
 
+A plugin you add in **Settings** > **Integrations** can also bring a mailbox or a calendar, such as a company's Outlook. Turn on **Email for Home** or **Calendar for Home** on the plugin's app, and Copus finds work there too.
+
 ## Requirements
 
 - You're signed in to an [AI provider](/concepts/ai-providers).
@@ -161,7 +163,7 @@ The weekly review can also suggest up to four changes to the work Copus takes on
 
 | Schedule | What Copus does |
 |---|---|
-| Every 15 minutes | Reads what changed in Gmail since the last check |
+| Every 15 minutes | Reads what changed in Gmail, and in a plugin's mailbox you turned on for Home, since the last check |
 | Every hour | Looks at your meetings in the next two hours, and writes prep for the ones that need it. At 8 PM, also looks at tomorrow's meetings before 10 AM |
 | Daily, at 8 AM | Looks at quiet Gmail threads, and starts or suggests replies and follow-ups. Looks at your meetings in the next seven days, and suggests the work they need from you |
 | Weekly | Reviews the week's results and updates your memory, writing guide, and People list |
@@ -176,9 +178,9 @@ To stop Copus for good, open the **Google** card in **Settings** > **Integration
 
 ## Limitations
 
-- **Copus finds work in Gmail and Google Calendar only.** Google Drive and your other connected apps support the tasks Copus starts.
+- **Copus finds work only in your mail and calendar.** That means Gmail and Google Calendar, and a plugin's mailbox or calendar you turned on for Home. Google Drive and your other connected apps support the tasks Copus starts.
 - **Copus skips three Gmail tabs.** Mail that Gmail files under Promotions, Social, or Forums never becomes a task, including mailing-list mail that lands in Forums.
-- **Copus works only while it's open.** Checks run only while Copus is open and your Mac is awake. When you open Copus after a missed check, Copus runs that check once. If your Google sign-in expires, the Home page shows a message, and checks stop until you connect Google again in **Settings** > **Integrations**.
+- **Copus works only while it's open.** Checks run only while Copus is open and your Mac is awake. When you open Copus after a missed check, Copus runs that check once. If a mailbox's sign-in ends, Copus stops checking that mailbox, and the Home page shows a warning naming it, with **Sign in**. Copus checks the mailbox again once you sign in. See [Troubleshooting](/reference/troubleshooting#when-background-work-stalls).
 - **Copus can misjudge a thread.** Copus sometimes takes on a thread you'd ignore, or misses a thread you want handled. The weekly review reads every task you dismiss or decline.
 - **Copus changes nothing in your connected apps on its own.** While Copus works on a task by itself, it only reads your apps. You send every email, create every event, and make every other Google change yourself, with the button on the task, such as **Send**, **Save as draft**, or **Create event**. After you select **Do it**, **Refine**, or **Check in**, or type a message in the task, Copus works as it does on **Autopilot**: it makes ordinary changes, such as editing a Drive file, and asks before it sends, posts, deletes, or shares something.
 - **Copus writes only to people it knows.** A reply can go only to someone on a thread Copus read, or to someone in your People list.
