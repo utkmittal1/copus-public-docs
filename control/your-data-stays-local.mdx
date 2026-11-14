@@ -29,7 +29,8 @@ Copus keeps what it manages in one folder called `CopusData`, inside your home f
 | `speech/voice/` | The voice Copus speaks with in voice mode, and when it reads a digest aloud |
 | `runtime/` | The Python Copus runs scripts with, its own browser, and the logins for sites you signed in to |
 | `skills/` | Skills you added yourself |
-| `.claude/` and `.codex/` | What Claude Code and Codex write as they run, including their sign-ins |
+| `.claude/` and `.codex/` | What Claude Code (Copus) and Codex (Copus) write as they run, including their sign-ins |
+| `engines/` | One folder for each Claude Code or Codex a plugin brings, holding what it writes as it runs |
 
 For a project you pointed at a folder of your own, Copus keeps that project's files in a subfolder it creates inside your folder, and every task in the project writes inside that subfolder. See [Projects](/concepts/projects) for the layout, and [Tasks and the workspace](/concepts/sessions-and-workspace) for what a task's own folder holds.
 
@@ -57,17 +58,17 @@ For a password, API key, or access token you saved under **Secrets**, and for an
 
 Copus saves every password, API key, and access token you save under **Secrets** into your Mac's own keychain, and passes the value only to the one command that needs it. If the keychain refuses a value, Copus fails the save and keeps no plain-text copy. Copus stores the credential behind every integration you connect the same way. See [Secrets](/connections/secrets).
 
-Claude Code and Codex keep their sign-ins in files instead, both inside `CopusData`.
+Copus's own Claude Code and Codex keep their sign-ins in files instead, both inside `CopusData`. A Claude Code or Codex a plugin brings signs in with the plugin's company login, and Copus gives it no copy of your Claude or ChatGPT sign-in.
 
-**Claude Code** writes its token to `.claude/.credentials.json`.
+**Claude Code (Copus)** writes its token to `.claude/.credentials.json`.
 
-**Codex** writes its token to `.codex/auth.json`, because the Codex program reads its tokens from that file rather than from the keychain.
+**Codex (Copus)** writes its token to `.codex/auth.json`, because the Codex program reads its tokens from that file rather than from the keychain.
 
-Copus refuses a task's read of either file, in every approval mode. Copus asks you before a task reads anything else in those two folders, every time, in every approval mode, and waits for your answer. In work Copus runs with nobody watching, including every task Copus starts on its own, Copus refuses that read instead of asking. See [Approvals and permissions](/control/approvals-and-permissions) for both rules.
+Copus refuses a task's read of either file, in every approval mode. Copus asks you before a task reads anything else in those two folders or in `engines/`, every time, in every approval mode, and waits for your answer. In work Copus runs with nobody watching, including every task Copus starts on its own, Copus refuses that read instead of asking. See [Approvals and permissions](/control/approvals-and-permissions) for both rules.
 
 ## What leaves your Mac
 
-**To the AI provider.** The provider you pick in **Settings** under **AI Providers** runs on its own machines. On every turn, Copus sends the provider your prompt, the conversation so far, your memory, your instructions, and the text of any file a task read. Copus adds whatever a task reads to the conversation, so the text of that file leaves your Mac. When Copus searches its log for you, it sends the lines it reads too. When you save an API key, Copus sends that provider one more request, to list the models your account can reach. If you use [Claude Code or Codex from a plugin](/concepts/ai-providers#use-claude-code-or-codex-from-a-plugin), the plugin decides which model service receives your prompts and the rest of each turn.
+**To the AI provider.** The provider you pick in **Settings** under **AI Providers** runs on its own machines. On every turn, Copus sends the provider your prompt, the conversation so far, your memory, your instructions, and the text of any file a task read. Copus adds whatever a task reads to the conversation, so the text of that file leaves your Mac. When Copus searches its log for you, it sends the lines it reads too. When you save an API key, Copus sends that provider one more request, to list the models your account can reach. When a task runs on a [Claude Code or Codex a plugin brings](/concepts/ai-providers#use-claude-code-or-codex-from-a-plugin), the plugin decides which model service receives your prompts and the rest of each turn.
 
 **To the AI provider, for work Copus starts on its own.** Once you connect Google, Copus sends your AI provider the mail threads it reads to find and do work, with its notes on the people in each thread. While Slack's **Messages for Home** is on, Copus does the same with the Slack conversations its check keeps: your DMs, threads you're in, messages that tag you, and new posts in the channels it reads. Every hour and every morning, Copus also sends the upcoming meetings it looks at: each meeting's title, time, organizer, guests, and description. The work Copus starts on its own may also send what it finds in your conversations, projects, and tasks in Copus. When Copus first reads your mailbox, it also sends up to 60 of your most recent sent emails, and when it first reads Slack, up to 300 of your own Slack messages. To see what each check sends, see [Work Copus starts before you ask](/working/before-you-ask#limitations).
 

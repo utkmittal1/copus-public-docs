@@ -21,8 +21,10 @@ Jump to the group your problem sits in:
     You haven't signed in to an AI provider or saved a model API key, so Copus has nothing to run a task on. Until you do, the Home page shows the **Sign in to an AI provider** step in place of the message box. Select **Sign in**, then sign in to Claude Code or Codex, or paste an API key for Anthropic or OpenAI. You can also do this in **Settings** > **AI Providers**. [AI providers](/concepts/ai-providers) covers what each option needs.
   </Accordion>
 
-  <Accordion title="A red banner says your default provider is signed out">
-    The banner reads one of two ways. If a sign-in that was working has stopped, the banner says new tasks will fail, and the work Copus starts on its own won't run, until you sign in again. If you haven't signed that provider in yet, the banner tells you to sign in once, or set up another provider, before starting a task. Select **Sign in** on the banner. You can also sign in from **Settings** > **AI Providers**, where you choose which provider to use and where your API keys live.
+  <Accordion title="A red banner says an AI provider is signed out">
+    The banner names the provider, such as `Claude Code (Copus) is signed out.` Copus shows one for your default provider, and for any other provider a task's message failed on because it was signed out. Providers a plugin brings that share one sign-in share one banner. If a sign-in that was working has stopped, tasks on that provider fail until you sign in again. If it's your default provider, the work Copus starts on its own also waits until then. If you haven't signed that provider in yet, sign in once, or set up another provider, before starting a task on it.
+
+    Select **Sign in** on the banner. For Copus's own Claude Code or Codex, Copus opens its usual sign-in. For a provider a plugin brings, Copus opens the plugin's sign-in in a Terminal window, and the banner goes away once you finish signing in there. You can also sign in from **Settings** > **AI Providers**, where you choose which provider to use and where your API keys live.
   </Accordion>
 
   <Accordion title="Could not start, or Could not send">
@@ -125,8 +127,12 @@ Jump to the group your problem sits in:
     These badges belong to a single run. **Needs you** in amber means a run is waiting on you, so select the run to see what for. **Trying again**, followed by when, means Copus tries the run again on its own at that time, and you don't need to act. When the task is paused, failed, or finished, the badge reads **Retry held** instead.
   </Accordion>
 
-  <Accordion title="The Home page says Copus hasn't checked your mail">
-    Copus's last checks of your mail failed. The warning on the Home page says why, and the info icon beside it holds what the failure said. Copus keeps trying every 15 minutes, and the warning goes away once a check works. If the reason says an app's login lapsed, open **Settings** > **Integrations** and reconnect that app. For any other reason, you can select **Start from now**. Copus skips the mail waiting to be read and reads only mail that arrives from then on. The skipped mail stays in Gmail. [Work Copus starts before you ask](/working/before-you-ask#when-copus-checks) covers when Copus checks.
+  <Accordion title="The Home page says Copus hasn't checked a mailbox">
+    Copus's last checks of that mailbox failed, or its sign-in ended. The warning names the mailbox, such as `Copus hasn't checked Gmail since 9:30 AM.`, and Copus shows one warning for each mailbox with a problem. The warning says why, and the info icon beside it holds what the failure said.
+
+    If the sign-in ended, Copus stops checking that mailbox until you sign in again. Select **Sign in** on the warning. For Gmail, Copus opens **Settings** > **Integrations**, where you reconnect Google. For a mailbox a plugin brings, Copus opens the plugin's sign-in in a Terminal window. Once you sign in, Copus checks the mailbox again and the warning goes away.
+
+    For any other reason, Copus keeps trying every 15 minutes, and the warning goes away once a check works. You can also select **Start from now**. Copus skips the mail waiting to be read in that mailbox and reads only mail that arrives from then on. The skipped mail stays in the mailbox. [Work Copus starts before you ask](/working/before-you-ask#when-copus-checks) covers when Copus checks.
   </Accordion>
 
   <Accordion title="macOS banners never appear">

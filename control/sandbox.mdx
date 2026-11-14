@@ -33,7 +33,7 @@ A task writes inside its own folder, which depends on where the task sits. A con
 
 To find where each folder sits on disk, see [Tasks and the workspace](/concepts/sessions-and-workspace).
 
-A task can also write to a few places outside its folder. Copus gives each task a temporary folder of its own for scratch work. A task can't write to the Mac's shared temporary folders, such as `/tmp`. Claude Code and Codex each keep a configuration folder, where they write state as they run and renew their own sign-in. Copus's browser keeps two folders, one holding the logins for sites you have signed in to and one holding its own working files. Copus leaves the browser program itself unwritable, so a task can't replace the program that browses for it.
+A task can also write to a few places outside its folder. Copus gives each task a temporary folder of its own for scratch work. A task can't write to the Mac's shared temporary folders, such as `/tmp`. Each Claude Code and Codex AI provider keeps a configuration folder of its own, including each one a plugin brings, where it writes state as it runs. Copus's own Claude Code and Codex also renew their sign-in there. Copus's browser keeps two folders, one holding the logins for sites you have signed in to and one holding its own working files. Copus leaves the browser program itself unwritable, so a task can't replace the program that browses for it.
 
 <Note>
   Copus points Python's package installer at a `.python` folder inside the task's own boundary, so a task can install a package it needs and the install lands where its other files land.
@@ -85,7 +85,7 @@ A broader folder you add keeps the shut places inside it shut, at both sandbox l
 
 A command a task runs, and every program that command starts, reaches the internet only through Copus. macOS blocks every other connection off your Mac, apart from the [certificate checks a plugin can open](#where-the-sandbox-stops) to its own programs. Copus lets these sites through without asking, in every mode:
 
-- Your AI provider's own sites, or the sites a plugin lists for its own Claude Code or Codex setup when you use one.
+- The sites of the AI provider the task runs on. For a Claude Code or Codex a plugin brings, these include the sites the plugin lists for it.
 - The sites Python and Node packages come from.
 - Copus's own website and documentation.
 - A site you allowed for this conversation, and a site you approved for a scheduled task or an AI team.
@@ -160,7 +160,7 @@ The sandbox controls where a task may write and what it may read. It also keeps 
 
 **A command you approve to run outside the sandbox has no sandbox.** A command you approve with **Run**, and a command on a project's or team's **Allowed outside the sandbox** list, runs with full access to your Mac and reaches any website. See [Allowed outside the sandbox](#allowed-outside-the-sandbox).
 
-**A plugin you approve can open your keychain or certificate checks to its own programs.** A plugin you add in **Integrations** can bring its own Claude Code, or its own setup for Codex. When Copus runs either one, the programs the plugin names can use your Mac's keychain or check a website's certificate through macOS, and a command in that task can run those programs too. To check a certificate, macOS fetches addresses written inside it, so a check can reach websites outside the list Copus lets through.
+**A plugin you approve can open your keychain or certificate checks to its own programs.** A plugin you add in **Integrations** can bring its own Claude Code, or its own setup for Codex. When a task runs on either one, the programs the plugin names can use your Mac's keychain or check a website's certificate through macOS, and a command in that task can run those programs too. To check a certificate, macOS fetches addresses written inside it, so a check can reach websites outside the list Copus lets through.
 
 **A key you hand a program yourself can be read.** A task can read the settings any program on your Mac started with, so a key you export in a Terminal window is readable while that program runs. You can use [Secrets](/connections/secrets) to securely store and use passwords, tokens, and API keys in Copus.
 

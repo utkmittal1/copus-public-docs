@@ -5,12 +5,13 @@ description: "An AI provider is the service that runs the AI model Copus works w
 
 An AI provider is the service that runs the AI model Copus works with. Copus is the assistant you talk to, and Copus sends each turn of the conversation to the provider. Copus needs at least one provider set up before it can run a task.
 
-You set up a provider in one of two ways. You sign in to Claude Code or Codex, or you add an API key for Anthropic or OpenAI.
+You set up a provider in one of two ways. You sign in to Claude Code or Codex, or you add an API key for Anthropic or OpenAI. A plugin you add can also bring its own Claude Code or Codex, which becomes one more provider.
 
 This page covers how to:
 
 - [Find the providers in Settings](#find-the-providers-in-settings), split into agents and model APIs
 - [Sign in to Claude Code or Codex](#sign-in-to-claude-code-or-codex)
+- [Use Claude Code or Codex from a plugin](#use-claude-code-or-codex-from-a-plugin)
 - [Add an API key](#add-an-api-key) for Anthropic or OpenAI
 - [Choose the provider a task runs on](#choose-the-provider-a-task-runs-on)
 - [Set the default provider](#what-the-default-controls) and the models it uses
@@ -19,7 +20,7 @@ This page covers how to:
 
 Open **Settings**, then **AI Providers**. The **Default AI provider** card at the top shows the provider Copus uses when you don't pick one. Below it, Copus groups the providers by how you connect them.
 
-Claude Code and Codex sit under **Agents**. Each card shows a status: **Signed in**, **Not signed in**, or **Can't be used on this computer**. Select a card to open its panel, where you sign in. To change accounts, sign in again, and Copus replaces the credential it holds.
+Claude Code and Codex sit under **Agents**: **Claude Code (Copus)** and **Codex (Copus)**, which you sign in to with your own Claude or ChatGPT account, and a card for each Claude Code or Codex a plugin brings. Each card shows a status: **Signed in**, **Not signed in**, **Needs sign-in**, or **Can't be used on this computer**. Your default provider's card carries the **Default** tag. Select a card to open its panel, where you sign in. To change accounts, sign in again, and Copus replaces the credential it holds.
 
 Anthropic and OpenAI sit under **Model APIs**. Each card shows **API key saved** or **No API key**. Select a card to add, update, or remove its key, and to see its **Available models**. Copus checks a new key with the provider before it saves the key, then offers that provider's models.
 
@@ -27,7 +28,7 @@ Anthropic and OpenAI sit under **Model APIs**. Each card shows **API key saved**
 
 <Steps>
   <Step title="Open Claude Code or Codex">
-    Under **Agents**, select **Claude Code** or **Codex**.
+    Under **Agents**, select **Claude Code (Copus)** or **Codex (Copus)**.
   </Step>
   <Step title="Sign in">
     Select **Sign in**. For Claude Code, select **Open the sign-in page**, approve Copus in your browser, paste the code your browser shows you into **Paste the code here**, and select **Submit code**. For Codex, Copus opens a browser window and waits for you to finish signing in there.
@@ -38,9 +39,11 @@ If you don't finish signing in within a few minutes, Copus ends the sign-in and 
 
 ### Use Claude Code or Codex from a plugin
 
-A plugin you add in **Integrations** can bring its own Claude Code, or its own setup for Codex that runs on the plugin's model service. Either one signs in with the plugin's company login instead of a Claude or ChatGPT account. When a plugin brings one, the panel shows a choice: **Program** for Claude Code, **Setup** for Codex. Select the plugin's option to use it, or **Copus's own** to go back. You can also switch from the plugin itself in **Integrations**: select **Use it** beside the setup.
+A plugin you add in **Integrations** can bring its own Claude Code, or its own setup for Codex that runs on the plugin's model service. Each one is an AI provider of its own, under the name the plugin gives it. It runs beside Copus's own Claude Code and Codex, so one task can run on the plugin's provider while another runs on yours. As soon as you add the plugin, its providers appear under **Agents**, in the **Default AI provider** menu, and in the provider picker under the message box.
 
-With the plugin's option chosen, the panel shows the plugin's sign-in in place of your own. Select **Sign in**, then finish signing in in the Terminal window that opens.
+A plugin's provider signs in with the plugin's company login instead of a Claude or ChatGPT account. Select its card, select **Sign in**, then finish signing in in the Terminal window that opens. Copus checks each plugin sign-in every minute, so the card shows **Needs sign-in** soon after the login ends, and **Signed in** again soon after you sign in, even when you sign in from your own Terminal.
+
+When you remove a plugin, Copus moves the tasks, scheduled tasks, and AI teams on its providers to your default provider, and adds a note to each moved task's conversation. If one of the plugin's providers was your default, Copus's own Claude Code or Codex, whichever matches it, becomes the default.
 
 ## Add an API key
 
@@ -68,13 +71,15 @@ A new task opens on your default provider, with the model and level set for **Co
 
 A task keeps its provider and model after you change your default. A scheduled task runs on the default provider too, with the model set for **Scheduled tasks**. You can pick another for one task on its page. See [Scheduled tasks](/autonomous/autonomous-tasks#run-pause-and-watch-a-task).
 
+An [AI team](/autonomous/ai-teams#settings-and-permissions) runs on the provider and model set under its **Runs on**, in every session of the team, scheduled teammates included. When the team uses the default, its sessions run on the default provider with the model set for **Conversations**. When you change the default provider or the **Conversations** model, Copus moves those sessions to your new choice from their next turn.
+
 ## What the default controls
 
 Your default provider runs everything you don't pick a provider for: new tasks, scheduled tasks, and the work Copus starts on its own. That work includes the tasks on the Home page and Copus's checks of your mail, Slack, and calendar. See [Work Copus starts before you ask](/working/before-you-ask).
 
 [Side chat](/working/describing-what-you-need#ask-in-side-chat) also runs on the default provider. Each message you send there uses the provider that is the default at that moment.
 
-To change the default, select **Change** on the **Default AI provider** card and pick another provider. You can pick only a provider you have signed in to or added a key for. One provider is always the default. The change applies to work that starts after it.
+To change the default, select **Change** on the **Default AI provider** card and pick another provider. You can pick only a provider you have signed in to or added a key for. One provider is always the default. The change applies to work that starts after it, and to AI teams that use the default.
 
 ### The models the default uses
 
