@@ -30,8 +30,8 @@ Every 15 minutes, Copus reads what changed in your Gmail and Slack and decides w
 For example, when a colleague emails to ask for a comparison of two vendors by Friday, Copus might:
 
 1. Read the thread and note the request and the deadline.
-2. Write an update on the Home page, with the comparison suggested under it as a pill, a button named for the work, such as "Compare the two vendors".
-3. Research the two vendors after you select the pill.
+2. Write an update on the Home page and suggest the comparison on its row, with a button named for the work, such as "Compare the two vendors".
+3. Research the two vendors after you select that button.
 4. Write the comparison as an analysis with charts.
 5. Put the analysis on the Home page and notify you.
 
@@ -95,11 +95,11 @@ Copus creates a task when an email thread or a Slack conversation asks something
 
 Copus makes no task from a message that needs nothing from you.
 
-From your mail and Slack, the only work Copus starts on its own is a reply draft. It drafts every reply someone is waiting on, however much thought it needs. When the answer turns on a choice you haven't made, the draft comes back as a question with two or three choices, each with a reply ready to send. Copus suggests everything else as an idea, a task it hasn't started, and waits for you to start it: a document, research, an analysis, or a calendar event. On the Home page, each idea is a pill named for the work, such as "Compare the two vendors". The 15-minute check suggests only work someone asked of you.
+From your mail and Slack, the only work Copus starts on its own is a reply draft. It drafts every reply someone is waiting on, however much thought it needs. When the answer turns on a choice you haven't made, the draft comes back as a question with two or three choices, each with a reply ready to send. Copus suggests everything else as an idea, a task it hasn't started, and waits for you to start it: a document, research, an analysis, or a calendar event. On the Home page, you start an idea from its row, with a button named for the work, such as "Compare the two vendors". The 15-minute check suggests only work someone asked of you.
 
 Once a day, Copus looks back over the last 7 days for conversations that went quiet: email threads with no reply for three days or more, and Slack and other chat conversations with none for a day or more. When someone is waiting on you, Copus drafts the reply. When you're waiting on someone, Copus writes a short nudge for you to send, of two sentences at most. It drafts the nudge when the conversation makes plain you still want an answer, and otherwise suggests it. Copus leaves a quiet conversation alone when the silence has a reason, such as a settled matter.
 
-Before it drafts a reply or a nudge, Copus reads what it needs. When it finds that nobody is waiting on you after all, that the other person already answered, or that a newer message settled it, Copus closes the task as **No reply needed**, without notifying you. The task leaves the Home page. Its update stays as an FYI until its newest message is 3 days old, and the update's line becomes Copus's reason, unless the update still holds other open work. A reply or nudge you started from its pill never closes this way.
+Before it drafts a reply or a nudge, Copus reads what it needs. When it finds that nobody is waiting on you after all, that the other person already answered, or that a newer message settled it, Copus closes the task as **No reply needed**, without notifying you. The task leaves the Home page. Its update stays as an FYI until its newest message is 3 days old, and its line and summary give Copus's reason, unless the update still holds other open work. A reply or nudge you started yourself, or asked Copus to change with **Refine**, never closes this way.
 
 While a task is open, new messages on its thread go to that task. When a new message changes what a reply needs, Copus writes the reply again with the message in front of it, and starts a reply or nudge it had only suggested. Any other task takes the message in without starting, so a suggested document or analysis waits for you, and finished work changes only when you select **Refine**. A new message on the thread of a closed task starts a new task.
 
@@ -111,19 +111,21 @@ Every hour, Copus looks at your meetings in the next two hours and decides, for 
 
 To have Copus prepare a meeting it left alone, select **Prep this meeting** under the meeting in **Coming up**. Copus always writes a prep you ask for. The button shows on any meeting that hasn't started and has no prep yet, including one only you are invited to.
 
-Every morning, Copus looks at your meetings in the next seven days and finds the ones you need to produce something for, such as a document for a review or your update for a weekly status meeting. It leaves out the same events as the hourly look. For each meeting that needs work, Copus suggests the work as an idea and picks the day you should start it. The idea appears on the Home page on that day, with a calendar icon, the meeting it's for, and the meeting's time. Until then, Copus keeps it out of Home, the **Tasks** page, and search. New mail about the meeting joins the idea without starting it, so the work waits for you to select its pill.
+Every morning, Copus looks at your meetings in the next seven days and finds the ones you need to produce something for, such as a document for a review or your update for a weekly status meeting. It leaves out the same events as the hourly look. For each meeting that needs work, Copus suggests the work as an idea and picks the day you should start it. The idea appears on the Home page on that day, with a calendar icon, the meeting it's for, and the meeting's time. Until then, Copus keeps it out of Home, the **Tasks** page, and search. New mail about the meeting joins the idea without starting it, so the work waits for you to start it.
 
 For each meeting it looks at, Copus searches your mail, files, chats, and notes, and reads what it knows about the people on it. A meeting can have both a prep and an idea: the document you write ahead, and the prep you read before you walk in.
 
 ## Updates on the Home page
 
-An update is one line on the Home page about something going on in your mail and chat, saying where it stands, such as "Priya moved the launch review to Thursday at 2." The 15-minute check writes an update for every conversation it drafts a reply or suggests work from, so that work shows on the update's row. It also writes an FYI, an update on news you'd want to know today even when nothing needs doing, such as a meeting that moved or a flight that was cancelled. It leaves out thank-yous, receipts, newsletters, and your own messages. When a new email or Slack message is clearly about something already on Home, Copus adds it to that update and rewrites the line, so one update can cover several emails and Slack conversations.
+An update is one line on the Home page about something going on in your mail and chat, saying where it stands, such as "Priya moved the launch review to Thursday at 2." The 15-minute check writes an update for every conversation it drafts a reply or suggests work from, so that work shows on the update's row. It also writes an FYI, an update on news you'd want to know today even when nothing needs doing, such as a meeting that moved or a flight that was cancelled. It leaves out thank-yous, receipts, newsletters, and your own messages. Each update also has a summary of a few sentences: what's going on, what's asked of you and by whom, and the dates that matter.
 
-A row that waits on you carries a tag: **Needs you** for a question, **Stuck** when Copus needs something from you, **Draft ready** for a reply waiting for you to send it, or **Ready** for other finished work. While work you started runs, the row says **Working**. The work Copus suggests shows as pills under the row, up to two, with the rest in the row's panel. Select a pill to start that work.
+One update can cover several emails and Slack conversations. Copus puts them on one update when you'd handle them together, such as messages from different people about the same event or plan, and keeps apart asks you'd answer separately. When a new message arrives on a conversation already on Home, Copus rewrites that update's line and summary.
 
-Rows that wait on you come first: work due today, then **Needs you** and **Stuck**, then **Draft ready** and **Ready**. Every other row follows, newest message first. The list has no length limit. An FYI stays on Home for 3 days after its newest message. A row with an open task stays while the task is open. A task whose conversation is on no update, such as a follow-up from the daily check or work Copus suggests for a meeting, shows on a row of its own. When its conversation is on an update, the task shows on that update's row.
+A row that waits on you carries a tag: **Needs you** for a question, **Stuck** when Copus needs something from you, **Draft ready** for a reply waiting for you to send it, **Ready** for other finished work, or **Suggested** for work Copus suggests and hasn't started. While work you started runs, the row says **Working**.
 
-Select a row to open it beside the list, with its work, its other ideas, and the emails and Slack conversations behind it. When an update tells you nothing you needed, and it has no open task, select **Not useful** to take it off Home. The weekly review reads which updates you mark **Not useful**. A later message on the same conversation can bring a new update.
+Rows that wait on you come first: work due today, then **Needs you** and **Stuck**, then **Draft ready** and **Ready**, then **Suggested**. Every other row follows, newest message first. The list has no length limit. An FYI stays on Home for 3 days after its newest message. A row with an open task stays while the task is open. A task whose conversation is on no update, such as a follow-up from the daily check or work Copus suggests for a meeting, shows on a row of its own. When its conversation is on an update, the task shows on that update's row.
+
+Select a row to open it in place, with its summary and a button for the next step. **Review draft** opens a reply beside the page, ready to send. An idea's button is named for the work and starts it, with **Decline** beside it to turn it down. A row with more than one task gives each its own button. A task on a row of its own shows why Copus took it on in place of a summary. To read the emails and Slack conversations behind an update, select **Show the messages**. When an update tells you nothing you needed, and it has no open task, select **Not useful** to take it off Home. The weekly review reads which updates you mark **Not useful**. A later message on the same conversation can bring a new update.
 
 ## What you get back
 
@@ -144,21 +146,21 @@ When Copus finishes a task, the task on the Home page holds what Copus produced.
 
 Two kinds of task wait on you before Copus produces a result:
 
-- **Idea**: Copus suggests the task and hasn't started it. On Home it is a pill named for the work. Its panel shows why Copus suggests it and what you get from it.
+- **Idea**: Copus suggests the task and hasn't started it. On Home its row carries **Suggested**, and the button that starts it is named for the work.
 - **Stuck**: Copus stopped because it needs something from you. The task names what Copus needs.
 
 Copus notifies you when a result is ready, when a task needs your answer, and when a task is stuck. To change these alerts, see [Notifications](/working/notifications).
 
 ## Review and respond
 
-On each result, you select the action that fits it, such as **Send**, **Save as draft**, **Create event**, or **Done**. To start an idea, select its pill, on the row or in the row's panel. When the idea is the row's only work, the panel shows it with **Do it**. Select **Decline** in the panel to turn an idea down. Two actions also shape what Copus does next:
+On each result, you select the action that fits it, such as **Send**, **Save as draft**, **Create event**, or **Done**. To start an idea, open its row and select the button named for the work, or select **Decline** to turn it down. Two actions also shape what Copus does next:
 
 - **Refine**: you tell Copus in one line what to change, and Copus reworks the same task.
 - **Dismiss**: Copus closes the task and records your reason: **I handled it myself**, **Not something I want Copus to work on**, or **Didn’t do it well**. The weekly review reads these reasons.
 
 To answer a question with something other than the choices offered, select **Something else**, describe what you want, and select **Prepare reply**. To unblock a stuck task, type the missing detail into **Tell Copus what it needs to carry on**, then select **Refine**.
 
-The Home page keeps meeting preps in **Coming up**, beside the list. To see every task Copus started, select **Tasks Copus started** at the end of the list. It opens that tab of the **Tasks** page, which lists every task Copus started on its own in five groups: **Needs your input**, **Ready for you**, **In progress**, **Meeting preps**, and **Earlier**. The first three hold the tasks on the Home page. **Meeting preps** holds the preps for meetings still to come, and **Earlier** holds the tasks that are done, dismissed, or declined. Select a task to open it beside the list. To see each step Copus takes on a task, select **Open transcript**.
+The Home page keeps meeting preps in **Coming up**, beside the list. To see every task Copus started, select **See every task Copus started** at the end of the list. It opens the **Tasks Copus started** tab of the **Tasks** page, which lists every task Copus started on its own in five groups: **Needs your input**, **Ready for you**, **In progress**, **Meeting preps**, and **Earlier**. The first three hold the tasks on the Home page. **Meeting preps** holds the preps for meetings still to come, and **Earlier** holds the tasks that are done, dismissed, or declined. Select a task to open it beside the list. To see each step Copus takes on a task, select **Open transcript**.
 
 **Coming up** also lists the reminders due today, after your meetings. See [Reminders](/working/reminders). Your digests have their own box under **Coming up**. See [Digests](/autonomous/autonomous-tasks#digests).
 
