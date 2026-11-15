@@ -4,7 +4,7 @@ sidebarTitle: "Before you ask"
 description: "Copus reads the apps you connect, finds the work waiting on you, and lines it up on the Home page before you ask. Learn what Copus takes on, what the Home page shows, what Copus hands back, and how to review, refine, or stop it."
 ---
 
-Copus reads the apps you connect and finds the work that's waiting on you. It drafts your replies on its own and writes prep documents for your meetings. It suggests the rest, such as the documents, analyses, and research people ask you for, or a follow-up on a conversation that stalled, and starts each one when you say so. The Home page lists the work from your mail and Slack as updates, one line for each thing going on, along with news worth knowing that needs nothing from you. Meeting preps sit beside the list, in **Coming up**. Each result waits on the Home page for you to review, for up to 7 days.
+Copus reads the apps you connect and finds the work that's waiting on you. It drafts your replies on its own and writes prep documents for your meetings. It suggests the rest, such as the documents, analyses, and research people ask you for, or a follow-up on a conversation that stalled, and starts each one when you say so. The Home page lists the work from your mail and Slack as updates, one line for each thing going on, along with FYIs, news worth knowing that needs nothing from you. Meeting preps sit beside the list, in **Coming up**. Each result waits on the Home page for you to review, for up to 7 days.
 
 This page covers how Copus decides what to take on, what it hands back, and how to review, refine, or stop it. For tasks you start yourself, see [How Copus works](/concepts/how-copus-works).
 
@@ -25,7 +25,7 @@ This page covers how Copus decides what to take on, what it hands back, and how 
 
 ## How it works
 
-Every 15 minutes, Copus reads what changed in your Gmail and Slack and decides which email threads and Slack conversations ask something of you. For each one that does, Copus creates a task and shows it on the Home page, on the update for that conversation. Copus drafts a short, clear reply on its own, and suggests any other work, which it starts only when you select it. You review the result, ask for changes, and decide what happens next. Copus also reads your Google Calendar every hour and every morning, to prepare you for meetings and to suggest the work a meeting needs from you.
+Every 15 minutes, Copus reads what changed in your Gmail and Slack and decides which email threads and Slack conversations ask something of you. For each one that does, Copus creates a task and shows it on the Home page, on the update for that conversation. Copus drafts each reply someone is waiting on, on its own, and suggests any other work, which it starts only when you select it. You review the result, ask for changes, and decide what happens next. Copus also reads your Google Calendar every hour and every morning, to prepare you for meetings and to suggest the work a meeting needs from you.
 
 For example, when a colleague emails to ask for a comparison of two vendors by Friday, Copus might:
 
@@ -37,7 +37,7 @@ For example, when a colleague emails to ask for a comparison of two vendors by F
 
 You read the analysis, ask for a change with **Refine** if something is off, and select **Done** when you finish with it.
 
-Copus follows the same steps for a document someone requests from you, a proposed calendar event, or a reply that needs a choice you haven't made.
+Copus follows the same steps for a document someone requests from you or a proposed calendar event.
 
 Before its first task, Copus builds your People list from your sent mail and your own Slack messages. While Copus works on its first tasks, it writes a guide to how you write in each. Every week, Copus updates both from what you do with its results.
 
@@ -78,7 +78,7 @@ To have Copus work from Slack, connect Slack on its card in **Settings** > **Int
 When you first connect Google, Copus reads your mailbox once to learn about you:
 
 1. Copus reads your recent sent mail and builds your People list. The people you write to most, and most recently, rank highest.
-2. Copus reads your recent threads with the people at the top of your People list, and creates its first tasks from them. At the same time, Copus writes a guide to how you write and saves facts about you to your [memory](/context/memory).
+2. Copus reads your recent threads with the people at the top of your People list, and creates its first tasks from them. It drafts the few replies people most need and suggests the other replies you still owe, so you don't start with a pile of drafts. At the same time, Copus writes a guide to how you write and saves facts about you to your [memory](/context/memory).
 
 When **Messages for Home** turns on for Slack, Copus reads Slack once in the same way. It lists your channels, DMs, and group DMs, and reads up to 1,000 of your own messages from the last 90 days to rank your people and channels. Then it writes a guide to how you write in Slack, and creates its first tasks from the last 14 days of your DMs with people at the top of your People list, your threads, and messages that tag you.
 
@@ -93,13 +93,15 @@ Copus creates a task when an email thread or a Slack conversation asks for thoug
 - A conversation where you're waiting on someone, or someone is waiting on you
 - A question only you can answer, such as a yes or no, a date, or a preference
 
-Copus skips messages that need no work from you, such as a reply you'd write in seconds.
+Copus makes no task from a message that needs nothing from you.
 
-From your mail and Slack, the only work Copus starts on its own is a reply draft: a short, clear reply in email or Slack. Copus suggests everything else as an idea, a task it hasn't started, and waits for you to start it: a document, research, an analysis, a calendar event, or a reply that needs a choice you haven't made. On the Home page, each idea is a pill named for the work, such as "Reply to Priya". Copus also suggests work nobody asked for, such as a summary of where a project stands, but only from conversations with the people at the top of your People list.
+From your mail and Slack, the only work Copus starts on its own is a reply draft. It drafts every reply someone is waiting on, however much thought it needs. When the answer turns on a choice you haven't made, the draft comes back as a question with two or three choices, each with a reply ready to send. Copus suggests everything else as an idea, a task it hasn't started, and waits for you to start it: a document, research, an analysis, or a calendar event. On the Home page, each idea is a pill named for the work, such as "Compare the two vendors". From your mail and Slack, Copus suggests only work someone asked of you.
 
-Once a day, Copus looks back over the last 7 days for conversations that went quiet: email threads with no reply for three days or more, and Slack and other chat conversations with none for a day or more. When someone is waiting on you, Copus drafts a short, clear reply, or suggests the reply when it needs your judgment. When you're waiting on someone, Copus usually suggests a short follow-up for you to send. Copus leaves a quiet conversation alone when the silence has a reason, such as a settled matter.
+Once a day, Copus looks back over the last 7 days for conversations that went quiet: email threads with no reply for three days or more, and Slack and other chat conversations with none for a day or more. When someone is waiting on you, Copus drafts the reply. When you're waiting on someone, Copus writes a short nudge for you to send, of two sentences at most. It drafts the nudge when the conversation makes plain you still want an answer, and otherwise suggests it. Copus leaves a quiet conversation alone when the silence has a reason, such as a settled matter.
 
-While a task is open, new messages on its thread go to that task. When a new message changes what a reply needs, Copus writes the reply again with the message in front of it, and starts a reply it had only suggested. Any other task takes the message in without starting, so a suggested document or analysis waits for you, and finished work changes only when you select **Refine**. A new message on the thread of a closed task starts a new task.
+Before it drafts a reply or a nudge, Copus reads what it needs. When it finds that nobody is waiting on you after all, that the other person already answered, or that a newer message settled it, Copus closes the task as **No reply needed**, without notifying you. The task leaves the Home page. Its update stays as an FYI, and the update's line becomes Copus's reason, unless the update still holds other open work. A reply or nudge you started from its pill never closes this way.
+
+While a task is open, new messages on its thread go to that task. When a new message changes what a reply needs, Copus writes the reply again with the message in front of it, and starts a reply or nudge it had only suggested. Any other task takes the message in without starting, so a suggested document or analysis waits for you, and finished work changes only when you select **Refine**. A new message on the thread of a closed task starts a new task.
 
 One task can hold both an email thread and a Slack conversation. When a Slack message is about work an email started, or the other way round, Copus adds the message to that open task.
 
@@ -115,11 +117,11 @@ For each meeting it looks at, Copus searches your mail, files, chats, and notes,
 
 ## Updates on the Home page
 
-An update is one line on the Home page about something going on in your mail and chat, saying where it stands, such as "Priya moved the launch review to Thursday at 2." The 15-minute check writes an update for every conversation it drafts a reply or suggests work from, so that work shows on the update's row. It also writes one for news you'd want to know today even when nothing needs doing, such as a meeting that moved or a flight that was cancelled. It leaves out thank-yous, receipts, newsletters, and your own messages. When a new email or Slack message is clearly about something already on Home, Copus adds it to that update and rewrites the line, so one update can cover several emails and Slack conversations.
+An update is one line on the Home page about something going on in your mail and chat, saying where it stands, such as "Priya moved the launch review to Thursday at 2." The 15-minute check writes an update for every conversation it drafts a reply or suggests work from, so that work shows on the update's row. It also writes an FYI, an update on news you'd want to know today even when nothing needs doing, such as a meeting that moved or a flight that was cancelled. It leaves out thank-yous, receipts, newsletters, and your own messages. When a new email or Slack message is clearly about something already on Home, Copus adds it to that update and rewrites the line, so one update can cover several emails and Slack conversations.
 
 A row that waits on you carries a tag: **Needs you** for a question, **Stuck** when Copus needs something from you, **Draft ready** for a reply waiting for you to send it, or **Ready** for other finished work. While work you started runs, the row says **Working**. The work Copus suggests shows as pills under the row, up to two, with the rest in the row's panel. Select a pill to start that work.
 
-Rows that wait on you come first: work due today, then **Needs you** and **Stuck**, then **Draft ready** and **Ready**. Every other row follows, newest message first. The list has no length limit. An update with nothing to do stays on Home for 3 days after its newest message. A row with an open task stays while the task is open. A task whose conversation is on no update, such as a follow-up from the daily check or work Copus suggests for a meeting, shows on a row of its own. When its conversation is on an update, the task shows on that update's row.
+Rows that wait on you come first: work due today, then **Needs you** and **Stuck**, then **Draft ready** and **Ready**. Every other row follows, newest message first. The list has no length limit. An FYI stays on Home for 3 days after its newest message. A row with an open task stays while the task is open. A task whose conversation is on no update, such as a follow-up from the daily check or work Copus suggests for a meeting, shows on a row of its own. When its conversation is on an update, the task shows on that update's row.
 
 Select a row to open it beside the list, with its work, its other ideas, and the emails and Slack conversations behind it. When an update tells you nothing you needed, and it has no open task, select **Not useful** to take it off Home. The weekly review reads which updates you mark **Not useful**. A later message on the same conversation can bring a new update.
 
@@ -181,7 +183,7 @@ The weekly review can also suggest up to four changes to the work Copus takes on
 
 The **Sources** card at the top lists each connected mailbox, chat, and calendar, such as Gmail, Slack, Google Calendar, or a plugin's Outlook, with when Copus last checked it and a switch. Turn a source off when you don't want Copus finding work in it, such as a personal Gmail on a work laptop. See [Stop Copus from starting tasks](#stop-copus-from-starting-tasks) for what changes when a source is off.
 
-Below the chart of the week, Copus lists each task it started, added new messages to, or suggested. Each meeting the hourly look started a prep for shows as **No prep needed**, with the reason, or as **Prep**, with the prep's summary once Copus writes it. When the **Sources** card lists more than one source, the menu beside the filters starts on **All sources**. Pick one source there to see only what came from it, in the chart and in the list. Select **Skipped** to see each email or Slack conversation the 15-minute check read and made no task from, with who sent it and why Copus passed on it.
+Below the chart of the week, Copus lists each task it started, added new messages to, or suggested. Each meeting the hourly look started a prep for shows as **No prep needed**, with the reason, or as **Prep**, with the prep's summary once Copus writes it. A reply or nudge Copus closed because nobody needed it shows as **No reply needed**, with the reason. When the **Sources** card lists more than one source, the menu beside the filters starts on **All sources**. Pick one source there to see only what came from it, in the chart and in the list. Select **Skipped** to see each email or Slack conversation the 15-minute check read and made no task from, with who sent it and why Copus passed on it.
 
 When Copus takes on work you'd rather it left alone, or skips work you want, correct that call on the page, and Copus follows the correction from its next check.
 
@@ -191,7 +193,7 @@ When Copus takes on work you'd rather it left alone, or skips work you want, cor
 |---|---|
 | Every 15 minutes | Reads what changed in each mailbox and chat Copus checks since the last check, in one run |
 | Every hour | Looks at your meetings in the next two hours, and writes prep for the ones that need it. At 8 PM, also looks at tomorrow's meetings before 10 AM |
-| Daily, at 8 AM | Looks at quiet conversations in each mailbox and chat Copus checks, and starts or suggests replies and follow-ups. Looks at your meetings in the next seven days, and suggests the work they need from you |
+| Daily, at 8 AM | Looks at quiet conversations in each mailbox and chat Copus checks, drafts the replies you owe, and drafts or suggests nudges. Looks at your meetings in the next seven days, and suggests the work they need from you |
 | Weekly | Reviews the week's results and updates your memory, writing guides, People list, and channel notes |
 
 On **What Copus handles**, the 15-minute check is **Mail and chat check**, the daily look at quiet conversations is **Follow-up check**, the hourly look is **Meeting prep**, and the morning look at meetings is **Work ahead**. To run any of these four straight away, select **Check now** under it there. To stop every check except the weekly review for a while, select **Pause checking** on the Home page. See [Stop Copus from starting tasks](#stop-copus-from-starting-tasks).
