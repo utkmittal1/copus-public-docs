@@ -23,7 +23,7 @@ Set up an integration when the work you want Copus to do lives in that app. With
 
 An integration is the only way Copus acts inside an app's own account. Without an integration, Copus can still open that app's website in [its own browser](/connections/web-and-sign-ins), which is slower and needs you to sign in there. A task can't use the GitHub sign-in saved on your Mac, so Copus pushes code to GitHub through the GitHub integration. In a project or [AI team](/autonomous/ai-teams) set to **Coding**, Copus can also ask you to run a `git push` outside the sandbox, where it uses your own sign-in. See [Run a command outside the sandbox](/control/sandbox#run-a-command-outside-the-sandbox).
 
-Copus also finds work in Gmail, Slack, and Google Calendar and starts it before you ask. Once you connect Google, Copus reads your mail and your upcoming meetings and puts the results on the Home page. Once you connect Slack, it reads your Slack messages the same way. Google Drive and your other apps give Copus context while it works. See [Work Copus starts before you ask](/working/before-you-ask).
+Copus also reads Gmail and Slack to list what needs you on the Home page. Once you connect Google, Copus reads your mail and shows today's meetings in **Coming up**. Once you connect Slack, it reads your Slack messages the same way. Google Drive and your other apps give Copus context while it works. See [The Home page](/working/before-you-ask).
 
 [Integrations catalog](/reference/integrations-catalog) lists every app Copus ships an integration for, and what each app can do.
 
@@ -101,7 +101,7 @@ Copus connects to Slack through a Slack app you create in your own workspace. Th
   </Step>
 </Steps>
 
-Connecting Slack here also turns on **Messages for Home** on the **Slack** card. While it's on, Copus reads your Slack for the work it starts on its own and learns your channels, your Slack people, and how you write in Slack. Turn it off to use Slack only in tasks you start. To stop only Copus's own checks from reading Slack, turn Slack off under **Sources** on the **What Copus handles** page. With either switch on or off, Copus posts to Slack only from a message card you send. See [Work Copus starts before you ask](/working/before-you-ask).
+Connecting Slack here also turns on **Messages for Home** on the **Slack** card. While it's on, Copus reads your Slack for the Home page and learns your channels, your Slack people, and how you write in Slack. Turn it off to use Slack only in tasks you start. To stop only Copus's own checks from reading Slack, turn Slack off under **Sources** on the **What Copus handles** page. With either switch on or off, Copus posts to Slack only from a message card you send. See [The Home page](/working/before-you-ask).
 
 <Note>
   Until Google finishes reviewing Copus, the Google sign-in page shows a warning that the app is unverified. Choose **Continue** to carry on. The sign-in then works as usual.
@@ -120,13 +120,13 @@ Open a connected integration's panel to see its tools under **Tools**, in two gr
 
 Open a group to see one entry per tool, with a checkbox and an **Auto** or **Ask** control. Clear a tool's checkbox to switch the tool off, or change its control.
 
-The Gmail, Google Calendar and Google Drive tools that send email, save a draft, change your calendar, share a file or comment on one show **Always ask** in place of that control. For these, Copus shows you a card in the conversation, and the action happens only when you select the button on it. Clear one of these checkboxes and Copus can't do that action in a conversation at all, even from a card. A task Copus starts on its own still offers these actions on its result, whatever the checkboxes say.
+The Gmail, Google Calendar and Google Drive tools that send email, save a draft, change your calendar, share a file or comment on one show **Always ask** in place of that control. For these, Copus shows you a card in the conversation, and the action happens only when you select the button on it. Clear one of these checkboxes and Copus can't do that action in a conversation at all, even from a card. The same holds in a task you start from the Home page, where Copus says in the chat that it can't draft the card.
 
 Slack's tools that post and schedule a message show **Always ask** too. Copus shows you a Slack message card, and posts only when you select **Send** on it. Copus can't schedule a Slack message, because no card schedules one.
 
 The **Auto** and **Ask** settings apply in **Manual**, where Copus asks you before it runs a tool set to **Ask**. On **Autopilot** and **Full access**, Copus follows its own rules for each kind of change instead. A tool you switch off stays off in every mode. See [Approvals and permissions](/control/approvals-and-permissions).
 
-When Copus works with nobody watching, such as in a scheduled task's run or a task Copus started, Copus uses only an app's read tools, whatever each tool's setting. A run can still email and invite the people you approved for its task. In a task Copus started, Copus sends a reply, posts a Slack message, creates an event, or makes any other Google change only when you select the button on the task, such as **Send** or **Create event**. See [Work Copus starts before you ask](/working/before-you-ask).
+When Copus works with nobody watching, such as in a scheduled task's run or a meeting prep, Copus uses only an app's read tools, whatever each tool's setting. A run can still email and invite the people you approved for its task.
 
 <Warning>
   Copus leaves some tools switched off, including several tools that delete things. When Copus says in a task that it can't do something the app supports, open that integration's panel and switch the tool on.

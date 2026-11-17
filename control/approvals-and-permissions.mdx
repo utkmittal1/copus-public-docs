@@ -14,7 +14,7 @@ This page covers how to:
 - [Learn what Copus asks every time](#what-copus-asks-every-time), whatever you set
 - [Answer a request](#answer-a-request), and take an approval back
 - [Set each tool on its own](#set-each-tool-on-its-own)
-- [Learn the limits that hold in every mode](#limits-that-hold-in-every-mode), and the rule for tasks Copus starts on its own
+- [Learn the limits that hold in every mode](#limits-that-hold-in-every-mode), and the rule for tasks you start from the Home page
 
 ## Choose how much Copus does without asking
 
@@ -22,7 +22,7 @@ In **Manual**, Copus asks you by default before it sends, posts, or changes anyt
 
 A new task starts in **Manual**. Switch it to **Autopilot** and only that conversation changes. The next task starts in **Manual** again. To start every new task on **Autopilot** or **Full access** instead, open **Settings**, select **Built-in tools**, and change **New tasks start in**. Copus asks you to confirm in a dialog headed **Start every new task on Autopilot?** or **Start every new task on Full access?**.
 
-Copus sets the mode itself for some conversations. A task in a project you pointed at a folder of your own starts in **Manual** whatever you set, because Copus writes that work into your own files. The [**Side chat**](/working/describing-what-you-need#ask-in-side-chat) drawer starts on **Autopilot**, because Copus answers there on the spot, and you can switch it like any task. A scheduled task's own conversation, a task Copus starts on its own, and a review task always run on **Autopilot**, and you can't switch their mode.
+Copus sets the mode itself for some conversations. A task in a project you pointed at a folder of your own starts in **Manual** whatever you set, because Copus writes that work into your own files. The [**Side chat**](/working/describing-what-you-need#ask-in-side-chat) drawer starts on **Autopilot**, because Copus answers there on the spot, and you can switch it like any task. A scheduled task's own conversation, a meeting prep, and a review task always run on **Autopilot**, and you can't switch their mode. A task you start from a next step on the Home page keeps the mode set by **New tasks start in** when it began, and you can't switch it either.
 
 <Steps>
   <Step title="Switch to Autopilot">
@@ -113,7 +113,7 @@ Copus adds whatever a task reads to the conversation and sends the conversation 
 
 **Running a command outside the sandbox.** In a project or [AI team](/autonomous/ai-teams) set to **Coding**, Copus can ask to run one command outside the sandbox, with full access to your Mac. Copus shows the exact command and its folder, and you answer only in Copus on your Mac. The exception is a command you approved for the project or team, which runs with no card. See [Allowed outside the sandbox](/control/sandbox#allowed-outside-the-sandbox).
 
-Copus applies the opposite rule to work it runs with nobody watching. In that work, Copus refuses your own Chrome, a website it doesn't trust, typing on a website, a sign-in Copus keeps, a push, a change on GitHub, a command that throws away changes, and a command outside the sandbox, the moment the question comes up, because nobody is there to answer. Copus applies this rule to a run of a scheduled task, a teammate's work in an AI team, a review task, and the work Copus does on its own in a task it started. In an AI team, a command on the team's **Allowed outside the sandbox** list still runs, because you approved it already. When you type a message in a task Copus started, or in the conversation **Update task** opens on a task's page, you are there to answer, so Copus asks you. The same holds after you start an idea, or select **Refine** or **Check in** on a task Copus started.
+Copus applies the opposite rule to work it runs with nobody watching. In that work, Copus refuses your own Chrome, a website it doesn't trust, typing on a website, a sign-in Copus keeps, a push, a change on GitHub, a command that throws away changes, and a command outside the sandbox, the moment the question comes up, because nobody is there to answer. Copus applies this rule to a run of a scheduled task, a teammate's work in an AI team, a review task, and a meeting prep Copus writes after you select **Prep this meeting**. In an AI team, a command on the team's **Allowed outside the sandbox** list still runs, because you approved it already. When you pick a next step on the Home page, type a message in a task Copus created, or type in the conversation **Update task** opens on a task's page, you are there to answer, so Copus asks you.
 
 ## What Copus never runs
 
@@ -146,7 +146,7 @@ When the action has a scope, Copus names it on the middle button. Approve a `pip
 Once you've used that button, Copus lists everything you allowed in the conversation's **Allowed tools** panel, each as a chip. Remove a chip and Copus asks about that action again. What you allow holds for that one conversation, including after you close Copus and come back to it. Copus never applies it to another conversation.
 
 <Warning>
-  Copus waits 10 minutes for your answer to a request. After that, Copus skips the action and marks the card **Not answered**. Select **Check in** on the card when you're back, and Copus picks the task back up and asks you again. In a task Copus started, Copus also moves the task to **Needs you** on the Home page.
+  Copus waits 10 minutes for your answer to a request. After that, Copus skips the action and marks the card **Not answered**. Select **Check in** on the card when you're back, and Copus picks the task back up and asks you again. In a task you started from a next step on the Home page, Copus also marks the item **Needs you**.
 </Warning>
 
 ## Set each tool on its own
@@ -181,7 +181,7 @@ Copus also refuses every file in the folders it keeps shut, such as `~/.ssh` or 
 **Email, calendar changes and Drive sharing always wait for you.** Copus shows you a card in the conversation for an email, an event you create, change or cancel, an answer to an invite, a Drive share or removal, and a comment on a Drive file. You review the card, and the action happens when you select its button. On an email card, select **Save as draft** to put the email in your Gmail drafts instead of sending it. A Slack message waits on a card the same way, and Copus can't schedule a Slack message. A run of a scheduled task can email and invite only the people you approved for its task. See [Scheduled tasks](/autonomous/autonomous-tasks).
 
 <Note>
-  The tasks Copus starts on its own are reply drafts from your mail and Slack, and meeting preps. Any other work it suggests waits until you start it. Copus runs all of these tasks on **Autopilot**. While Copus works on such a task by itself, it only reads your connected apps. Copus sends a reply, posts a Slack message, creates an event, or makes any other Google change only after you select the button on the task, such as **Send** or **Create event**. After you start an idea, select **Refine** or **Check in**, or type a message in the task, Copus works there as it does on **Autopilot** in a task you start. See [Work Copus starts before you ask](/working/before-you-ask).
+  Copus starts no work from your mail and Slack on its own. It lists what needs you on the Home page, and a task starts only when you pick a next step there. That task runs in the mode set by **New tasks start in** when Copus creates it, and you can't switch its mode afterwards. A meeting prep you ask for with **Prep this meeting** runs on **Autopilot**, and only reads your connected apps. See [The Home page](/working/before-you-ask).
 </Note>
 
 ## Next steps

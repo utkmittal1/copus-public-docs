@@ -27,8 +27,8 @@ This page covers how to:
 | Run was refused something | When a run of a scheduled task needed a site or action you haven't approved for it. |
 | Task stopped itself | When a task stops on its own, after runs fail. |
 | Team needs you | When an AI team adds something to its Needs you, such as a question or something to approve. |
-| Ready for you | When a task Copus started is ready to review on the Home page. |
-| Copus needs you | When a task Copus started is waiting on your answer or is stuck. |
+| Ready for you | When a task you started from a next step on the Home page, or a meeting prep, is ready to review. |
+| Copus needs you | When a task you started from a next step on the Home page, or a meeting prep, is waiting on your answer or is stuck. |
 | Memory cleanup suggested | When memory is getting long and Copus has cleanup suggestions to review. |
 
 A scheduled task raises a notification when a run can't finish, is skipped, or is refused something, or when the task stops itself. A run that delivers raises **Task done** only for a task that runs once, or a repeating task you asked to hear back from. Any other run that delivers and was refused nothing raises nothing. See [Scheduled tasks](/autonomous/autonomous-tasks#run-a-task-once).
@@ -42,7 +42,9 @@ When you select a notification, Copus opens what the notification is about:
 - **Task done**, **Run could not finish**, **Run was refused something**, and **Task stopped itself**: the task.
 - **Team needs you**: the team.
 - **Connector broken**: **Settings** > **Integrations**.
-- **Ready for you** and **Copus needs you**: the Home page, with that task open beside it.
+- **Ready for you** and **Copus needs you**: the Home page, with the task's item open on **Chat**, or the task itself when no item on Home holds it.
+
+A new item on the Home page raises no notification. Copus notifies you about an item only once you start a task on it.
 - **Memory cleanup suggested**: **About you** > **Memory**, or the project or scheduled task whose memory is filling up.
 
 ## Find where a notification reaches you
@@ -111,7 +113,7 @@ Copus skips **Agent responded** and **Approval needed** while their conversation
 **Team needs you** still shows its popup while that team's screen is open and Copus has focus, but Copus keeps no row for it in the bell.
 
 <Note>
-  You answer an approval in the conversation that raised it. The **Approval needed** notification opens that conversation. [Approvals and permissions](/control/approvals-and-permissions) covers what Copus asks and how to answer. Work Copus starts waits on the Home page. See [Work Copus starts before you ask](/working/before-you-ask).
+  You answer an approval in the conversation that raised it. The **Approval needed** notification opens that conversation. [Approvals and permissions](/control/approvals-and-permissions) covers what Copus asks and how to answer.
 </Note>
 
 ## Next steps
@@ -120,8 +122,8 @@ Copus skips **Agent responded** and **Approval needed** while their conversation
   <Card title="Approvals and permissions" icon="shield-check" href="/control/approvals-and-permissions">
     What Copus asks before it acts, and how to answer.
   </Card>
-  <Card title="Work Copus starts before you ask" icon="inbox" href="/working/before-you-ask">
-    The work Copus starts from your mail and Slack, and how you review it.
+  <Card title="The Home page" icon="inbox" href="/working/before-you-ask">
+    What Copus finds in your mail and Slack, and how you act on it.
   </Card>
   <Card title="Scheduled tasks" icon="clock" href="/autonomous/autonomous-tasks">
     Recurring work Copus runs on a schedule.
