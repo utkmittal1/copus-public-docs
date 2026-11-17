@@ -8,7 +8,7 @@ This page lists the states Copus can end up in and the fix for each. Find the wo
 Jump to the group your problem sits in:
 
 - [When Copus will not start work](#when-copus-will-not-start-work), including a signed-out provider
-- [When a connection breaks](#when-a-connection-breaks), for an expired integration, an integration that failed to start, or a website sign-in
+- [When a connection breaks](#when-a-connection-breaks), for an expired integration, a plugin's sign-in, an integration that failed to start, or a website sign-in
 - [When a tool will not run](#when-a-tool-will-not-run), because it expired or is switched off
 - [When your documents are not searchable](#when-your-documents-are-not-searchable), for a knowledge source that won't index
 - [When background work stalls](#when-background-work-stalls), for scheduled tasks, the Home page, and banners
@@ -19,12 +19,14 @@ Jump to the group your problem sits in:
 <AccordionGroup>
   <Accordion title="The Home page shows Sign in to an AI provider">
     You haven't signed in to an AI provider or saved a model API key, so Copus has nothing to run a task on. Until you do, the Home page shows the **Sign in to an AI provider** step in place of the message box. Select **Sign in**, then sign in to Claude Code or Codex, or paste an API key for Anthropic or OpenAI. You can also do this in **Settings** > **AI Providers**. [AI providers](/concepts/ai-providers) covers what each option needs.
+
+    If a plugin you added brings its own Claude Code or Codex, Copus doesn't show this step. The Home page opens as usual. Sign in to the plugin's provider from the plugin's banner or from its card in **Settings** > **AI Providers**.
   </Accordion>
 
   <Accordion title="A red banner says an AI provider is signed out">
-    The banner names the provider, such as `Claude Code (Copus) is signed out.` Copus shows one for your default provider, and for any other provider a task's message failed on because it was signed out. Providers a plugin brings that share one sign-in share one banner. If a sign-in that was working has stopped, tasks on that provider fail until you sign in again. If it's your default provider, the work Copus starts on its own also waits until then. If you haven't signed that provider in yet, sign in once, or set up another provider, before starting a task on it.
+    The banner names the provider, such as `Claude Code (Copus) is signed out.` Copus shows one for your default provider, and for any other provider a task's message failed on because it was signed out. A provider a plugin brings shows on a banner named after the plugin instead, such as `Acme needs sign-in.`, which [When a connection breaks](#when-a-connection-breaks) covers. If a sign-in that was working has stopped, tasks on that provider fail until you sign in again. If it's your default provider, the work Copus starts on its own also waits until then. If you haven't signed that provider in yet, sign in once, or set up another provider, before starting a task on it.
 
-    Select **Sign in** on the banner. For Copus's own Claude Code or Codex, Copus opens its usual sign-in. For a provider a plugin brings, Copus opens the plugin's sign-in in a Terminal window, and the banner goes away once you finish signing in there. You can also sign in from **Settings** > **AI Providers**, where you choose which provider to use and where your API keys live.
+    Select **Sign in** on the banner, and Copus opens the provider's sign-in. You can also sign in from **Settings** > **AI Providers**, where you choose which provider to use and where your API keys live.
   </Accordion>
 
   <Accordion title="Could not start, or Could not send">
@@ -40,7 +42,13 @@ Jump to the group your problem sits in:
 
 <AccordionGroup>
   <Accordion title="Google needs to reconnect.">
-    A banner with this title, naming one app or counting several, means a sign-in expired. Under the name it reads `Their sign-in expired; their tools are paused until you reconnect.` Select **Open Integrations**. Open that app's card, marked with a **Reconnect** badge, to see **Needs reconnect** and the reason. Gmail, Google Calendar, and Google Drive share one sign-in, so the banner names Google once. You reconnect all three from the **Google** card. Every other integration keeps working meanwhile. If you dismiss the banner, Copus keeps it hidden while that app stays broken, until you quit and reopen Copus. Copus also shows the banner again if that app reconnects and then breaks a second time.
+    A banner with this title, naming one app or counting several, means a sign-in expired. Under the name it reads `Their sign-in expired; their tools are paused until you reconnect.` Select **Open Integrations**. Open that app's card, marked with a **Reconnect** badge, to see **Needs reconnect** and the reason. Gmail, Google Calendar, and Google Drive share one sign-in, so the banner names Google once. You reconnect all three from the **Google** card. Every other integration keeps working meanwhile. If you dismiss the banner, Copus keeps it hidden while that app stays broken, until you quit and reopen Copus. Copus also shows the banner again if that app reconnects and then breaks a second time. An integration that signs in with a plugin's company login shows on the plugin's own banner instead.
+  </Accordion>
+
+  <Accordion title="Acme needs sign-in.">
+    A banner with this title, naming a plugin you added, means you need to sign in to the plugin's company login, because the login ended or you haven't signed in yet. Under the title, the banner lists what waits on that login, such as `Acme Chat and Acme Mail are paused until you sign in.` That covers the plugin's integrations, and its Claude Code or Codex when that is your default provider or a task's message failed on it. When it's your default, the banner adds `So is the work Copus starts on its own.` If you haven't signed in to the plugin's provider yet and no integrations wait, the banner reads `Sign in once, or set up another AI provider, before starting a task on` followed by the provider's name. The banner is red when it names an AI provider, and yellow when only integrations wait.
+
+    Select **Sign in** on the banner. Copus opens the plugin's sign-in in a Terminal window, and the banner goes away once you finish signing in there. If you dismiss the banner, Copus keeps it hidden while the login stays ended, until you quit and reopen Copus.
   </Accordion>
 
   <Accordion title="Notion failed to start.">

@@ -23,9 +23,9 @@ Each kind of card has its own actions.
 | --- | --- |
 | Chart | Hover a point for its values, then **Copy image**, **Save PNG**, **Save SVG**, **Copy data as CSV**, or **Copy chart spec** |
 | Table | Sort by any column, filter, page through, **Copy table**, **Save as CSV**, or **Copy as markdown** |
-| Diagram | Select it to open it large. **Copy image**, **Save PNG**, **Save SVG**, or **Copy markup** |
+| Diagram | Select it to open it large, where you can zoom in. **Copy image**, **Save PNG**, **Save SVG**, or **Copy markup** |
 | Web page | A self-contained HTML page, such as a dashboard. Use it in place, **Save HTML**, or **Copy HTML** |
-| Image | Select it to open it large. **Copy image** or **Save image** |
+| Image | Select it to open it large, where you can zoom in. **Copy image** or **Save image** |
 | File | A finished deliverable. **Show in Folder**, **Copy Path**, or **Copy Contents** |
 | Plan | The steps Copus set itself, headed **Execution plan**. |
 | Question | Select an option, or press its number key. A card asking more than one thing shows a `1 of 3` counter, and Copus moves you to the next question when you pick an option. Copus sends your answers after the last question. Every question also offers a free-text **Something else** and a **Skip**. Copus adds **Confirm** to a question that takes several answers |
@@ -40,6 +40,8 @@ Each kind of card has its own actions.
 Copus keeps the actions on a chart, a diagram, an image, and a web page hidden until you hover the card or reach it with the keyboard. A table's actions sit in a bar above the rows and stay visible. Copus shows no actions while the reply is still arriving.
 
 A card with three actions or fewer shows all of them as buttons. Past three, Copus shows the first two and collects the rest under **More actions**. That's why a table shows all three of its actions and a chart shows two plus the menu.
+
+To read the detail in a picture or a diagram you opened large, zoom in: pinch on the trackpad, or hold Control and scroll. Drag or scroll with two fingers to move around the zoomed picture. Double-click to zoom to twice the fitted size, and again to go back. Hover the picture for **Zoom in**, **Zoom out**, and **Fit**, or press `+`, `-`, and `0`. You can zoom up to eight times the fitted size, and Copus opens every picture fitted.
 
 <Note>
   Use **Copy data as CSV** to copy the numbers behind a chart. Copus offers it when it built the chart from numbers it wrote into the chart itself, and leaves it out when the chart reads its numbers from somewhere else. Use **Copy chart spec** to copy the chart's own description, written in Vega-Lite, the grammar Copus draws charts with.
@@ -70,6 +72,7 @@ These formats have limits in the panel:
 - Spreadsheets open as a read-only grid. In a workbook with several sheets, select a sheet tab to switch.
 - Copus draws a presentation slide by slide, and the slides keep the deck's own colors whichever Copus theme you use.
 - A `.tsv` file opens as text in place of a grid.
+- An image opens fitted to the panel, and zooms the same way as a [picture you open large from a card](#use-the-actions-on-a-card).
 - For a Markdown file, an HTML page, or a `.csv`, you can switch between **Preview** and **Source**. Copus shows every other format only as drawn.
 
 <Note>

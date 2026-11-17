@@ -27,6 +27,8 @@ A message can be only a file, with nothing typed. When it is the first message o
 
 While Copus is working, you can paste an image, but **Attach files**, **Add folder** and dragging are off until the turn ends. Copus keeps a screenshot you paste into a conversation in that conversation's folder.
 
+Once you send, every picture you attached shows above your message, however you attached it, and any other file shows as a card below it. Two or three pictures sit side by side, and four or more show as a stack. Select a picture to open it large, where you can [zoom in](/working/files-and-deliverables#use-the-actions-on-a-card). When you sent several, move between them with the arrows at the sides of the picture, the Left and Right keys, or a sideways swipe on the trackpad.
+
 ## Add a folder Copus can change
 
 To have Copus work on files where they already live, such as a code repository or a folder of drafts, select the plus button under the box, then **Add folder**, and choose the folder. Copus asks you to confirm before it gets access. The folder stays with the conversation after you send. [Tasks and the workspace](/concepts/sessions-and-workspace#add-a-folder-copus-can-change) covers what Copus does in an added folder and how to remove it.
@@ -90,9 +92,11 @@ A new task starts in the mode set by **New tasks start in**, which is **Manual**
 
 ## Check how full the conversation is
 
-Copus sends the whole conversation to the AI provider on every turn, and the provider can take only so much at once. A ring under the box shows how much of that room the conversation has used, and hovering the ring gives you the figures behind it. The ring turns from green to yellow, orange and red as the conversation fills. To make room, select the ring and then **Compact now**: Copus summarizes the conversation so far and carries on from the summary. Typing `/compact` does the same. Copus also compacts on its own when the conversation is nearly full, and asks first if you switch to a model the conversation is too long for.
+Copus sends the whole conversation to the AI provider on every turn, and the provider can take only so much at once. A ring under the box shows how much of that room the conversation has used, and hovering the ring gives you the figures behind it. The ring turns from green to yellow, orange and red as the conversation fills. To make room, select the ring and then **Compact now**: Copus summarizes the conversation so far and carries on from the summary. Typing `/compact` does the same. Copus also compacts on its own when the conversation is nearly full.
 
-When you come back to a long conversation after a break, Copus sends a shorter version of it to save tokens: its first messages, its latest messages and its summary if it has one. Copus reads the rest from the conversation when it needs it. A line in the conversation marks the spot.
+When you switch to another model or provider while you're still working in a conversation, Copus carries the whole conversation over if the new model can hold it. If it can't, Copus summarizes the conversation first, then switches. When you pick the model under the message box and Copus already knows the conversation is too long for it, Copus asks you before it summarizes.
+
+When you come back to a long conversation after a break or after Copus restarts, Copus sends a shorter version of it to save tokens: its first messages, its latest messages and its summary if it has one. Copus does the same when you switch models after a break. Copus reads the rest from the conversation when it needs it. A line in the conversation marks the spot.
 
 The ring appears once a task has a conversation to measure.
 
