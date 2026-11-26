@@ -80,7 +80,7 @@ Every other notification stays in the bell on **Home**, where you see it when yo
 
 ## Revoke or unpair a phone
 
-To cut a phone off, open **Settings** > **iPhone** on your Mac, find the phone under **Paired devices**, and select **Revoke**. Copus removes the phone and refuses its next request, which closes the phone's connection. Revoking on one Mac cuts the phone off from that Mac only, and stops that Mac's notifications. If the phone is open on that Mac when you revoke it, the phone shows that Mac as **Revoked** under **Your Macs**. You can pair the phone again with a new code.
+To cut a phone off, open **Settings** > **iPhone** on your Mac, find the phone under **Paired devices**, and select **Revoke**. Copus removes the phone and refuses its next request, which closes the phone's connection. Revoking on one Mac cuts the phone off from that Mac only, and stops that Mac's notifications. The next time the phone connects to that Mac, it shows **Access was revoked from the Mac.**, and **Your Macs** shows that Mac as **Revoked**. You can pair the phone again with a new code.
 
 To unpair from the phone, open the app's menu, select the row at the bottom to open **Your Mac**, and select **Unpair** on the Mac's row. The phone forgets that Mac, and the Mac keeps the phone in its **Paired devices** list. Revoke the phone on that Mac as well. Until you do, the phone still receives that Mac's reminders and task notifications.
 
@@ -90,7 +90,7 @@ To unpair from the phone, open the app's menu, select the row at the bottom to o
 |---|---|
 | **Copus couldn't reach your Mac through the relay. Check that it's awake with Copus open.** | Wake your Mac, open Copus, and check that **Allow iPhone access** is on and **Relay** reads **Connected**. |
 | The phone can't reach your Mac over Tailscale when you scan the code | Wake your Mac, open Copus, check that **Allow iPhone access** is on, and check that Tailscale is running on both devices. |
-| **Can't reach your Mac. Trying again…**, or the same line with your Mac's name | The phone keeps trying on its own. Wake that Mac and open Copus. To use another paired Mac meanwhile, select **Switch** on it under **Your Macs**. If the line stays while that Mac is awake with Copus open, check that the phone is still under **Paired devices** on that Mac. If it isn't, pair the phone again with a new code. |
+| **Can't reach your Mac. Trying again…**, or the same line with your Mac's name | The phone keeps trying on its own. Wake that Mac and open Copus. To use another paired Mac meanwhile, select **Switch** on it under **Your Macs**. |
 | **Pairing failed. Show a fresh code and try again.** | On your Mac, select **New code**, or **Show pairing code** if the code has expired, and scan again. |
 | **That code is not a Copus pairing code.** | Scan the code under **Pair your iPhone** in **Settings** > **iPhone**. |
 | **Access was revoked from the Mac.** | Pair the phone again with a new code. |
