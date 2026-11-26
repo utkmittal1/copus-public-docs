@@ -1,16 +1,17 @@
 ---
 title: "Copus on your iPhone"
 sidebarTitle: "iPhone app"
-description: "Pair the Copus iPhone app with Copus on your Mac over your private Tailscale network. Act on what Copus found in your mail and Slack, chat with Copus, approve actions, manage tasks and projects, and answer and follow your AI teams from your phone."
+description: "Pair the Copus iPhone app with Copus on one or more Macs, through Copus's relay or over your private Tailscale network. Act on what Copus found in your mail and Slack, chat with Copus, approve actions, manage tasks and projects, and answer and follow your AI teams from your phone."
 ---
 
-The Copus iPhone app connects to Copus on your Mac over your private Tailscale network. From your phone, you act on what Copus found in your mail and Slack, start and continue conversations, answer approvals, manage tasks and projects, give your AI teams what they wait on you for, and follow each teammate's work. Copus still does all the work on your Mac, so your Mac has to be awake with Copus open. Your reminders are the exception: they reach your phone at their time even when your Mac is off.
+The Copus iPhone app connects to Copus on your Mac, through Copus's relay or over your private Tailscale network. From your phone, you act on what Copus found in your mail and Slack, start and continue conversations, answer approvals, manage tasks and projects, give your AI teams what they wait on you for, and follow each teammate's work. Copus still does all the work on your Mac, so your Mac has to be awake with Copus open. Your reminders are the exception: they reach your phone at their time even when your Mac is off. One phone can pair with several Macs, such as a home Mac and a work laptop, and shows one Mac at a time.
 
 This page covers how to:
 
 - [Check the requirements](#requirements)
 - [Turn on iPhone access on your Mac](#turn-on-iphone-access-on-your-mac)
 - [Pair your iPhone](#pair-your-iphone)
+- [Pair another Mac and switch between Macs](#pair-another-mac-and-switch-between-macs)
 - [See what you can do from your phone](#what-you-can-do-from-your-phone)
 - [Get notifications on your phone](#get-notifications-on-your-phone)
 - [Revoke or unpair a phone](#revoke-or-unpair-a-phone)
@@ -20,17 +21,23 @@ This page covers how to:
 ## Requirements
 
 - Copus is open on your Mac, and your Mac is awake.
-- Tailscale is running on your Mac and on your iPhone, signed in to the same Tailscale network.
 - Your iPhone runs iOS 18 or later.
 - You have set up an AI provider on your Mac.
+- Through **Copus relay**, your Mac is signed in to Copus.
+- Over **Tailscale**, Tailscale is running on your Mac and on your iPhone, signed in to the same Tailscale network.
 
 ## Turn on iPhone access on your Mac
 
 1. Open **Settings** > **iPhone**.
 2. Switch on **Allow iPhone access**.
-3. Check the status rows: **Tailscale** reads **Running**, and **Published to your devices** reads **Yes**.
+3. Under **Connect through**, pick **Copus relay** or **Tailscale**.
+4. Check the status rows. With **Copus relay**, **Relay** reads **Connected**. With **Tailscale**, **Tailscale** reads **Running** and **Published to your devices** reads **Yes**.
 
-Copus listens for your phone only on your Mac's Tailscale address, and opens nothing to your local network or the internet. When you switch **Allow iPhone access** off, Copus disconnects every phone.
+**Copus relay** is a server Copus runs at getcopus.ai that passes messages between your Mac and your phone. Your Mac connects out to the relay, the same way it reaches getcopus.ai to sign in. So your phone can reach a Mac on a network that refuses connections from outside, such as a work network, and the Mac needs nothing else installed. Your Mac and your phone encrypt every message with keys only they hold, so the relay passes the messages along without being able to read them. Copus starts on **Copus relay**.
+
+**Tailscale** is a private network that links your own devices. With **Tailscale** picked, Copus listens for your phone only on your Mac's Tailscale address, and opens nothing to your local network or the internet.
+
+A Mac connects one way at a time. When you switch, phones paired the other way show **Pair again to connect through the relay** or **Pair again to connect through Tailscale** under **Paired devices**, and reach the Mac again once you pair them again or switch back. When you switch **Allow iPhone access** off, Copus disconnects every phone.
 
 ## Pair your iPhone
 
@@ -38,7 +45,17 @@ Copus listens for your phone only on your Mac's Tailscale address, and opens not
 2. On your iPhone, open the Copus app. The app shows **Pair with your Mac**.
 3. Allow the camera, and scan the code on your Mac.
 
-The app opens as soon as pairing succeeds. Each pairing code works once and expires after two minutes. If the code expires before you scan it, select **Show pairing code** again.
+The app opens as soon as pairing succeeds. Each pairing code works once and expires after two minutes. If the code expires before you scan it, select **Show pairing code** again. The code tells the phone which way to connect, so you set nothing on the phone.
+
+## Pair another Mac and switch between Macs
+
+Pair each Mac you run Copus on, such as a home Mac and a work laptop, to reach any of them from one phone. Each Mac keeps its own tasks, projects, and Home page, and the phone shows one Mac at a time.
+
+1. Open the app's menu, and select the row at the bottom to open **Your Mac**.
+2. Select **Pair another Mac**.
+3. Scan the code under **Pair your iPhone** on the other Mac.
+
+With two or more Macs paired, the sheet is called **Your Macs** and lists each Mac by its name. To change Macs, select **Switch** on the one you want. The menu's bottom row names the Mac on screen, and the app opens on the Mac you used last.
 
 ## What you can do from your phone
 
@@ -55,7 +72,7 @@ The app opens as soon as pairing succeeds. Each pairing code works once and expi
 
 ## Get notifications on your phone
 
-The phone notifies you of your reminders, and of how a task that tells you went: a task that runs once, or a repeating task you asked to hear back from. For those tasks, the phone tells you when a run finishes, when it can't finish or didn't run, and when the task stops itself. It also warns you five minutes after a run's time when the run didn't start because your Mac was off, asleep, or had Copus closed. The task runs when Copus is back. The phone also shows anything a scheduled run tells you because you asked it to, such as "tell me only if no court is free". Tap a notification to open the conversation or the task it is about.
+The phone notifies you of your reminders, and of how a task that tells you went: a task that runs once, or a repeating task you asked to hear back from. For those tasks, the phone tells you when a run finishes, when it can't finish or didn't run, and when the task stops itself. It also warns you five minutes after a run's time when the run didn't start because your Mac was off, asleep, or had Copus closed. The task runs when Copus is back. The phone also shows anything a scheduled run tells you because you asked it to, such as "tell me only if no court is free". Every Mac you paired notifies the phone, whichever Mac is on screen. Tap a notification to open the conversation or the task it is about, on the Mac that sent it.
 
 The first time you open the app, it asks to send you notifications. Allow it, or switch notifications on for Copus later in the iPhone's **Settings**. Your Mac also has to be signed in to Copus, because Copus sends these notifications through Copus's server. Your Mac encrypts each one with a key only your Mac and your phone hold, so neither Copus's server nor Apple can read it. See [Reminders](/working/reminders#reminders-on-your-iphone).
 
@@ -63,19 +80,23 @@ Every other notification stays in the bell on **Home**, where you see it when yo
 
 ## Revoke or unpair a phone
 
-To cut a phone off, open **Settings** > **iPhone** on your Mac, find the phone under **Paired devices**, and select **Revoke**. Copus removes the phone and refuses its next request, which closes the phone's connection. You can pair the phone again with a new code.
+To cut a phone off, open **Settings** > **iPhone** on your Mac, find the phone under **Paired devices**, and select **Revoke**. Copus removes the phone and refuses its next request, which closes the phone's connection. Revoking on one Mac cuts the phone off from that Mac only, and stops that Mac's notifications. Under **Your Macs**, the phone shows that Mac as **Revoked**. You can pair the phone again with a new code.
 
-To unpair from the phone, open the app's menu, select the row at the bottom to open **Your Mac**, and select **Unpair this device**. The phone forgets the pairing, and the Mac keeps the phone in its **Paired devices** list. Revoke the phone on your Mac as well. Until you do, the phone still receives your reminders and task notifications.
+To unpair from the phone, open the app's menu, select the row at the bottom to open **Your Mac**, and select **Unpair** on the Mac's row. The phone forgets that Mac, and the Mac keeps the phone in its **Paired devices** list. Revoke the phone on that Mac as well. Until you do, the phone still receives that Mac's reminders and task notifications.
 
 ## Fix a phone that can't connect
 
 | What the phone shows | What to do |
 |---|---|
-| The phone can't reach your Mac when you scan the code | Wake your Mac, open Copus, check that **Allow iPhone access** is on, and check that Tailscale is running on both devices. |
+| **Copus couldn't reach your Mac through the relay. Check that it's awake with Copus open.** | Wake your Mac, open Copus, and check that **Allow iPhone access** is on and **Relay** reads **Connected**. |
+| The phone can't reach your Mac over Tailscale when you scan the code | Wake your Mac, open Copus, check that **Allow iPhone access** is on, and check that Tailscale is running on both devices. |
+| **Can't reach your Mac. Trying again…**, or the same line with your Mac's name | The phone keeps trying on its own. Wake that Mac and open Copus. To use another paired Mac meanwhile, select **Switch** on it under **Your Macs**. |
 | **Pairing failed. Show a fresh code and try again.** | On your Mac, select **New code**, or **Show pairing code** if the code has expired, and scan again. |
 | **That code is not a Copus pairing code.** | Scan the code under **Pair your iPhone** in **Settings** > **iPhone**. |
 | **Access was revoked from the Mac.** | Pair the phone again with a new code. |
 | **No AI provider is set up yet. Set one up on your Mac.** | Open **Settings** > **AI Providers** on your Mac and sign in to a provider. |
+
+If **Relay** reads **Not connected**, check that your Mac is online and signed in to Copus under **Settings** > **Profile**. Copus reconnects to the relay on its own after a network drop.
 
 If **Tailscale** reads **Not running**, **Published to your devices** reads **Not yet**, or Copus shows an error when you switch on **Allow iPhone access**, start Tailscale on your Mac and sign in. Then switch **Allow iPhone access** off and on again.
 
@@ -90,6 +111,9 @@ If **Tailscale** reads **Not running**, **Published to your devices** reads **No
 - **Snooze is on the phone notification.** The bell on the phone's **Home** has no Snooze. Press and hold a reminder's notification to snooze it.
 - **Files you attach from your phone are copied to your Mac.** Copus keeps the copies in its data folder on your Mac. From the phone, you attach only files that are on the phone.
 - **The pairing stays on one phone.** Copus keeps the pairing in your iPhone's keychain, and the pairing doesn't move to a new phone or an iCloud backup.
+- **A Mac connects one way at a time.** Each Mac uses **Copus relay** or **Tailscale**, never both at once. One phone can still reach one Mac through the relay and another over Tailscale.
+- **The phone shows one Mac at a time.** You see a Mac's tasks, projects, and Home only while that Mac is on screen. When the phone can't reach the Mac on screen, it keeps trying that Mac until you switch.
+- **Each Mac pairs with its own code.** To add a Mac, scan the code on that Mac, even when another Mac on the same Copus account is already paired. The code carries that Mac's key, which is what keeps the relay from reading your messages.
 
 ## Related
 
