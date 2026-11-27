@@ -45,7 +45,7 @@ Say you keep a list of changes you want in an app's code, and you want each one 
 1. You start a team and tell the lead about the list and how you like changes designed and built. The lead writes the requirements, such as "every change gets a design you approve before anyone builds it" and "nothing merges until you review it". You approve them.
 2. In **Collaborate**, you work through the first few changes on the list with the lead. As the list grows, it proposes teammates, such as a Designer and a Developer, each with standing instructions drawn from what you told it. Later it proposes a scheduled teammate that reads the list twice a day for new changes.
 3. Under **Team folder**, you select **Add folder** and add the app's code folder. You set the team's **Sandbox level** to **Coding** and approve the build and test commands the team needs, so its sessions can work on the code.
-4. When the work runs the way you want, you turn on **Autonomous**. The scheduled teammate picks up new changes from the list. Each design, and a note for each finished branch saying what's left for you to do, arrives under **Ready**, read by the lead before it reaches you. When the lead needs your approval to go on, it asks under **Needs you**.
+4. When the work runs the way you want, you turn on **Autonomous**. The scheduled teammate picks up new changes from the list. The lead reads each design and each finished branch before it reaches you. Each design waits for your approval under **Needs you**, as a question from the lead with the design attached. A note for each finished branch, saying what's left for you to do, arrives under **Ready**.
 5. You answer questions, approve designs, and merge the branches yourself, as the requirements say. With nobody watching, the team can't push code.
 
 ## How the team holds your standard
@@ -97,9 +97,9 @@ A team does its own work with nobody watching, so its sessions run on **Autopilo
 
 ## Work with the team
 
-**Needs you** holds everything the team waits on you for, such as a question from the lead, a teammate or session to approve, or a website the team wants to use. The lead's chat also shows the requirements card, and the lead's questions and requests one at a time, above the message box. When something arrives, Copus sends a **Team needs you** notification. See [Notifications](/working/notifications).
+**Needs you** holds everything the team waits on you for, such as a question from the lead, a teammate or session to approve, or a website the team wants to use. When the lead hands you work that needs your answer, such as a design to approve, its question shows the work, and you select the work to open it. The lead's chat also shows the requirements card, and the lead's questions and requests one at a time, above the message box. When something arrives, Copus sends a **Team needs you** notification. See [Notifications](/working/notifications).
 
-**Ready** holds finished work, with the teammate who built it. Open a piece to read it, select **Give feedback to** the teammate who built it or someone else to talk about it, and select **Mark done** when you're finished with it. A conversation about a piece of work shows the work above the message box, and you select it to open the work again.
+**Ready** holds finished work, with the teammate who built it. Work the lead asks you about shows under its question in **Needs you** instead. Open a piece to read it, select **Give feedback to** the teammate who built it or someone else to talk about it, and select **Mark done** when you're finished with it. A conversation about a piece of work shows the work above the message box, and you select it to open the work again. When you answer or dismiss a question about a piece of work, or the lead closes that question, Copus marks the work done for you. Work marked done stays on its item's page, and comes back when a new version of it arrives.
 
 **Updates** shows what teammates post as they work. You can't reply there. To tell the team something, use a chat.
 
@@ -118,7 +118,7 @@ An item is one piece of the team's work, such as one chapter of a report. The te
 
 Select a status above the list to see only those items, or pick a teammate to see the items that teammate worked on last. Select an item to open it beside the list, where you can answer its cards and open its finished work. To rename, park or complete an item, ask the team lead.
 
-While the team runs on its own in **Autonomous**, Copus tells the team lead when an item has been **Idle** for 2 hours, once for each stretch it sits idle, so the lead can pick the work up again, park it, or complete it. On a parked item's return date, at 9:00 AM, the item comes back and Copus tells the team lead.
+While the team runs on its own in **Autonomous**, Copus tells the team lead when an item has been **Idle** for 30 minutes, once for each stretch it sits idle, so the lead can pick the work up again, park it, or complete it. On a parked item's return date, at 9:00 AM, the item comes back and Copus tells the team lead.
 
 ## Settings and permissions
 
