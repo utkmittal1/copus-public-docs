@@ -1,0 +1,105 @@
+---
+title: "Talk to Copus in Slack"
+sidebarTitle: "Copus in Slack"
+description: "Message Copus from a Slack DM with a Slack app of your own, called Copus Chat. Copus answers in the same DM and asks there before a step that needs your OK. Set up the app, use the /copus commands, and answer approvals from Slack."
+---
+
+Talk to Copus in Slack lets you message Copus from Slack. You make a small Slack app of your own, called Copus Chat, and send it a DM. Copus on your Mac takes each message into one of your Copus chats and answers in the same DM, with **Allow** and **Deny** buttons when a step needs your OK. Use it where Slack is the app you already have open, such as at work, or on a phone without the Copus iPhone app. Copus still does all the work on your Mac, so your Mac has to be awake with Copus open.
+
+This page covers how to:
+
+- [Check the requirements](#requirements)
+- [Set up Copus Chat](#set-up-copus-chat)
+- [Talk to Copus from Slack](#talk-to-copus-from-slack)
+- [Use the /copus commands](#use-the-copus-commands)
+- [Answer approvals from Slack](#answer-approvals-from-slack)
+- [Fix a connection or a missing reply](#fix-a-connection-or-a-missing-reply)
+- [Know where your messages are kept](#where-your-messages-are-kept)
+- [Limitations](#limitations)
+
+## Requirements
+
+- Copus is open on your Mac, and your Mac is awake.
+- You have set up an AI provider on your Mac.
+- You can create and install an app in your Slack workspace. Some workspaces need an owner to approve a new app first.
+
+Copus Chat is a separate app from the one Copus uses for the [Slack integration](/connections/integrations#connect-slack). It works whether or not you connected Slack under **Integrations**.
+
+## Set up Copus Chat
+
+<Steps>
+  <Step title="Create the app">
+    Open **Settings** > **Remote access** and find **Talk to Copus in Slack**. Under **Make the Copus Chat app**, select **Open Slack portal** to open Slack's app page. Choose **Create New App**, then **From a manifest**, and pick your workspace. Select **Copy** on the **App manifest** and paste it into Slack. Then open **Install App** in Slack and select **Install to Workspace**.
+  </Step>
+  <Step title="Paste the app's details">
+    On the app's **Basic Information** page in Slack, under **App-Level Tokens**, generate a token with `connections:write`, and paste it into **App token**. On the app's **OAuth & Permissions** page, copy the **Bot User OAuth Token** into **Bot token**. In Slack, open your profile, choose **⋯**, then **Copy member ID**, and paste it into **Your Slack member ID**. Select **Save**.
+  </Step>
+  <Step title="Switch it on">
+    Switch on **Talk to Copus in Slack**. Copus Chat sends you a DM that says "Connected", and **Status** reads **Connected to** with your workspace's name.
+  </Step>
+</Steps>
+
+Copus keeps both tokens in your Mac's keychain and never shows them again. To replace one, paste the new token and select **Save**.
+
+## Talk to Copus from Slack
+
+Send Copus Chat a DM the way you'd type a message in Copus. All your messages go to one Copus chat until you start another with `/copus new`. That chat appears in your chat list like any other, and **Chat** in **Settings** > **Remote access** opens it. You can carry on in the chat on your Mac. Copus answers a message you type there in the window, and a message you send from Slack in Slack.
+
+Copus answers once it has finished, in plain text, since Slack shows formatting such as tables as raw symbols. A long answer arrives as up to four messages. Charts, cards, and files stay on your Mac, and Copus names any file it made.
+
+Ask from Slack for a scheduled task or a digest, and Copus sets it up in the task's own conversation on your Mac, where you approve it, and Slack hears nothing more about it.
+
+Messages you send while your Mac is asleep or Copus is closed reach Copus when it connects again, joined into one message. After each message, Copus keeps your Mac from going to sleep for 30 minutes, so it can finish the reply.
+
+Copus answers only DMs from your member ID, and only those sent after "Connected". Anyone else in your workspace can find Copus Chat and message it, and Copus never answers them.
+
+## Use the /copus commands
+
+Type a command in your Copus Chat DM. Copus answers there.
+
+| Command | What it does |
+|---|---|
+| `/copus new` | Your next message starts a new chat |
+| `/copus stop` | Stops every reply still running to your Slack messages |
+| `/copus status` | Shows which chat Slack uses, whether a reply is running, and how many approvals wait |
+| `/copus chats` | Lists your five most recent chats, each with a button. Select one to send your Slack messages there, such as a chat you started on your Mac |
+| `/copus help` | Lists these commands |
+
+Typed anywhere other than your Copus Chat DM, a command gets only "Use /copus in your Copus Chat DM." Words such as "stop" or "new" sent as a plain message go to the chat like any other message. To change the model or the approval mode, use Copus on your Mac.
+
+## Answer approvals from Slack
+
+When a step in a chat you're running from Slack needs your OK, Copus sends the request to your DM, with the details the card shows on your Mac. Select **Allow** to let that one action run, or **Deny** to block it. Slack offers no **Always allow in this conversation**. Typing "allow" answers nothing.
+
+Three kinds of request stay on your Mac: a command outside the sandbox, new instructions for a scheduled task, and a task approval that gives a task new people or sites. For these, Copus Chat sends "This step needs your OK in Copus on your computer" with no buttons.
+
+Copus waits 10 minutes for your answer, as it does on your Mac, and then the request reads "That request expired". When you answer on your Mac instead, the Slack message reads "Answered in Copus". See [Approvals and permissions](/control/approvals-and-permissions).
+
+## Fix a connection or a missing reply
+
+When **Status** reads **Not connected**, the line under it says what's wrong:
+
+- A token or your member ID has a problem, and the line says how to fix it. Paste the new value and select **Save**.
+- **Copus couldn't reach Slack from this network.** Your network turned the connection away, or your Mac is offline. Copus keeps trying.
+- **Slack refused the connection**, with Slack's reason. Copus keeps trying.
+
+When a reply can't reach Slack after three tries, Copus raises a **Connector broken** notification in the bell, and the reply waits in its chat on your Mac. When a reply fails in Copus, such as when your AI provider's sign-in expired, Copus Chat sends "That didn't work. The details are in Copus on your computer." While Copus is signed out on your Mac, Copus Chat asks you to sign in there and send the message again.
+
+## Where your messages are kept
+
+Your messages to Copus Chat, its replies, and its approval requests with their details live in your Slack workspace, under that workspace's rules. In a work workspace, your employer can keep and export them, including anything Copus says about your personal mail, calendar, or files. Copus's server never sees them. See [Your data stays local](/control/your-data-stays-local).
+
+The [Home page](/working/before-you-ask) leaves your Copus Chat DM out, so Copus's replies never show up there as messages waiting on you.
+
+## Limitations
+
+- **Copus reads only words.** When you send a file or a photo, Copus Chat says it can read only the words, and any words you sent with it still reach the chat.
+- **A `/copus` command needs Copus running.** While Copus is closed or your Mac is asleep, Slack says the app didn't respond, and the command is lost. A plain message waits for Copus.
+- **Copus can miss some messages sent while it was away.** When it connects again, it reads up to the 100 newest messages it hasn't handled, and leaves out replies inside a thread.
+- **One person per app.** Copus Chat answers only the member ID you pasted.
+
+## Related
+
+- [Copus on your iPhone](/working/iphone): the full Copus app on your phone
+- [Approvals and permissions](/control/approvals-and-permissions): what Copus asks before it acts
+- [Integrations](/connections/integrations#connect-slack): connecting Slack so Copus can read and post as you

@@ -68,6 +68,7 @@
           "working/reminders",
           "working/notifications",
           "working/iphone",
+          "working/slack-chat",
           "working/appearance"
         ]
       },

@@ -145,6 +145,8 @@ When the action has a scope, Copus names it on the middle button. Approve a `pip
 
 Once you've used that button, Copus lists everything you allowed in the conversation's **Allowed tools** panel, each as a chip. Remove a chip and Copus asks about that action again. What you allow holds for that one conversation, including after you close Copus and come back to it. Copus never applies it to another conversation.
 
+When you [talk to Copus in Slack](/working/slack-chat), Copus also sends the requests in that chat to your Copus Chat DM, with **Allow** and **Deny**. Three kinds wait for you on your Mac: a command outside the sandbox, new instructions for a scheduled task, and a task approval that gives a task new people or sites.
+
 <Warning>
   Copus waits 10 minutes for your answer to a request. After that, Copus skips the action and marks the card **Not answered**. Select **Check in** on the card when you're back, and Copus picks the task back up and asks you again. In a task you started from a next step on the Home page, Copus also marks the item **Needs you**.
 </Warning>
@@ -178,7 +180,7 @@ Copus also refuses every file in the folders it keeps shut, such as `~/.ssh` or 
 
 **Copus asks about sign-ins and your own Chrome in every mode.** Copus leaves both to you, in **Manual**, on **Autopilot**, and on **Full access**.
 
-**Email, calendar changes and Drive sharing always wait for you.** Copus shows you a card in the conversation for an email, an event you create, change or cancel, an answer to an invite, a Drive share or removal, and a comment on a Drive file. You review the card, and the action happens when you select its button. On an email card, select **Save as draft** to put the email in your Gmail drafts instead of sending it. A Slack message waits on a card the same way, and Copus can't schedule a Slack message. A run of a scheduled task can email and invite only the people you approved for its task. See [Scheduled tasks](/autonomous/autonomous-tasks).
+**Email, calendar changes and Drive sharing always wait for you.** Copus shows you a card in the conversation for an email, an event you create, change or cancel, an answer to an invite, a Drive share or removal, and a comment on a Drive file. You review the card, and the action happens when you select its button. On an email card, select **Save as draft** to put the email in your Gmail drafts instead of sending it. A Slack message Copus posts for you waits on a card the same way, and Copus can't schedule a Slack message. When you [talk to Copus in Slack](/working/slack-chat), Copus Chat answers you in its own DM with no card. A run of a scheduled task can email and invite only the people you approved for its task. See [Scheduled tasks](/autonomous/autonomous-tasks).
 
 <Note>
   Copus starts no work from your mail and Slack on its own. It lists what needs you on the Home page, and a task starts only when you pick a next step there. That task runs in the mode set by **New tasks start in** when Copus creates it, and you can't switch its mode afterwards. A meeting prep you ask for with **Prep this meeting** runs on **Autopilot**, and only reads your connected apps. See [The Home page](/working/before-you-ask).
