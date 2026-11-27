@@ -39,13 +39,13 @@ Copus Chat is a separate app from the one Copus uses for the [Slack integration]
   </Step>
 </Steps>
 
-Copus keeps both tokens in your Mac's keychain and never shows them again. To replace one, paste the new token and select **Save**.
+Copus keeps both tokens in your Mac's keychain and never shows them again. To replace one, paste the new token and select **Save**. Switching **Talk to Copus in Slack** off leaves both tokens in the keychain. To make them stop working, remove Copus Chat from your Slack workspace.
 
 ## Talk to Copus from Slack
 
 Send Copus Chat a DM the way you'd type a message in Copus. All your messages go to one Copus chat until you start another with `/copus new`. That chat appears in your chat list like any other, and **Chat** in **Settings** > **Remote access** opens it. You can carry on in the chat on your Mac. Copus answers a message you type there in the window, and a message you send from Slack in Slack.
 
-Copus answers once it has finished, in plain text, since Slack shows formatting such as tables as raw symbols. A long answer arrives as up to four messages. Charts, cards, and files stay on your Mac, and Copus names any file it made.
+Copus answers once it has finished, in plain text, since Slack shows formatting such as tables as raw symbols. A long answer arrives as up to four messages. Charts, cards, and files stay on your Mac, and Copus names any file it made. To send an email or a Slack message Copus drafted, select the button on its card in Copus on your Mac.
 
 Ask from Slack for a scheduled task or a digest, and Copus sets it up in the task's own conversation on your Mac, where you approve it, and Slack hears nothing more about it.
 
@@ -69,7 +69,7 @@ Typed anywhere other than your Copus Chat DM, a command gets only "Use /copus in
 
 ## Answer approvals from Slack
 
-When a step in a chat you're running from Slack needs your OK, Copus sends the request to your DM, with the details the card shows on your Mac. Select **Allow** to let that one action run, or **Deny** to block it. Slack offers no **Always allow in this conversation**. Typing "allow" answers nothing.
+When a step in a chat you're running from Slack needs your OK, Copus sends the request to your DM, with the details the card shows on your Mac. Select **Allow** to let that one action run, or **Deny** to block it. The Slack message has no **Always allow in this conversation**. Typing "allow" answers nothing.
 
 Three kinds of request stay on your Mac: a command outside the sandbox, new instructions for a scheduled task, and a task approval that gives a task new people or sites. For these, Copus Chat sends "This step needs your OK in Copus on your computer" with no buttons.
 
@@ -83,7 +83,7 @@ When **Status** reads **Not connected**, the line under it says what's wrong:
 - **Copus couldn't reach Slack from this network.** Your network turned the connection away, or your Mac is offline. Copus keeps trying.
 - **Slack refused the connection**, with Slack's reason. Copus keeps trying.
 
-When a reply can't reach Slack after three tries, Copus raises a **Connector broken** notification in the bell, and the reply waits in its chat on your Mac. When a reply fails in Copus, such as when your AI provider's sign-in expired, Copus Chat sends "That didn't work. The details are in Copus on your computer." While Copus is signed out on your Mac, Copus Chat asks you to sign in there and send the message again.
+When a message can't reach Slack after three tries, Copus raises a **Connector broken** notification in the bell, titled "Copus couldn't answer in Slack", and the reply waits in its chat on your Mac. When a reply fails in Copus, such as when your AI provider's sign-in expired, Copus Chat sends "That didn't work. The details are in Copus on your computer." While Copus is signed out on your Mac, Copus Chat asks you to sign in there and send the message again.
 
 ## Where your messages are kept
 

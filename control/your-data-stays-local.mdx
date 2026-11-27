@@ -56,7 +56,7 @@ For a password, API key, or access token you saved under **Secrets**, and for an
 
 ## Where your credentials live
 
-Copus saves every password, API key, and access token you save under **Secrets** into your Mac's own keychain, and passes the value only to the one command that needs it. If the keychain refuses a value, Copus fails the save and keeps no plain-text copy. Copus stores the credential behind every integration you connect the same way, and the two tokens of the Copus Chat app you [talk to Copus in Slack](/working/slack-chat) through. See [Secrets](/connections/secrets).
+Copus saves every password, API key, and access token you save under **Secrets** into your Mac's own keychain, and passes the value only to the one command that needs it. If the keychain refuses a value, Copus fails the save and keeps no plain-text copy. Copus stores the credential behind every integration you connect the same way. It keeps the two tokens of your [Copus Chat](/working/slack-chat) app there too. See [Secrets](/connections/secrets).
 
 Copus's own Claude Code and Codex keep their sign-ins in files instead, both inside `CopusData`. A Claude Code or Codex a plugin brings signs in with the plugin's company login, and Copus gives it no copy of your Claude or ChatGPT sign-in.
 
