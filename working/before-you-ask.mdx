@@ -4,7 +4,7 @@ sidebarTitle: "Home page"
 description: "Copus reads your mail and Slack and lists what needs you on the Home page, each item with a summary and up to three next steps. Copus starts nothing until you pick a step. Learn what Copus puts on Home, how to act on an item, what Copus learns from your choices, and how to stop it reading."
 ---
 
-The Home page lists what needs you in your mail and chat. Every 15 minutes, Copus reads what changed in your Gmail and Slack and writes an item for each thing you'd want to act on or know about. An item is a short title, a summary, and up to three next steps, such as "Reply to Priya accepting Thursday". Copus starts no work and drafts nothing until you pick a step. Beside the list, **Coming up** shows your meetings and reminders for the rest of the day.
+The Home page lists what needs you in your mail and chat. Every 15 minutes, Copus reads what changed in your Gmail and Slack and writes an item for each thing waiting on you. An item is a short title, a summary, and up to three next steps, such as "Reply to Priya accepting Thursday". Copus starts no work and drafts nothing until you pick a step. Beside the list, **Coming up** shows your meetings and reminders for the rest of the day.
 
 This page covers what Copus puts on Home, how to act on an item, and how to stop Copus reading your apps. For tasks you start yourself, see [How Copus works](/concepts/how-copus-works).
 
@@ -43,8 +43,8 @@ Copus finds what needs you in Gmail and Slack. Google Calendar fills **Coming up
 
 | App | What Copus does with it |
 |---|---|
-| Gmail | Reads every thread that changes, except mail Gmail files under Promotions, Social, or Forums, and writes an item when a thread asks something of you or brings news you'd want |
-| Slack | Reads new messages in your DMs and group DMs, threads you started or replied in, and the channels Copus reads, plus any message that tags you. Writes an item when a conversation asks something of you or brings news you'd want. Leaves out other channels, messages from bots unless they tag you, and your DM with Copus Chat, the app you [talk to Copus in Slack](/working/slack-chat) through |
+| Gmail | Reads every thread that changes, except mail Gmail files under Promotions, Social, or Forums, and writes an item when a thread waits on you |
+| Slack | Reads new messages in your DMs and group DMs, threads you started or replied in, and the channels Copus reads, plus any message that tags you. Writes an item when a conversation waits on you. Leaves out other channels, messages from bots unless they tag you, and your DM with Copus Chat, the app you [talk to Copus in Slack](/working/slack-chat) through |
 | Google Calendar | Shows today's meetings in the **Coming up** box on the Home page, each with its prep if you asked for one. Also checks a proposed event for clashes |
 | Google Drive | Gives Copus access to your files while it works on a task |
 
@@ -74,7 +74,7 @@ To have Copus read Slack, connect Slack on its card in **Settings** > **Integrat
 When you first connect Google, Copus reads your mailbox once to learn about you:
 
 1. Copus reads your recent sent mail and builds your People list. The people you write to most, and most recently, rank highest.
-2. Copus reads your recent threads with the people at the top of your People list, and writes your first items from them: one for each ask still open, and news only from the last three days. At the same time, Copus writes a guide to how you write and saves facts about you to your [memory](/context/memory).
+2. Copus reads your recent threads with the people at the top of your People list, and writes your first items from them, one for each ask still waiting on you. At the same time, Copus writes a guide to how you write and saves facts about you to your [memory](/context/memory).
 
 When **Messages for Home** turns on for Slack, Copus reads Slack once in the same way. It lists your channels, DMs, and group DMs, and reads up to 1,000 of your own messages from the last 90 days to rank your people and channels. Then it writes a guide to how you write in Slack, and writes its first items from the last 14 days of your DMs with people at the top of your People list, your threads, and messages that tag you.
 
@@ -82,20 +82,23 @@ To see and edit what Copus learned, see [What Copus learns about you](/context/w
 
 ## What Copus puts on Home
 
-Copus writes an item when an email thread or a Slack conversation:
+Copus writes an item only when an email thread or a Slack conversation waits on you:
 
-- Asks something of you, such as a question, a request, an invitation, or a decision
-- Brings news or a change of plans you'd want to know, even with nothing to do, such as a meeting that moved
+- Someone can't move until you decide, approve, review, or send something
+- Someone asks you a question or makes a request of you
+- You said you'd do something and haven't done it yet, or an answer came back that you now have to act on
 
-Copus skips thank-yous, receipts, sign-up confirmations, cold pitches, newsletters, your own messages, and most mail sent in bulk.
+In a group DM, a channel, or an email, an ask is yours only when it names or tags you, or answers something you asked. Copus leaves out asks made to the group or to someone else, and email you're only copied on.
 
-Each item has up to three next steps. A step can be any kind of work: a reply, a document, research, a calendar event, or two things in order, such as "Check the numbers, then reply to Priya". When there's a choice to make, the steps take different positions, such as "Accept Thursday", "Ask for next week", and "Decline". News with nothing to do gets no steps.
+Copus skips news, status updates, decisions others made, moved or cancelled meetings, announcements, FYIs, thank-yous, receipts, sign-up confirmations, cold pitches, newsletters, your own messages, and most mail sent in bulk. An automated notice gets an item only when it asks you to do something by a date, such as a form that's due. Copus also skips an ask once you've answered it, or written in the conversation after it with nothing new asked of you since, and a live ping whose moment passed before Copus read it, such as "Can you hop on a call?"
+
+Each item has one to three next steps. A step can be any kind of work: a reply, a document, research, a calendar event, or two things in order, such as "Check the numbers, then reply to Priya". When there's a choice to make, the steps take different positions, such as "Accept Thursday", "Ask for next week", and "Decline".
 
 One item can cover several emails and Slack conversations. Copus puts them on one item when you'd handle them together, such as messages from different people about the same event or plan, and keeps apart asks you'd answer separately. When an item covers more than one conversation, each step names the one it's for, such as "Accept Thursday · email to Priya".
 
-When a new message arrives on a conversation already on Home, Copus rewrites that item's title, summary, and steps. When you reply yourself in Gmail or Slack, the next check reads your reply. If your reply settles the item, Copus takes it off Home. If the conversation moved on, Copus rewrites the item to where it stands now.
+When a new message arrives on a conversation already on Home, Copus rewrites that item's title, summary, and steps. Copus takes the item off Home when the new message settles the ask, whether it's your own reply in Gmail or Slack or someone else's, or when the ask's moment has passed. If the conversation moved on and still waits on you, Copus rewrites the item to where it stands now.
 
-Once a day, Copus looks back over the last 7 days for conversations that went quiet: email threads with no reply for three days or more, and Slack and other chat conversations with none for a day or more. When someone is waiting on you, or you're waiting on someone, Copus writes an item with steps such as "Reply to Lee with the signed contract" or "Nudge Dan about the venue". Copus leaves a quiet conversation alone when the silence has a reason, such as a settled matter.
+Once a day, Copus looks back over the last 7 days for conversations that went quiet: email threads with no reply for three days or more, and Slack and other chat conversations with none for a day or more. When someone is waiting on you, or you're waiting on someone, Copus writes an item with steps such as "Reply to Lee with the signed contract" or "Nudge Dan about the venue". Copus leaves a quiet conversation alone when the silence has a reason, such as a settled matter, and skips an ask that wasn't made to you.
 
 ### Meetings
 
@@ -140,7 +143,7 @@ An item leaves Home when:
 - You send an email or a Slack message from its chat.
 - You select **Done** at the top of the item. Its task stays in the sidebar.
 - You select the thumbs down beside **Was this worth showing?**, optionally say what should change, and select **Remove from Home**.
-- Your own reply in Gmail or Slack settles it, at the next check.
+- A new message settles it, from you or someone else, or shows its moment has passed, at the next check.
 - Seven days pass with no new message on it and no message from you in its chat.
 
 Saving a draft, creating an event, or answering an invitation from the item's chat leaves the item on Home. A later message on a conversation whose item left Home can bring a new item.
