@@ -31,7 +31,7 @@ This page covers how to:
 1. Open **Settings** > **Remote access**, and select the **iPhone app** card.
 2. Under **Access**, switch on **Allow iPhone access**.
 3. Under **Connect through**, pick **Copus relay** or **Tailscale**.
-4. Check the status rows. With **Copus relay**, **Relay** reads **Connected**. With **Tailscale**, **Tailscale** reads **Running** and **Published to your devices** reads **Yes**. Once you pair, the card reads how many phones are paired, or **Can't connect** when the phone can't reach this Mac.
+4. Check the status rows. With **Copus relay**, **Relay** reads **Connected**. With **Tailscale**, **Tailscale** reads **Running** and **Published to your devices** reads **Yes**. The card reads **Off** while access is off, **Can't connect** while the relay or Tailscale is down, **No phone paired** until you pair one, and then how many phones are paired, such as **1 phone paired**. It reads **Pair again** when every paired phone was paired the other way.
 
 **Copus relay** is a server Copus runs at getcopus.ai that passes messages between your Mac and your phone. Your Mac connects out to the relay, the same way it reaches getcopus.ai to sign in. So your phone can reach a Mac on a network that refuses connections from outside, such as a work network, and the Mac needs nothing else installed. Your Mac and your phone encrypt every message with keys only they hold, so the relay passes the messages along without being able to read them. Copus starts on **Copus relay**.
 

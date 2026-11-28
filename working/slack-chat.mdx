@@ -35,7 +35,7 @@ Copus Chat is a separate app from the one Copus uses for the [Slack integration]
     The fields are under **App details**. On the app's **Basic Information** page in Slack, under **App-Level Tokens**, generate a token with `connections:write`, and paste it into **App token**. On the app's **OAuth & Permissions** page, copy the **Bot User OAuth Token** into **Bot token**. In Slack, open your profile, choose **⋯**, then **Copy member ID**, and paste it into **Your Slack member ID**. Select **Save**.
   </Step>
   <Step title="Switch it on">
-    Switch on **Talk to Copus in Slack**. Copus Chat sends you a DM that says "Connected", and the card reads **Connected to** with your workspace's name.
+    Under **Connection**, below **App details**, switch on **Talk to Copus in Slack**. Copus Chat sends you a DM that says "Connected", and the card reads **Connected to** with your workspace's name.
   </Step>
 </Steps>
 
@@ -77,7 +77,7 @@ Copus waits 10 minutes for your answer, as it does on your Mac, and then the req
 
 ## Fix a connection or a missing reply
 
-When the card reads **Not connected**, its panel says what's wrong under the switch:
+When the card reads **Not connected**, its panel says what's wrong under the switch, in **Connection** below **App details**:
 
 - A token or your member ID has a problem, and the panel says how to fix it. Paste the new value and select **Save**.
 - **Copus couldn't reach Slack from this network.** Your network turned the connection away, or your Mac is offline. Copus keeps trying.
