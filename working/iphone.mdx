@@ -31,7 +31,7 @@ This page covers how to:
 1. Open **Settings** > **Remote access**, and select the **iPhone app** card.
 2. Under **Access**, switch on **Allow iPhone access**.
 3. Under **Connect through**, pick **Copus relay** or **Tailscale**.
-4. Check the status rows. With **Copus relay**, **Relay** reads **Connected**. With **Tailscale**, **Tailscale** reads **Running** and **Published to your devices** reads **Yes**.
+4. Check the status rows. With **Copus relay**, **Relay** reads **Connected**. With **Tailscale**, **Tailscale** reads **Running** and **Published to your devices** reads **Yes**. Once you pair, the card reads how many phones are paired, or **Can't connect** when the phone can't reach this Mac.
 
 **Copus relay** is a server Copus runs at getcopus.ai that passes messages between your Mac and your phone. Your Mac connects out to the relay, the same way it reaches getcopus.ai to sign in. So your phone can reach a Mac on a network that refuses connections from outside, such as a work network, and the Mac needs nothing else installed. Your Mac and your phone encrypt every message with keys only they hold, so the relay passes the messages along without being able to read them. Copus starts on **Copus relay**.
 
@@ -88,11 +88,11 @@ To unpair from the phone, open the app's menu, select the row at the bottom to o
 
 | What the phone shows | What to do |
 |---|---|
-| **Copus couldn't reach your Mac through the relay. Check that it's awake with Copus open.** | Wake your Mac, open Copus, and on the **iPhone app** card in **Settings** > **Remote access**, check that **Allow iPhone access** is on and **Relay** reads **Connected**. |
-| The phone can't reach your Mac over Tailscale when you scan the code | Wake your Mac, open Copus, check that **Allow iPhone access** is on, and check that Tailscale is running on both devices. |
+| **Copus couldn't reach your Mac through the relay. Check that it's awake with Copus open.** | Wake your Mac, open Copus, and in the **iPhone app** card's panel in **Settings** > **Remote access**, check that **Allow iPhone access** is on and **Relay** reads **Connected**. |
+| The phone can't reach your Mac over Tailscale when you scan the code | Wake your Mac, open Copus, check that **Allow iPhone access** is on in the **iPhone app** card's panel, and check that Tailscale is running on both devices. |
 | **Can't reach your Mac. Trying again…**, or the same line with your Mac's name | The phone keeps trying on its own. Wake that Mac and open Copus. To use another paired Mac meanwhile, select **Switch** on it under **Your Macs**. |
 | **Pairing failed. Show a fresh code and try again.** | On your Mac, select **New code**, or **Show pairing code** if the code has expired, and scan again. |
-| **That code is not a Copus pairing code.** | Scan the code under **Pair a phone** on the **iPhone app** card in **Settings** > **Remote access**. |
+| **That code is not a Copus pairing code.** | Scan the code under **Pair a phone** in the **iPhone app** card's panel in **Settings** > **Remote access**. |
 | **Access was revoked from the Mac.** | Pair the phone again with a new code. |
 | **No AI provider is set up yet. Set one up on your Mac.** | Open **Settings** > **AI Providers** on your Mac and sign in to a provider. |
 
