@@ -1,10 +1,10 @@
 ---
 title: "Talk to Copus in Slack"
 sidebarTitle: "Copus in Slack"
-description: "Message Copus from a Slack DM with a Slack app of your own, called Copus Chat. Copus answers in the same DM and asks there before a step that needs your OK. Set up the app, use the /copus commands, and answer approvals from Slack."
+description: "Message Copus from a Slack DM with a Slack app of your own, called Copus Chat. Copus answers in the same DM on Autopilot, and asks there before it sends, posts, deletes, or shares something in a connected app. Set up the app, use the /copus commands, and answer approvals from Slack."
 ---
 
-Talk to Copus in Slack lets you message Copus from Slack. You make a small Slack app of your own, called Copus Chat, and send it a DM. Copus on your Mac takes each message into one of your Copus chats and answers in the same DM, with **Allow** and **Deny** buttons when a step needs your OK. Use it where Slack is the app you already have open, such as at work, or on a phone without the Copus iPhone app. Copus still does all the work on your Mac, so your Mac has to be awake with Copus open.
+Talk to Copus in Slack lets you message Copus from Slack. You make a small Slack app of your own, called Copus Chat, and send it a DM. Copus on your Mac takes each message into one of your Copus chats and answers in the same DM. That chat runs on [Autopilot](/control/approvals-and-permissions), so Copus runs commands and makes most changes without asking, and sends **Allow** and **Deny** buttons to the DM before it sends, posts, deletes, or shares something in a connected app. Use it where Slack is the app you already have open, such as at work, or on a phone without the Copus iPhone app. Copus still does all the work on your Mac, so your Mac has to be awake with Copus open.
 
 This page covers how to:
 
@@ -43,7 +43,7 @@ Copus keeps both tokens in your Mac's keychain and never shows them again. To re
 
 ## Talk to Copus from Slack
 
-Send Copus Chat a DM the way you'd type a message in Copus. All your messages go to one Copus chat until you start another with `/copus new`. That chat appears in your chat list like any other, and **Chat** in **Settings** > **Remote access** opens it. You can carry on in the chat on your Mac. Copus answers a message you type there in the window, and a message you send from Slack in Slack.
+Send Copus Chat a DM the way you'd type a message in Copus. All your messages go to one Copus chat until you start another with `/copus new`. A chat Slack starts appears in your chat list with a title that begins "Slack chat:", and **Chat** in **Settings** > **Remote access** opens the one Slack uses. While Slack uses a chat, it runs on Autopilot and has no approval mode picker, and you can't move it into a project linked to a folder. Once Slack moves to another chat, the old one gets its picker back and keeps Autopilot until you change it. You can carry on in the chat on your Mac. Copus answers a message you type there in the window, and a message you send from Slack in Slack.
 
 Copus answers once it has finished, in plain text, since Slack shows formatting such as tables as raw symbols. A long answer arrives as up to four messages. Charts, cards, and files stay on your Mac, and Copus names any file it made. To send an email or a Slack message Copus drafted, select the button on its card in Copus on your Mac.
 
@@ -65,7 +65,7 @@ Type a command in your Copus Chat DM. Copus answers there.
 | `/copus chats` | Lists your five most recent chats, each with a button. Select one to send your Slack messages there, such as a chat you started on your Mac |
 | `/copus help` | Lists these commands |
 
-Typed anywhere other than your Copus Chat DM, a command gets only "Use /copus in your Copus Chat DM." Words such as "stop" or "new" sent as a plain message go to the chat like any other message. To change the model or the approval mode, use Copus on your Mac.
+Typed anywhere other than your Copus Chat DM, a command gets only "Use /copus in your Copus Chat DM." Words such as "stop" or "new" sent as a plain message go to the chat like any other message. To change the model, use Copus on your Mac.
 
 ## Answer approvals from Slack
 
