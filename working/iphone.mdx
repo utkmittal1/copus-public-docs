@@ -28,8 +28,8 @@ This page covers how to:
 
 ## Turn on iPhone access on your Mac
 
-1. Open **Settings** > **Remote access**.
-2. Switch on **Allow iPhone access**.
+1. Open **Settings** > **Remote access**, and select the **iPhone app** card.
+2. Under **Access**, switch on **Allow iPhone access**.
 3. Under **Connect through**, pick **Copus relay** or **Tailscale**.
 4. Check the status rows. With **Copus relay**, **Relay** reads **Connected**. With **Tailscale**, **Tailscale** reads **Running** and **Published to your devices** reads **Yes**.
 
@@ -37,11 +37,11 @@ This page covers how to:
 
 **Tailscale** is a private network that links your own devices. With **Tailscale** picked, Copus listens for your phone only on your Mac's Tailscale address, and opens nothing to your local network or the internet.
 
-A Mac connects one way at a time. When you switch, phones paired the other way show **Pair again to connect through the relay** or **Pair again to connect through Tailscale** under **Paired devices**, and reach the Mac again once you pair them again or switch back. When you switch **Allow iPhone access** off, Copus disconnects every phone.
+A Mac connects one way at a time. When you switch, phones paired the other way show **Pair again to connect through the relay** or **Pair again to connect through Tailscale** under **Paired phones**, and reach the Mac again once you pair them again or switch back. When you switch **Allow iPhone access** off, Copus disconnects every phone.
 
 ## Pair your iPhone
 
-1. On your Mac, under **Pair your iPhone**, select **Show pairing code**.
+1. On your Mac, under **Pair a phone** in the **iPhone app** card's panel, select **Show pairing code**.
 2. On your iPhone, open the Copus app. The app shows **Pair with your Mac**.
 3. Allow the camera, and scan the code on your Mac.
 
@@ -51,7 +51,7 @@ The app opens as soon as pairing succeeds. Each pairing code works once and expi
 
 Pair each Mac you run Copus on, such as a home Mac and a work laptop, to reach any of them from one phone. Each Mac keeps its own tasks, projects, and Home page, and the phone shows one Mac at a time.
 
-1. On the other Mac, [turn on iPhone access](#turn-on-iphone-access-on-your-mac), and under **Pair your iPhone**, select **Show pairing code**.
+1. On the other Mac, [turn on iPhone access](#turn-on-iphone-access-on-your-mac), and under **Pair a phone**, select **Show pairing code**.
 2. On the phone, open the app's menu, and select the row at the bottom to open **Your Mac**.
 3. Select **Pair another Mac**, and scan the code on the other Mac.
 
@@ -80,19 +80,19 @@ Every other notification stays in the bell on **Home**, where you see it when yo
 
 ## Revoke or unpair a phone
 
-To cut a phone off, open **Settings** > **Remote access** on your Mac, find the phone under **Paired devices**, and select **Revoke**. Copus removes the phone and refuses its next request, which closes the phone's connection. Revoking on one Mac cuts the phone off from that Mac only, and stops that Mac's notifications. The next time the phone connects to that Mac, it shows **Access was revoked from the Mac.**, and **Your Macs** shows that Mac as **Revoked**. You can pair the phone again with a new code.
+To cut a phone off, open **Settings** > **Remote access** on your Mac, select the **iPhone app** card, find the phone under **Paired phones**, and select **Revoke**. Copus removes the phone and refuses its next request, which closes the phone's connection. Revoking on one Mac cuts the phone off from that Mac only, and stops that Mac's notifications. The next time the phone connects to that Mac, it shows **Access was revoked from the Mac.**, and **Your Macs** shows that Mac as **Revoked**. You can pair the phone again with a new code.
 
-To unpair from the phone, open the app's menu, select the row at the bottom to open **Your Mac**, and select **Unpair** on the Mac's row. The phone forgets that Mac, and the Mac keeps the phone in its **Paired devices** list. Revoke the phone on that Mac as well. Until you do, the phone still receives that Mac's reminders and task notifications.
+To unpair from the phone, open the app's menu, select the row at the bottom to open **Your Mac**, and select **Unpair** on the Mac's row. The phone forgets that Mac, and the Mac keeps the phone in its **Paired phones** list. Revoke the phone on that Mac as well. Until you do, the phone still receives that Mac's reminders and task notifications.
 
 ## Fix a phone that can't connect
 
 | What the phone shows | What to do |
 |---|---|
-| **Copus couldn't reach your Mac through the relay. Check that it's awake with Copus open.** | Wake your Mac, open Copus, and check that **Allow iPhone access** is on and **Relay** reads **Connected**. |
+| **Copus couldn't reach your Mac through the relay. Check that it's awake with Copus open.** | Wake your Mac, open Copus, and on the **iPhone app** card in **Settings** > **Remote access**, check that **Allow iPhone access** is on and **Relay** reads **Connected**. |
 | The phone can't reach your Mac over Tailscale when you scan the code | Wake your Mac, open Copus, check that **Allow iPhone access** is on, and check that Tailscale is running on both devices. |
 | **Can't reach your Mac. Trying again…**, or the same line with your Mac's name | The phone keeps trying on its own. Wake that Mac and open Copus. To use another paired Mac meanwhile, select **Switch** on it under **Your Macs**. |
 | **Pairing failed. Show a fresh code and try again.** | On your Mac, select **New code**, or **Show pairing code** if the code has expired, and scan again. |
-| **That code is not a Copus pairing code.** | Scan the code under **Pair your iPhone** in **Settings** > **Remote access**. |
+| **That code is not a Copus pairing code.** | Scan the code under **Pair a phone** on the **iPhone app** card in **Settings** > **Remote access**. |
 | **Access was revoked from the Mac.** | Pair the phone again with a new code. |
 | **No AI provider is set up yet. Set one up on your Mac.** | Open **Settings** > **AI Providers** on your Mac and sign in to a provider. |
 

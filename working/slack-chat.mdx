@@ -29,13 +29,13 @@ Copus Chat is a separate app from the one Copus uses for the [Slack integration]
 
 <Steps>
   <Step title="Create the app">
-    Open **Settings** > **Remote access** and find **Talk to Copus in Slack**. Under **Make the Copus Chat app**, select **Open Slack portal** to open Slack's app page. Choose **Create New App**, then **From a manifest**, and pick your workspace. Select **Copy** on the **App manifest** and paste it into Slack. Then open **Install App** in Slack and select **Install to Workspace**.
+    Open **Settings** > **Remote access** and select the **Talk to Copus in Slack** card. Under **Make the Copus Chat app**, select **Open Slack portal** to open Slack's app page. Choose **Create New App**, then **From a manifest**, and pick your workspace. Select **Copy** on the **App manifest** and paste it into Slack. Then open **Install App** in Slack and select **Install to Workspace**.
   </Step>
   <Step title="Paste the app's details">
-    On the app's **Basic Information** page in Slack, under **App-Level Tokens**, generate a token with `connections:write`, and paste it into **App token**. On the app's **OAuth & Permissions** page, copy the **Bot User OAuth Token** into **Bot token**. In Slack, open your profile, choose **⋯**, then **Copy member ID**, and paste it into **Your Slack member ID**. Select **Save**.
+    The fields are under **App details**. On the app's **Basic Information** page in Slack, under **App-Level Tokens**, generate a token with `connections:write`, and paste it into **App token**. On the app's **OAuth & Permissions** page, copy the **Bot User OAuth Token** into **Bot token**. In Slack, open your profile, choose **⋯**, then **Copy member ID**, and paste it into **Your Slack member ID**. Select **Save**.
   </Step>
   <Step title="Switch it on">
-    Switch on **Talk to Copus in Slack**. Copus Chat sends you a DM that says "Connected", and **Status** reads **Connected to** with your workspace's name.
+    Switch on **Talk to Copus in Slack**. Copus Chat sends you a DM that says "Connected", and the card reads **Connected to** with your workspace's name.
   </Step>
 </Steps>
 
@@ -43,7 +43,7 @@ Copus keeps both tokens in your Mac's keychain and never shows them again. To re
 
 ## Talk to Copus from Slack
 
-Send Copus Chat a DM the way you'd type a message in Copus. All your messages go to one Copus chat until you start another with `/copus new`. That chat appears in your chat list like any other, and **Chat** in **Settings** > **Remote access** opens it. You can carry on in the chat on your Mac. Copus answers a message you type there in the window, and a message you send from Slack in Slack.
+Send Copus Chat a DM the way you'd type a message in Copus. All your messages go to one Copus chat until you start another with `/copus new`. A chat Slack starts appears in your chat list with a title that begins "Slack chat:". **Chat**, on the **Talk to Copus in Slack** card's panel in **Settings** > **Remote access**, opens the chat Slack uses. You can carry on in the chat on your Mac. Copus answers a message you type there in the window, and a message you send from Slack in Slack.
 
 Copus answers once it has finished, in plain text, since Slack shows formatting such as tables as raw symbols. A long answer arrives as up to four messages. Charts, cards, and files stay on your Mac, and Copus names any file it made. To send an email or a Slack message Copus drafted, select the button on its card in Copus on your Mac.
 
@@ -77,9 +77,9 @@ Copus waits 10 minutes for your answer, as it does on your Mac, and then the req
 
 ## Fix a connection or a missing reply
 
-When **Status** reads **Not connected**, the line under it says what's wrong:
+When the card reads **Not connected**, its panel says what's wrong under the switch:
 
-- A token or your member ID has a problem, and the line says how to fix it. Paste the new value and select **Save**.
+- A token or your member ID has a problem, and the panel says how to fix it. Paste the new value and select **Save**.
 - **Copus couldn't reach Slack from this network.** Your network turned the connection away, or your Mac is offline. Copus keeps trying.
 - **Slack refused the connection**, with Slack's reason. Copus keeps trying.
 
