@@ -1,11 +1,11 @@
 ---
 title: "Scheduled tasks"
-description: "A scheduled task is work Copus does on a schedule you agreed, or once at a set time. Ask for a scheduled task in a conversation, and Copus writes the instructions, runs the task at the time you settled, and keeps each result in the task's folder."
+description: "A scheduled task is work Copus does on a schedule you agreed, or once at a set time. Ask for a scheduled task in a conversation, and Copus writes the instructions, runs the task at the time you settled, keeps each result in the task's folder, and tells you about its runs on the Home page."
 ---
 
 A scheduled task is work Copus does at a time you agreed, either repeating on a schedule or once. It holds three things: instructions saying what each run should produce, a schedule saying when, and a folder the task keeps from one run to the next. Copus opens a fresh conversation for each run and gives it the instructions as its message.
 
-Your **Tasks** page also lists the tasks you start from a next step on the Home page, and the meeting preps you ask for. See [The Home page](/working/before-you-ask).
+Your **Tasks** page also lists the tasks for the items Copus finds in your mail and Slack, and the meeting preps you ask for. See [The Home page](/working/before-you-ask).
 
 This page covers how to:
 
@@ -16,7 +16,7 @@ This page covers how to:
 - [Read the schedule](#the-schedule-in-plain-english) Copus writes for you
 - [Find the task's folder](#the-tasks-folder) and what earlier runs left there
 - [Run, pause, and watch a task](#run-pause-and-watch-a-task)
-- [Make a task a digest](#digests), which shows on the Home page and can be read aloud
+- [Make a task a digest](#digests), which Copus posts on the Home page and can read aloud
 - [Rename or delete a task](#rename-or-delete-a-task)
 
 Make a scheduled task when you want the same result delivered again and again: a brief every weekday morning, a summary of last week every Monday, a check on your numbers at the start of each month. Make a task that runs once for work Copus should do at a set time while you're away, such as booking a tennis court tomorrow at 2. For a result you want now, start an ordinary task. To be told something at a time, with no work to do then, ask for a [reminder](/working/reminders).
@@ -61,13 +61,13 @@ Every run works from the instructions alone, so Copus writes them as a complete 
 
 A task that runs once does its work on one date you name, then stops. Ask for it the way you'd ask for any scheduled task, such as "Book the tennis court for me tomorrow at 2." Copus sets it up in the task's own conversation, with the same approval cards, and its schedule reads `Once · Sat Nov 7, 2:00 PM`.
 
-When the run delivers, the task's status becomes `Done`, and Copus sends a **Task done** notification with the start of what the run said. When the run fails for good, the status becomes `Failed`. To try again, select **Update task** and give the task a new date. **Run now** runs a task that runs once without using up its date, so the run on the date still happens.
+When the run delivers, the task's status becomes `Done`, and Copus tells you on the [Home page](/working/before-you-ask#messages-from-copus) what the run did, with a **Message in Home** notification. When the run fails for good, the status becomes `Failed`, and Copus tells you on Home what went wrong. To try again, select **Update task** and give the task a new date. **Run now** runs a task that runs once without using up its date, so the run on the date still happens.
 
 Before Copus makes a new scheduled task, it checks the tasks you already have. When one already does the work, Copus offers to reuse it, such as "Reuse your 'Book tennis court' task for Sat Nov 14, 2:00 PM?". Say yes, and the task gets the new date and keeps the people and sites you approved for it, so you approve nothing new. Copus never reuses a task without your yes. For a repeating task you already have, Copus tells you so and makes no second copy.
 
-A repeating task tells you nothing when a run delivers. To hear back after each run, say so when you ask for the task, such as "every Friday, book the court, and let me know", or ask later in the task's own conversation. You can also ask a run to tell you something only when it happens, such as "tell me only if no court is free". The run then sends you a **Task done** notification at that moment.
+Every run of a repeating task reports to Home, including tasks you set up in other conversations. Copus decides whether each run is worth a message, such as a run that failed or didn't start. To hear back after each run, say so when you ask for the task, such as "every Friday, book the court, and let me know", or ask later in the task's own conversation. Copus then posts on Home after each run, with a notification. You can also ask a run to tell you something only when it happens, such as "tell me only if no court is free". The run then sends you a **Task done** notification at that moment.
 
-A task that runs once, and a repeating task you asked to hear back from, also reach your iPhone if you paired one. If your Mac is off, asleep, or has Copus closed at the run's time, your phone warns you five minutes later that the run didn't start. The task runs when Copus is back. See [Copus on your iPhone](/working/iphone#get-notifications-on-your-phone).
+Copus's notifications about these runs also reach your iPhone if you paired one. For a task that runs once, or a repeating task you asked to hear back from, if your Mac is off, asleep, or has Copus closed at the run's time, your phone warns you five minutes later that the run didn't start. The task runs when Copus is back. See [Copus on your iPhone](/working/iphone#get-notifications-on-your-phone).
 
 <Note>
   If the task's AI provider is signed out or out of credit at the run's time, a task that runs once stays due, and runs as soon as the provider works again. If the date passes before you approve the task's setup, the task doesn't run, and Copus asks you for a new date when you approve.
@@ -95,7 +95,7 @@ The **Tasks** page holds your tasks on five tabs. Select **View all** under **Ta
 | Tab | What it lists |
 |---|---|
 | **Tasks you started** | The tasks you started yourself, newest activity first, under headings such as **Today** and **Yesterday** |
-| **Tasks Copus started** | The tasks you started from a next step on the Home page, and your meeting preps, under the headings **Needs your input**, **Ready for you**, **In progress**, **Meeting preps**, and **Earlier**. Select one to open it as a conversation. See [The Home page](/working/before-you-ask#act-on-an-item) |
+| **Tasks Copus started** | The tasks for the items Copus finds in your mail and Slack, and your meeting preps, under the headings **Needs your input**, **Ready for you**, **In progress**, **Meeting preps**, and **Earlier**. Select one to open it as a conversation. See [The Home page](/working/before-you-ask#act-on-an-item) |
 | **Scheduled** | Your scheduled tasks, apart from digests |
 | **Digests** | Your digests |
 | **Reminders** | Your [reminders](/working/reminders) still to go off |
@@ -161,7 +161,7 @@ A run card shows `Needs you` when the run stopped to ask you for something, `Fai
   Copus gives a run that stops part-way up to three attempts, with a wait between them, and the card counts them as `Attempt 2 of 3`. Copus cancels a run that shows no activity for a long stretch, so the task can move on, and then retries the run like any other failure. Copus waits out your provider's usage limit without spending an attempt.
 </Note>
 
-If several runs of a repeating task fail in a row, Copus stops the task and sets its status to `Failed`. Copus sends you a notification headed with the task's name and "stopped itself", and the task page reads "This task stopped itself after several runs failed in a row. Resume it once the cause is sorted." Fix the cause of the failures, then select **Resume**.
+If several runs of a repeating task fail in a row, Copus stops the task and sets its status to `Failed`. Copus tells you on the Home page, and the task page reads "This task stopped itself after several runs failed in a row. Resume it once the cause is sorted." Fix the cause of the failures, then select **Resume**.
 
 <Warning>
   Copus runs a scheduled task only while Copus is open and your Mac is on and awake. When you open Copus after it missed a slot, Copus runs the task once to catch up, then returns to the schedule. After a long gap with many missed slots, Copus still runs one catch-up run. For a task that runs once, or one you asked to hear back from, your iPhone tells you when a run is missed.
@@ -169,13 +169,13 @@ If several runs of a repeating task fail in a row, Copus stops the task and sets
 
 ## Digests
 
-A digest is a scheduled task whose result Copus shows on the Home page. Each run of a digest publishes what it made, and the **Digests** box under **Coming up** lists your digests. A digest can still email itself to you, like any scheduled task.
+A digest is a scheduled task whose result Copus brings to the Home page. Each run of a digest publishes what it made, and Copus posts a message on Home with its main points and a link to the full digest. When a digest can't run, Copus posts why and what fixes it, such as signing in to Gmail again. A digest can still email itself to you, like any scheduled task.
 
-To make one, ask for it in a conversation, such as "Every weekday at 7 AM, give me a digest of AI news." While you have no digests, you can also select **Set up a digest** on the Home page, and Copus suggests a few that fit you. Copus builds the first digest with you and saves it the same way as any scheduled task, and the approval card reads **Create digest**. To turn an existing task into a digest, or back, select **Update task** on its page and ask.
+To make one, ask for it in a conversation, such as "Every weekday at 7 AM, give me a digest of AI news." While you have no digests, Copus also offers once on Home to set one up, when the first read of your mailbox finishes. Copus builds the first digest with you and saves it the same way as any scheduled task, and the approval card reads **Create digest**. To turn an existing task into a digest, or back, select **Update task** on its page and ask.
 
-Select a digest in the box to read it. Select its speaker to have Copus read it aloud. Copus says which digest it is and when it was made, then reads a version written for listening, with the microphone off. Copus keeps reading while you move to another page. To stop, select the stop button at the top of the window.
+Select the link on a digest's message to open the full digest beside the conversation. Select its speaker to have Copus read it aloud. Copus says which digest it is and when it was made, then reads a version written for listening, with the microphone off. Copus keeps reading while you move to another page. To stop, select the stop button at the top of the window. In voice mode on Home, ask Copus to read you a digest, and Copus speaks the same version for listening.
 
-The box shows a digest once its newest run has published it. While a run is going, or when a digest needs you, its line says so, and selecting the line opens the task's page. To read an earlier digest, select **Open digest** on that run on the task's page. Copus leaves paused digests off the Home page. Select **See all digests** in the box to open the **Digests** tab of the **Tasks** page, which lists every digest.
+To read an earlier digest, select **Open digest** on that run on the task's page. The **Digests** tab of the **Tasks** page lists every digest.
 
 ## Rename or delete a task
 
@@ -185,7 +185,7 @@ Select **Task actions** in the header, then **Rename** or **Delete**. **Delete**
 
 <CardGroup cols={2}>
   <Card title="The Home page" icon="briefcase" href="/working/before-you-ask">
-    What Copus finds in your mail and Slack, and how you act on it.
+    Your conversation with Copus, and what it tells you about its background work.
   </Card>
   <Card title="The message box" icon="pencil" href="/working/describing-what-you-need">
     Dictating a request, and steering a job while it runs.

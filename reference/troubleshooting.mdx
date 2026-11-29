@@ -18,7 +18,7 @@ Jump to the group your problem sits in:
 
 <AccordionGroup>
   <Accordion title="The Home page shows Sign in to an AI provider">
-    You haven't signed in to an AI provider or saved a model API key, so Copus has nothing to run a task on. Until you do, the Home page shows the **Sign in to an AI provider** step in place of the message box. Select **Sign in**, then sign in to Claude Code or Codex, or paste an API key for Anthropic or OpenAI. You can also do this in **Settings** > **AI Providers**. [AI providers](/concepts/ai-providers) covers what each option needs.
+    You haven't signed in to an AI provider or saved a model API key, so Copus has nothing to run a task on. Until you do, the Home page shows the **Sign in to an AI provider** step in place of the conversation. Select **Sign in**, then sign in to Claude Code or Codex, or paste an API key for Anthropic or OpenAI. You can also do this in **Settings** > **AI Providers**. [AI providers](/concepts/ai-providers) covers what each option needs.
 
     If a plugin you added brings its own Claude Code or Codex, Copus doesn't show this step. The Home page opens as usual. Sign in to the plugin's provider from the plugin's banner or from its card in **Settings** > **AI Providers**.
   </Accordion>
@@ -29,8 +29,8 @@ Jump to the group your problem sits in:
     Select **Sign in** on the banner, and Copus opens the provider's sign-in. You can also sign in from **Settings** > **AI Providers**, where you choose which provider to use and where your API keys live.
   </Accordion>
 
-  <Accordion title="Could not start, or Could not send">
-    **Could not start** appears on the Home page when a task you send from its message box fails to open. **Could not send** appears at the bottom of a task when a message fails. Copus shows the reason under each, and the reason usually names the cause. If the reason points at your sign-in, select **Sign in** on the red banner, then send again.
+  <Accordion title="Could not send">
+    **Could not send** appears at the bottom of a task, or of the conversation on the Home page, when a message fails. Copus shows the reason under it, and the reason usually names the cause. If the reason points at your sign-in, select **Sign in** on the red banner, then send again.
   </Accordion>
 
   <Accordion title="A task says your provider is signed out or has no API key">
@@ -136,7 +136,7 @@ Jump to the group your problem sits in:
   </Accordion>
 
   <Accordion title="The Home page says Copus hasn't checked a mailbox or Slack">
-    Copus's last checks of that mailbox or of Slack failed, or its sign-in ended. The warning names it, such as `Copus hasn't checked Gmail since 9:30 AM.`, and Copus shows one warning for each one it checks that has a problem. A mailbox or Slack you turned off under **Sources** on **What Copus handles** shows none. The warning says why, and the info icon beside it holds what the failure said.
+    Copus's last checks of that mailbox or of Slack failed, or its sign-in ended. Copus posts a message on Home saying so, and a warning stays at the top of the column beside the conversation until it's fixed, or above the conversation in a narrow window. The warning names it, such as `Copus hasn't checked Gmail since 9:30 AM.`, and Copus shows one warning for each one it checks that has a problem. A mailbox or Slack you turned off under **Sources** on **What Copus handles** shows none. The warning says why, and the info icon beside it holds what the failure said.
 
     If the sign-in ended, Copus stops checking it until you sign in again. Select **Sign in** on the warning. For Gmail or Slack, Copus opens **Settings** > **Integrations**, where you reconnect Google or Slack. For a mailbox or chat a plugin brings, Copus opens the plugin's sign-in in a Terminal window. Once you sign in, Copus checks it again and the warning goes away.
 

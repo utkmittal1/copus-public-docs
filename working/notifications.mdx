@@ -3,7 +3,7 @@ title: "Notifications"
 description: "A notification tells you that work has finished, or that something needs a decision from you. See what each notification means, where it reaches you, and switch off the notifications you don't want."
 ---
 
-A notification tells you that work has finished, that something needs your decision, that something has broken, or that a reminder you set is due. Copus raises twelve kinds of notification, each with a switch of its own, and every kind is on until you switch it off.
+A notification tells you that work has finished, that something needs your decision, that something has broken, or that a reminder you set is due. Each kind of notification has a switch of its own, and every kind is on until you switch it off.
 
 This page covers how to:
 
@@ -22,16 +22,15 @@ This page covers how to:
 | Approval needed | When Copus needs your go-ahead to run a tool. |
 | Connector broken | When a connected tool stops working, or a message can't reach your [Copus Chat DM in Slack](/working/slack-chat). |
 | Reminder | When a reminder you set goes off. Reminders come at their time, even outside your notification hours. |
-| Task done | When a one-time task, or one you asked to hear from, finishes or has something to tell you. |
-| Run could not finish | When a run of a scheduled task stops before it delivers, or is skipped because its AI provider is signed out or out of credit. |
+| Task done | When a run of a scheduled task tells you something you asked it to tell you, at the moment it finds it. |
 | Run was refused something | When a run of a scheduled task needed a site or action you haven't approved for it. |
-| Task stopped itself | When a task stops on its own, after runs fail. |
 | Team needs you | When an AI team adds something to its Needs you, such as a question or something to approve. |
-| Ready for you | When a task you started from a next step on the Home page, or a meeting prep, is ready to review. |
-| Copus needs you | When a task you started from a next step on the Home page, or a meeting prep, is waiting on your answer or is stuck. |
+| Ready for you | When a meeting prep is ready for you. |
+| Copus needs you | When a meeting prep is waiting on your answer or is stuck. |
 | Memory cleanup suggested | When memory is getting long and Copus has cleanup suggestions to review. |
+| Message in Home | When Copus tells you on Home about work it did in the background, such as an email that needs you, a digest, or a finished task, and it's worth your attention now. |
 
-A scheduled task raises a notification when a run can't finish, is skipped, or is refused something, or when the task stops itself. A run that delivers raises **Task done** only for a task that runs once, or a repeating task you asked to hear back from. Any other run that delivers and was refused nothing raises nothing. See [Scheduled tasks](/autonomous/autonomous-tasks#run-a-task-once).
+Copus tells you on the [Home page](/working/before-you-ask#messages-from-copus) when a scheduled run finishes, fails, or doesn't start, when a task stops itself, when the task for an item or a task Home started needs you, and when its checks find something waiting on you. Copus decides which of those messages deserve a **Message in Home** notification, and always sends one for a scheduled task you asked to hear back from. **Settings** > **Notifications** also lists **Run could not finish** and **Task stopped itself**. Copus reports those runs on Home instead, so neither switch changes anything. See [Scheduled tasks](/autonomous/autonomous-tasks#run-a-task-once).
 
 An AI team notifies you in two ways. **Team needs you** arrives when the team needs something from you, such as an answer, a design to approve, or requirements to review. It also arrives when a scheduled teammate can't run because its AI provider is signed out or out of credit. **Agent responded** and **Approval needed** arrive from your own conversations with the team. Finished work that the lead doesn't ask you about waits under **Ready** on the team screen and raises no notification.
 
@@ -39,13 +38,12 @@ When you select a notification, Copus opens what the notification is about:
 
 - **Agent responded** and **Approval needed**: the conversation.
 - **Reminder**: the conversation you set the reminder in, or the Home page if you deleted that conversation.
-- **Task done**, **Run could not finish**, **Run was refused something**, and **Task stopped itself**: the task.
+- **Message in Home**: the Home page, at that message.
+- **Task done** and **Run was refused something**: the task.
 - **Team needs you**: the team.
-- **Connector broken**: **Settings** > **Integrations**. For a message that couldn't reach Slack, the chat Slack uses, or **Settings** > **Remote access** when there is none.
-- **Ready for you** and **Copus needs you**: the Home page, with the task's item open on **Chat**, or the task itself when no item on Home holds it.
+- **Connector broken**: **Settings** > **Integrations**. For a message that couldn't reach Slack, the Home page.
+- **Ready for you** and **Copus needs you**: the Home page, with the meeting prep open beside the conversation.
 - **Memory cleanup suggested**: **About you** > **Memory**, or the project or scheduled task whose memory is filling up.
-
-A new item on the Home page raises no notification. Copus notifies you about an item only once you start a task on it.
 
 ## Find where a notification reaches you
 
@@ -73,11 +71,11 @@ Copus plays a short chime when a notification arrives, while **Sound** is on.
 
 ### Your iPhone
 
-If you paired an iPhone, some notifications also reach it as phone notifications, even when your Mac is off: every **Reminder**, and for a task that runs once or one you asked to hear back from, **Task done**, **Run could not finish**, and **Task stopped itself**. Anything a scheduled run tells you because you asked it to also reaches the phone. For tasks that run once or that you asked to hear back from, your phone also warns you when a run didn't start because your Mac was off. See [Reminders](/working/reminders#reminders-on-your-iphone).
+If you paired an iPhone, some notifications also reach it as phone notifications: every **Reminder**, even when your Mac is off, every **Message in Home**, and every **Task done**. Selecting a **Message in Home** on the phone opens the phone's Home at that message. For tasks that run once or that you asked to hear back from, your phone also warns you when a run didn't start because your Mac was off. See [Reminders](/working/reminders#reminders-on-your-iphone).
 
 ## Switch a notification off
 
-Open **Settings** > **Notifications**. The **Events** section lists all twelve kinds, each with a switch. The **Delivery** section holds **In-app**, **Sound**, and **macOS banners**. **Sound** and **macOS banners** have switches, and **In-app** reads **Always on**.
+Open **Settings** > **Notifications**. The **Events** section lists every kind, each with a switch. The **Delivery** section holds **In-app**, **Sound**, and **macOS banners**. **Sound** and **macOS banners** have switches, and **In-app** reads **Always on**.
 
 When you switch off a row in **Events**, Copus stops raising that kind everywhere: in the bell, in a popup, in a banner, in the chime, and on your iPhone. Notifications of that kind already in the bell stay there.
 
@@ -108,7 +106,7 @@ Notification hours decide only when notifications reach you. An AI team in **Aut
 
 ## See when Copus skips a notification
 
-Copus skips **Agent responded** and **Approval needed** while their conversation is on screen and Copus has focus, on its own page or open on the team screen. Copus skips **Ready for you** and **Copus needs you** while the Home page is on screen and Copus has focus. Copus drops a skipped notification, because you already have the conversation or the Home page in front of you. After you switch to another app, Copus raises these notifications as normal. Copus never skips a **Reminder**, whatever is on screen.
+Copus skips **Agent responded** and **Approval needed** while their conversation is on screen and Copus has focus, on its own page or open on the team screen. Home counts as its own conversation's page. Copus skips **Message in Home**, **Ready for you**, and **Copus needs you** while the Home page is on screen and Copus has focus. Copus drops a skipped notification, because you already have the conversation or the Home page in front of you. After you switch to another app, Copus raises these notifications as normal. Copus never skips a **Reminder**, whatever is on screen.
 
 **Team needs you** still shows its popup while that team's screen is open and Copus has focus, but Copus keeps no row for it in the bell.
 
@@ -123,7 +121,7 @@ Copus skips **Agent responded** and **Approval needed** while their conversation
     What Copus asks before it acts, and how to answer.
   </Card>
   <Card title="The Home page" icon="inbox" href="/working/before-you-ask">
-    What Copus finds in your mail and Slack, and how you act on it.
+    Your conversation with Copus, and what it tells you about its background work.
   </Card>
   <Card title="Scheduled tasks" icon="clock" href="/autonomous/autonomous-tasks">
     Recurring work Copus runs on a schedule.
