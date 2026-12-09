@@ -70,7 +70,7 @@ Copus reports into Home from these kinds of background work:
 
 AI teams report to their own team instead. See [AI teams](/autonomous/ai-teams).
 
-Copus decides which reports are worth a message. It leaves out what you told it to skip and what you were just discussing, and keeps a record of each report it let go, with the reason. Ask "why didn't you tell me about Dana's email?" and Copus answers from that record. Until something waiting on you is dealt with, Copus mentions it again the next time it posts.
+Copus decides which reports are worth a message. It leaves out what you told it to skip and what you were just discussing, and keeps a record of each report it let go, with the reason. Ask "why didn't you tell me about Dana's email?" and Copus answers from that record. Until something waiting on you is dealt with, such as a task's question, Copus mentions it again the next time it posts. Copus tells you about an email or Slack item once, and again only when something new happens on it, such as a new message or its date drawing near.
 
 Each message starts with a line naming its kind and time, such as "Email · 9:06 AM", then says the point in a few lines: who wrote and what they need, a digest's main points, or what a task made and what's still open. Under it are up to three answers to tap, such as an item's next steps or "Try again" for a task that stopped, and one link. The link opens the whole thing in the panel beside the conversation, so you stay on Home:
 
@@ -147,6 +147,8 @@ One item can cover several emails and Slack conversations. Copus puts them on on
 When a new message arrives on a conversation Copus already has an item for, Copus rewrites that item's title, summary, and steps. Copus stops following the item when the new message settles the ask, whether it's your own reply in Gmail or Slack or someone else's, or when the ask's moment has passed. If the conversation moved on and still waits on you, Copus rewrites the item to where it stands now.
 
 Once a day, Copus looks back over the last 7 days for conversations that went quiet: email threads with no reply for three days or more, and Slack and other chat conversations with none for a day or more. When someone is waiting on you, or you're waiting on someone, Copus saves an item with steps such as "Reply to Lee with the signed contract" or "Nudge Dan about the venue". Copus leaves a quiet conversation alone when the silence has a reason, such as a settled matter, and skips an ask that wasn't made to you.
+
+Copus also skips a conversation when, since its last message, you selected **Done** on its item or removed the item from Home. It skips one whose item you've seen since then, by opening the item or seeing Home's message about it, unless the item's date, such as "Reply by Friday", is today or tomorrow. An item you haven't seen gets one reminder until someone writes in the conversation again.
 
 ### Meetings
 
