@@ -68,7 +68,7 @@ Copus's own Claude Code and Codex keep their sign-ins in files instead, both ins
 
 Copus refuses a task's read of either file, in every approval mode. Copus asks you before a task reads anything else in those two folders or in `engines/`, every time, in every approval mode, and waits for your answer. In work Copus runs with nobody watching, such as a meeting prep, Copus refuses that read instead of asking. See [Approvals and permissions](/control/approvals-and-permissions) for both rules.
 
-On an SSH machine, Copus keeps the integration sign-ins and secrets it copies there in encrypted files in the `keychain` folder of that machine's `CopusData`. Your Mac keeps the key in its keychain and sends it each time it connects, and the machine holds the key only in memory. Claude Code and Codex on the machine keep their own sign-ins in that `CopusData`, as on your Mac.
+On an SSH machine, Copus keeps the integration sign-ins and secrets it copies there in an encrypted file in the `keychain` folder of that machine's `CopusData`. Your Mac keeps the key in its keychain and sends it each time it connects, and the machine holds the key only in memory. Claude Code and Codex on the machine keep their own sign-ins in that `CopusData`, as on your Mac.
 
 ## What leaves your Mac
 
@@ -145,7 +145,7 @@ When you add an SSH machine, your Mac downloads the parts that machine needs: No
     In **Settings**, select **Secrets**, then **Delete secret** on the entry and confirm with **Delete**. Copus removes the value from your keychain first, then the entry.
   </Step>
   <Step title="Remove an SSH machine">
-    In **Settings**, select **SSH machines**, then **Remove** on the machine's row. Copus stops connecting and forgets the key to the machine's encrypted sign-ins. What Copus left on the machine stays there. To remove it, delete the `CopusData` and `.copus-remote` folders on the machine.
+    In **Settings**, select **SSH machines**, then **Remove** on the machine's row. Copus stops connecting and forgets the key to the machine's encrypted sign-ins. Copus already running on the machine keeps running until the machine restarts or you stop it there, and what it left there stays. To remove it, restart the machine or stop Copus there, then delete the `CopusData` and `.copus-remote` folders on the machine.
   </Step>
   <Step title="Delete your Copus account">
     Write to utkarsh@getcopus.ai. Copus deletes your account, its record of the days you used Copus, and its record of your Macs' relay connections. To delete what Copus's server holds for your iPhone's notifications, revoke the phone in the **iPhone app** card's panel in **Settings** > **Remote access**.
