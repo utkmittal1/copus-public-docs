@@ -134,14 +134,14 @@ When Copus works with nobody watching, such as in a scheduled task's run or a me
   Copus leaves some tools switched off, including several tools that delete things. When Copus says in a task that it can't do something the app supports, open that integration's panel and switch the tool on.
 </Warning>
 
-Copus puts each integration's credentials in your Mac's keychain, one item per integration, and never shows them back to you.
+Copus puts each integration's credentials in your Mac's keychain, one item per integration, and never shows them back to you. Once you add an [SSH machine](/working/ssh-machines), Copus copies the sign-ins of the apps on this page to it, so tasks there can use them. Custom servers, plugins, and integrations that run a program on your Mac stay on your Mac.
 
-Select **Disconnect** in an integration's panel to disconnect the app. Copus removes that app's tools and deletes the sign-in it stored, and you can set the integration up again at any time.
+Select **Disconnect** in an integration's panel to disconnect the app. Copus removes that app's tools and deletes the sign-in it stored, on your Mac and, the next time each connects, on your SSH machines. You can set the integration up again at any time.
 
 When you select **Disconnect** on the **Google** panel, Copus disconnects Gmail, Google Calendar, and Google Drive together. Copus also asks Google to cancel its access to your Google account. That disconnects Copus on every other Mac that uses the same Google account, too. To keep Copus out of one of the three apps in its tasks, switch off that app's tools instead. To stop only Copus's own checks from reading Gmail, and keep it in the tasks you start, turn it off under **Sources** on the **What Copus handles** page. See [Stop Copus reading your mail and chat](/working/before-you-ask#stop-copus-reading-your-mail-and-chat).
 
 <Note>
-  When you set up an integration, Copus reaches that app's own service over the internet. Copus keeps your tasks, files, and credentials on your Mac, and the app's data travels the same way it does when you use the app yourself. See [Your data stays local](/control/your-data-stays-local).
+  When you set up an integration, Copus reaches that app's own service over the internet. Copus keeps your tasks, files, and credentials on your Mac, or on an SSH machine you added, and the app's data travels the same way it does when you use the app yourself. See [Your data stays local](/control/your-data-stays-local).
 </Note>
 
 ## Reconnect an integration whose sign-in expired

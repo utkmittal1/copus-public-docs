@@ -17,6 +17,7 @@ This page covers how to:
 - [Understand why writing is confined and reading is not](#why-copus-confines-writing-and-not-reading)
 - [Let a project or AI team work on code](#work-on-code), and run commands outside the sandbox
 - [Know where the sandbox stops](#where-the-sandbox-stops), and what covers the rest
+- [See how the sandbox works on an SSH machine](#on-an-ssh-machine)
 
 <Note>
   Copus starts a task only when macOS can apply the sandbox to it. If macOS can't, Copus refuses to start the task.
@@ -169,6 +170,17 @@ The sandbox controls where a task may write and what it may read. It also keeps 
 <Note>
   Skills are the packaged instructions Copus follows for particular kinds of work. A task can read and follow a skill from anywhere, and can never rewrite it.
 </Note>
+
+## On an SSH machine
+
+A task on an [SSH machine](/working/ssh-machines) runs inside a sandbox there too. On a Mac, macOS holds it, as this page describes. On Linux, bubblewrap holds it, the Linux sandbox Claude Code also uses, and Copus refuses to run tasks on a Linux machine that can't run bubblewrap. Copus hands bubblewrap the same lists it hands macOS: the folders a task may write, the folders it may read, the shut credential folders and files in your home folder, and the websites a command can reach. Copus also shuts the machine's other drives and its system service connections, such as `/run`, `/mnt` and `/media`. Copus's data folder on the machine stays shut, including the encrypted file that holds the sign-ins and secrets Copus copied there.
+
+Bubblewrap works by exact path, so two rules differ on Linux:
+
+- Copus blocks writes to the settings files and folders an AI provider reads when it starts, such as `.claude` or `AGENTS.md`, only where the provider reads them: in the task's own folders and the folders that hold them. Elsewhere a task can write a file with one of those names.
+- The sandbox doesn't shut a file that looks like it holds a password by its name. Copus still refuses a task's read of one with its file tools or named in a command, as on a Mac, but a program that opens the file on its own can read it. Keep such files in a credential folder this page names, such as `~/.aws`.
+
+You answer a card for a command outside the sandbox on your Mac or your phone, and the command runs on the machine with full access to your account there.
 
 ## Next steps
 

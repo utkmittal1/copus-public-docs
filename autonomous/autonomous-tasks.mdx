@@ -164,8 +164,10 @@ A run card shows `Needs you` when the run stopped to ask you for something, `Fai
 If several runs of a repeating task fail in a row, Copus stops the task and sets its status to `Failed`. Copus sends you a notification headed with the task's name and "stopped itself", and the task page reads "This task stopped itself after several runs failed in a row. Resume it once the cause is sorted." Fix the cause of the failures, then select **Resume**.
 
 <Warning>
-  Copus runs a scheduled task only while Copus is open and your Mac is on and awake. When you open Copus after it missed a slot, Copus runs the task once to catch up, then returns to the schedule. After a long gap with many missed slots, Copus still runs one catch-up run. For a task that runs once, or one you asked to hear back from, your iPhone tells you when a run is missed.
+  Copus runs a scheduled task on your Mac only while Copus is open and your Mac is on and awake. When you open Copus after it missed a slot, Copus runs the task once to catch up, then returns to the schedule. After a long gap with many missed slots, Copus still runs one catch-up run. For a task that runs once, or one you asked to hear back from, your iPhone tells you when a run is missed.
 </Warning>
+
+A scheduled task you set up from a conversation on an [SSH machine](/working/ssh-machines) lives on that machine, and runs there on time while your Mac is closed. A digest stays on your Mac, because the Home page does.
 
 ## Digests
 
