@@ -47,7 +47,7 @@ On **Autopilot** and **Full access**, Copus asks too, and leaves out **Always al
 Copus decides page by page whether to ask, by checking whether it holds a sign-in for that site. For that reason, **Built-in tools** in **Settings** shows **Always runs** beside browsing, where other capabilities offer **Auto** and **Ask**. See [Approvals and permissions](/control/approvals-and-permissions) for the approval modes and what each answer means.
 
 <Note>
-  The meeting preps you ask for and the tasks you start from a next step on the Home page use Copus's own browser, and Copus keeps them out of your Chrome. A scheduled task's run opens a site only as its task approved: to reach it, to type there, with your sign-in in Copus's browser, or in your Chrome. Copus never shows a run the sign-in card. When a run needs a sign-in, it asks you on the task's page, where **Sign in** opens the same window. See [Scheduled tasks](/autonomous/autonomous-tasks#when-a-run-needs-you).
+  The meeting preps you ask for and the tasks you start from a next step on the Home page use Copus's own browser, and Copus keeps them out of your Chrome. While nobody is watching, Copus also refuses them a site it holds a sign-in for. A scheduled task's run opens a site only as its task approved: to reach it, to type there, with your sign-in in Copus's browser, or in your Chrome. Copus never shows a run the sign-in card. When a run needs a sign-in, it asks you on the task's page, where **Sign in** opens the same window. See [Scheduled tasks](/autonomous/autonomous-tasks#when-a-run-needs-you).
 </Note>
 
 ## Sign in to a site
@@ -116,7 +116,8 @@ In your Chrome, Copus keeps each conversation's pages in a tab group, and a tab 
 | Can you make it stop asking | Yes, with **Always allow in this conversation** | Yes, with **Always allow in this conversation** |
 | Closes a quiet conversation's pages | Yes | Yes, the tabs in that conversation's tab group |
 | On for a new install | Yes | No |
-| Used by a scheduled task's run | Yes, on sites approved for the task, with your sign-in only where approved | Yes, on sites approved for the task in your Chrome |
+| Used by a scheduled task's run, or an AI team with nobody watching | Yes, on sites approved for the task or team, with your sign-in only where approved | Yes, on sites approved for the task or team in your Chrome |
+| Used by a meeting prep | Yes, on websites it trusts and holds no sign-in for | No |
 
 <Note>
   Copus's plain web search and page fetch are a separate tool, **Web search & fetch**, under **Settings**, then **Built-in tools**. That tool uses neither browser. Copus falls back to a browser when a fetch is blocked or misses content the page shows a person.
