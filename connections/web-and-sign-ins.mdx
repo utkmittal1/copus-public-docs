@@ -47,7 +47,7 @@ On **Autopilot** and **Full access**, Copus asks too, and leaves out **Always al
 Copus decides page by page whether to ask, by checking whether it holds a sign-in for that site. For that reason, **Built-in tools** in **Settings** shows **Always runs** beside browsing, where other capabilities offer **Auto** and **Ask**. See [Approvals and permissions](/control/approvals-and-permissions) for the approval modes and what each answer means.
 
 <Note>
-  A scheduled task's runs, the meeting preps you ask for, and the tasks you start from a next step on the Home page use Copus's own browser. Copus keeps these tasks out of your own Chrome and away from the sign-in card. While nobody is watching, Copus also refuses to open a site it holds a sign-in for, so a run can't use a sign-in you saved.
+  The meeting preps you ask for and the tasks you start from a next step on the Home page use Copus's own browser, and Copus keeps them out of your Chrome. A scheduled task's run opens a site only as its task approved: to reach it, to type there, with your sign-in in Copus's browser, or in your Chrome. Copus never shows a run the sign-in card. When a run needs a sign-in, it asks you on the task's page, where **Sign in** opens the same window. See [Scheduled tasks](/autonomous/autonomous-tasks#when-a-run-needs-you).
 </Note>
 
 ## Sign in to a site
@@ -100,7 +100,7 @@ Copus also offers this from a card above the message box, right after you sign i
 </Note>
 
 <Warning>
-  Copus asks you before every request it makes in your Chrome, even on **Autopilot** and **Full access**. Your yes covers the rest of that one request on that site, and your next message starts the question over. A scheduled task's runs, meeting preps, and the tasks you start from the Home page stay out of your own Chrome.
+  Copus asks you before every request it makes in your Chrome, even on **Autopilot** and **Full access**. Your yes covers the rest of that one request on that site, and your next message starts the question over. Meeting preps and the tasks you start from the Home page stay out of your own Chrome. A scheduled task's run uses your Chrome only on a site you approved for the task's runs to use in your Chrome, and only while Chrome is open.
 </Warning>
 
 In your Chrome, Copus keeps each conversation's pages in a tab group, and a tab you open from one of them joins that group. When a conversation has gone quiet for a while, Copus closes the tabs in its group and leaves your other tabs open. Some changes close them right away, such as changing the conversation's folders, moving it to another project, or deleting it. Anything you typed into one of those tabs and didn't submit is lost, so drag a tab out of the group to keep it. When you quit Copus, its tabs stay open for you to close yourself.
@@ -116,7 +116,7 @@ In your Chrome, Copus keeps each conversation's pages in a tab group, and a tab 
 | Can you make it stop asking | Yes, with **Always allow in this conversation** | Yes, with **Always allow in this conversation** |
 | Closes a quiet conversation's pages | Yes | Yes, the tabs in that conversation's tab group |
 | On for a new install | Yes | No |
-| Used by a task running on its own | Yes, on websites it trusts and holds no sign-in for | No |
+| Used by a scheduled task's run | Yes, on sites approved for the task, with your sign-in only where approved | Yes, on sites approved for the task in your Chrome |
 
 <Note>
   Copus's plain web search and page fetch are a separate tool, **Web search & fetch**, under **Settings**, then **Built-in tools**. That tool uses neither browser. Copus falls back to a browser when a fetch is blocked or misses content the page shows a person.

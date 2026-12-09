@@ -23,15 +23,15 @@ This page covers how to:
 | Connector broken | When a connected tool stops working, or a message can't reach your [Copus Chat DM in Slack](/working/slack-chat). |
 | Reminder | When a reminder you set goes off. Reminders come at their time, even outside your notification hours. |
 | Task done | When a one-time task, or one you asked to hear from, finishes or has something to tell you. |
-| Run could not finish | When a run of a scheduled task stops before it delivers, or is skipped because its AI provider is signed out or out of credit. |
-| Run was refused something | When a run of a scheduled task needed a site or action you haven't approved for it. |
+| Run could not finish | When a run of a scheduled task stops before it delivers, or is skipped because its AI provider is signed out or out of credit. A run that stopped to ask you for something new raises **Task needs you** instead. |
+| Task needs you | When a run of a scheduled task asks you to approve something it needs, such as a site, a person to email, a saved secret, or a command. |
 | Task stopped itself | When a task stops on its own, after runs fail. |
 | Team needs you | When an AI team adds something to its Needs you, such as a question or something to approve. |
 | Ready for you | When a task you started from a next step on the Home page, or a meeting prep, is ready to review. |
 | Copus needs you | When a task you started from a next step on the Home page, or a meeting prep, is waiting on your answer or is stuck. |
 | Memory cleanup suggested | When memory is getting long and Copus has cleanup suggestions to review. |
 
-A scheduled task raises a notification when a run can't finish, is skipped, or is refused something, or when the task stops itself. A run that delivers raises **Task done** only for a task that runs once, or a repeating task you asked to hear back from. Any other run that delivers and was refused nothing raises nothing. See [Scheduled tasks](/autonomous/autonomous-tasks#run-a-task-once).
+A scheduled task raises a notification when a run can't finish, is skipped, or asks you for something, or when the task stops itself. A run that asks raises one **Task needs you**, headed with the task's name and saying how many requests wait. A run that delivers raises **Task done** only for a task that runs once, or a repeating task you asked to hear back from. Any other run that delivers and asked for nothing raises nothing. See [Scheduled tasks](/autonomous/autonomous-tasks#when-a-run-needs-you).
 
 An AI team notifies you in two ways. **Team needs you** arrives when the team needs something from you, such as an answer, a design to approve, or requirements to review. It also arrives when a scheduled teammate can't run because its AI provider is signed out or out of credit. **Agent responded** and **Approval needed** arrive from your own conversations with the team. Finished work that the lead doesn't ask you about waits under **Ready** on the team screen and raises no notification.
 
@@ -39,7 +39,7 @@ When you select a notification, Copus opens what the notification is about:
 
 - **Agent responded** and **Approval needed**: the conversation.
 - **Reminder**: the conversation you set the reminder in, or the Home page if you deleted that conversation.
-- **Task done**, **Run could not finish**, **Run was refused something**, and **Task stopped itself**: the task.
+- **Task done**, **Run could not finish**, **Task needs you**, and **Task stopped itself**: the task.
 - **Team needs you**: the team.
 - **Connector broken**: **Settings** > **Integrations**. For a message that couldn't reach Slack, the chat Slack uses, or **Settings** > **Remote access** when there is none.
 - **Ready for you** and **Copus needs you**: the Home page, with the task's item open on **Chat**, or the task itself when no item on Home holds it.
