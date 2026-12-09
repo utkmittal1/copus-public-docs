@@ -1,0 +1,107 @@
+---
+title: "SSH machines"
+description: "An SSH machine is another computer you reach with ssh, such as a Linux cloud desktop or a Mac mini at home, where Copus runs tasks, projects, scheduled tasks and AI teams while your Mac is closed. Add a machine, start work there, and move work between it and your Mac."
+---
+
+An SSH machine is another computer you reach with `ssh`, such as a Linux cloud desktop or a Mac mini at home, that Copus also runs on. You start, read and answer the work in Copus on your Mac, and the work itself runs on the machine. Work on a machine keeps going when you close your Mac, and Copus shows what happened when you open it again.
+
+Copus installs itself on the machine and keeps it up to date. The machine needs Linux or macOS, on arm64 or x86_64. Tasks there run on Claude Code or Codex.
+
+This page covers how to:
+
+- [Add a machine](#add-a-machine)
+- [Sign the AI in on the machine](#sign-the-ai-in-on-the-machine)
+- [Start work on a machine](#start-work-on-a-machine)
+- [See what the machine takes from your Mac](#what-the-machine-takes-from-your-mac)
+- [Move work to a machine and back](#move-work-to-a-machine-and-back)
+- [Remove a machine](#remove-a-machine)
+- [Limitations](#limitations)
+
+## Add a machine
+
+Copus connects with your own SSH settings and keys, so it asks you for nothing but the name. SSH has to work without typing a password, because Copus can't type one.
+
+1. Open **Settings** > **SSH machines**.
+2. Under **Add machine**, type the name you use with `ssh`, such as `dev-box`, and select **Add machine**.
+3. Watch the machine's row under **Machines**. It reads **Installing**, then asks you to [sign in to Claude](#sign-the-ai-in-on-the-machine) there, then reads **Connected**.
+
+When the machine refuses Copus until you sign in to it, such as a work machine that needs your company sign-in first, the row reads **Needs you to sign in** and a banner says the same. Sign in the way you usually do, then select **Done**.
+
+Before it starts Copus there, Copus checks that the machine can run tasks safely. On Linux, tasks run inside bubblewrap, a Linux sandbox. When the machine can't run it, the row reads **Can't run Copus**, says why, and usually shows a command to run on the machine. Run it, then select **Done**. Copus runs no task there until the check passes.
+
+The same check can warn that programs on the machine stop when you log out, which would stop its tasks when your Mac disconnects. The row then shows a command to run on the machine, which takes effect after the machine restarts. Until then, work there stops when your Mac goes away.
+
+Copus keeps one connection to each machine. When the connection drops, the row reads **Not connected** and Copus tries again every minute.
+
+## Sign the AI in on the machine
+
+Claude Code and Codex on a machine sign in there, separately from your Mac. Copus asks for Codex only once your Mac is signed in to Codex.
+
+When the machine needs a sign-in, a banner reads, for example, "Sign in to Claude on dev-box, then select Done." Select **Copy command**, run the command in Terminal, and open the link it prints in your browser. For Claude Code, approve and paste the code your browser shows back into Terminal. For Codex, type the code Terminal shows into the page. Then select **Done** on the banner. The same commands show under the machine's row in **Settings** > **SSH machines**.
+
+## Start work on a machine
+
+Once you add a machine, a picker beside the AI picker reads **This Mac**. Pick the machine there before you send, on **Home** or in **New task**, and the task runs on the machine. **New project** asks **Where does it run?**, and **+ New team** lists **This Mac** and each machine.
+
+A task, project, scheduled task or AI team on a machine shows in the same lists as your Mac's, with the machine's name as a tag on its page. While Copus can't reach a machine, the **Tasks** list leaves its tasks out and says so.
+
+- **Folders.** A project or task on a machine works with folders on the machine. Type the folder's path, such as `~/code/service`, and Copus checks it exists there. **Open folder in Finder** doesn't show for work on a machine.
+- **Files you attach.** Copus copies them to the machine.
+- **Scheduled tasks.** A scheduled task runs where the chat that set it up ran. Ask a task on the machine for one, and it runs there on time with your Mac closed. A scheduled task that posts a digest to **Home** stays on your Mac, because Home does.
+- **Approvals.** You answer a card on your Mac or your [paired iPhone](/working/iphone), including a card for a command outside the sandbox. As on your Mac, Copus waits 10 minutes for an answer and then treats the card as not answered. See [Approvals and permissions](/control/approvals-and-permissions).
+- **Voice.** Copus turns your speech into text on your Mac or phone, and sends the machine only the text.
+
+## What the machine takes from your Mac
+
+Each time it connects, Copus copies these to the machine. You change them on your Mac, and the machine follows.
+
+- Your profile, standing instructions, response style and the setting **New tasks start in**
+- Your **Built-in tools** switches and whether each one asks first, and the switch for searching your knowledge sources
+- Your skills, and which ones are switched on
+- The [secrets](/connections/secrets) you switched to **Available on SSH machines**. That switch shows on each secret once you add a machine, and starts off.
+
+A change in **Secrets** reaches each connected machine at once: switching a secret on or off, or editing or deleting one that is on. A model API key you change under **AI Providers** waits for the next connection.
+
+While the two are connected, Copus also keeps these the same on both sides, checking every minute:
+
+- The sign-ins of the apps you connected under **Integrations**, with each app's tool settings, apart from custom servers and apps that run a program on your Mac, such as AWS Documentation
+- Your Copus account sign-in
+- Your [memory](/context/memory), in both directions: a fact you add, change or remove on one side reaches the other
+
+These stay on your Mac: the Home page and what Copus finds in your mail and Slack, your People list, your [knowledge sources](/context/knowledge-sources), your **Folders Copus can read** list, plugins, [Talk to Copus in Slack](/working/slack-chat), and your default AI provider with its models.
+
+On the machine, Copus keeps these sign-ins and secrets in an encrypted file in its data folder. Your Mac keeps the key in its keychain and sends it each time it connects, and the machine holds it only in memory. Anyone who copies the file can't read it without your Mac. An administrator of the machine can still read the key from memory while Copus runs there.
+
+## Move work to a machine and back
+
+Move a task, project, scheduled task or AI team when you want it to keep going with your Mac closed, or to bring it back. In its actions menu, **Task actions**, **Project actions** or **Team actions**, select **Move to** and the machine's name, such as **Move to dev-box…**. On a machine, the item reads **Move to This Mac…**.
+
+A dialog shows what moves before anything does: the conversations, Copus's files for them, and the files you attached. Under **Folders** it lists each folder you added, and a project's own folder when it lives in a folder of yours.
+
+- **A git repo** moves the git way: its commits, branches, worktrees and uncommitted changes. Packages, build output and whatever else the repo ignores stay behind. Type where it lands, `~/Copus/` and the folder's name unless you change it. To bring an existing copy up to date instead of making a new one, select **A copy of this repo is already there** and type that copy's path. Copus leaves alone a copy that has changes or commits of its own. When you move work back to your Mac, use this to update your original folder.
+- **A folder that isn't a git repo** can't move. Select **Set up git for me** to open a chat where Copus looks at the folder, writes a list of what git should leave out, shows it to you, and makes the first commit once you approve. Then select **Check again**.
+- **Stays where it is** lists what doesn't move, such as a project's sources, its **Allowed outside the sandbox** commands, and folders the work only reads.
+
+For an AI team, the dialog also lists the secrets the team uses that aren't yet available on SSH machines, each with a switch.
+
+Select **Move**. Once the machine confirms everything arrived, the work shows there and leaves your Mac's lists. Copus moves its own folders for the work to your Mac's Trash, and leaves your folders on the Mac as they were. The next reply runs on the machine, with the whole conversation. Packages a repo needs have to be installed again there, as after a fresh copy; ask Copus to do it.
+
+Some work can't move on its own. A task or scheduled task in a project moves with its project. A scheduled task's own conversations move with the scheduled task. A task Copus started from the Home page has no **Move to**, and neither do reviews. A project holding a digest stays on your Mac, because Home does. Copus doesn't move work while it's replying.
+
+## Remove a machine
+
+Select **Remove** on the machine's row in **Settings** > **SSH machines**. Copus stops connecting to it, forgets the key to its sign-ins, and stops Copus running there, ending any reply in progress and the machine's scheduled tasks and teams. The encrypted file can't be read again. If your Mac can't reach the machine, Copus still removes it from your Mac and says that Copus keeps running there until the machine restarts. Everything else Copus left on the machine stays there.
+
+## Limitations
+
+- **A move needs both sides connected.** When a move fails partway, Copus usually undoes it at once, says why, and the work carries on where it was. When Copus can't tell whether the work arrived, or can't undo it yet, the move stays paused, and Copus settles it once the machine answers again.
+- **A restart of the machine stops its work.** Copus starts again there the next time your Mac connects.
+- **Some tools aren't on a Linux machine.** Copus's own browser, and the document tools some skills use, such as LibreOffice, run only on a Mac.
+- **The sandbox on Linux works differently.** See [The sandbox](/control/sandbox#on-an-ssh-machine).
+- **Your phone shows a machine through your Mac.** With your Mac off, a phone paired through the relay switches to the machine on its own. See [Copus on your iPhone](/working/iphone#work-on-an-ssh-machine).
+
+## Related
+
+- [The sandbox](/control/sandbox): what a task can write and read
+- [Secrets](/connections/secrets): the credentials Copus keeps, and **Available on SSH machines**
+- [Your data stays local](/control/your-data-stays-local): what Copus keeps where, and what leaves your Mac

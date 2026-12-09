@@ -63,7 +63,7 @@ Every task you start reads the following:
 
 Copus runs each task on the AI provider you sign in to: Claude Code, Codex, or a model you reach with an API key from Anthropic or OpenAI. See [AI providers](/concepts/ai-providers).
 
-Copus stores your files, projects, knowledge sources, memory, People list, channels, and writing guides on your Mac. Copus sends the AI provider only what a task uses:
+Copus stores your files, projects, knowledge sources, memory, People list, channels, and writing guides on your Mac, and the files and projects of work on an [SSH machine](/working/ssh-machines) on that machine. Copus sends the AI provider only what a task uses:
 
 - The conversation, and each file or document the task reads
 - Your memory facts and standing instructions, when a conversation starts and again when they change
@@ -94,9 +94,11 @@ In a task you start, Copus always asks before it reads a sign-in it keeps for yo
 
 **AI teams.** For a task too big for one conversation, start an AI team: a team lead you agree the requirements with, and the teammates it brings in as the work grows. Once you approve the requirements, you can turn on **Autonomous** to let the team carry on without you. See [AI teams](/autonomous/ai-teams).
 
+**SSH machines.** A task, project, scheduled task or AI team can also run on another computer you reach with `ssh`, such as a cloud desktop. You start and answer the work on your Mac, and it keeps going there while your Mac is closed. See [SSH machines](/working/ssh-machines).
+
 ## Limitations
 
-- **Copus works only while it's open.** Copus runs tasks only while it's open and your Mac is awake. A scheduled run, or a check of your mail or Slack, that comes due while Copus is closed runs once when you open Copus again.
+- **Copus works only while it's open.** Copus runs tasks only while it's open and your Mac is awake. A scheduled run, or a check of your mail or Slack, that comes due while Copus is closed runs once when you open Copus again. Work on an [SSH machine](/working/ssh-machines) keeps going while your Mac sleeps.
 - **Copus makes mistakes.** Read a result before you send it anywhere.
 - **Copus finds what needs you in Gmail and Slack only.** Google Drive and your other connected apps give Copus context for its tasks.
 
