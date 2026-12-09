@@ -21,15 +21,13 @@ Copus's browser runs hidden, with no window, while Copus works. Copus runs every
 
 That browser starts empty and stays separate from the browsers you use yourself. Once a task is over, Copus keeps only the sign-ins you gave through the sign-in card. Copus collects the cookies and stored site data from the window you signed in through and keeps them in a file in its own data folder. Copus seeds every later conversation's browser from that file.
 
-Copus turns browsing on for a new install. When you switch browsing off, Copus turns it off for every conversation. To turn it off, open **Settings**, then **Built-in tools**, and clear the checkbox on **Browse websites**.
+Copus turns browsing on for a new install. When you switch browsing off, Copus turns it off for every conversation. To turn it off, open **Settings**, then **Browser**, and clear the checkbox on **Browse websites**.
 
 <Note>
   Copus downloads the browser once, in the background, the first time Copus runs. Until the download finishes, Copus can't open a page or show you a sign-in window.
 </Note>
 
-<Warning>
-  Once you sign in to a site, Copus stays signed in to it. Copus has no screen for reviewing, listing, or removing a saved website sign-in, so you can't sign out of a single site from Copus's interface. The only way to clear a saved sign-in is to delete Copus's whole data folder, which takes your tasks, files, and memory with it. See [Your data stays local](/control/your-data-stays-local) for what that folder holds.
-</Warning>
+Once you sign in to a site, Copus stays signed in to it until you sign it out. The **Browser** page in **Settings** lists those sites under **Signed in to**. Select **Sign out** beside a site to clear its sign-in.
 
 ## When Copus asks before it acts on a page
 
@@ -44,7 +42,7 @@ Each answer covers a different scope.
 
 On **Autopilot** and **Full access**, Copus asks too, and leaves out **Always allow in this conversation**.
 
-Copus decides page by page whether to ask, by checking whether it holds a sign-in for that site. For that reason, **Built-in tools** in **Settings** shows **Always runs** beside browsing, where other capabilities offer **Auto** and **Ask**. See [Approvals and permissions](/control/approvals-and-permissions) for the approval modes and what each answer means.
+Copus decides page by page whether to ask, by checking whether it holds a sign-in for that site. For that reason, the **Browser** page in **Settings** shows **Always runs** beside browsing, where other capabilities offer **Auto** and **Ask**. See [Approvals and permissions](/control/approvals-and-permissions) for the approval modes and what each answer means.
 
 <Note>
   The meeting preps you ask for and the tasks you start from a next step on the Home page use Copus's own browser, and Copus keeps them out of your Chrome. While nobody is watching, Copus also refuses them a site it holds a sign-in for. A scheduled task's run opens a site only as its task approved: to reach it, to type there, with your sign-in in Copus's browser, or in your Chrome. Copus never shows a run the sign-in card. When a run needs a sign-in, it asks you on the task's page, where **Sign in** opens the same window. See [Scheduled tasks](/autonomous/autonomous-tasks#when-a-run-needs-you).
@@ -80,7 +78,7 @@ Copus can work in your own Chrome instead, on sites you're already signed into t
 
 <Steps>
   <Step title="Find the setting">
-    In **Settings**, select **Built-in tools**. **Use my Chrome for sites I’m signed in to** sits under **Browse websites** and shows only while browsing is on. Its checkbox stays unavailable until the extension is in place, and the line beneath it reads **Needs a one-time setup. Copus still asks you each time.**
+    In **Settings**, select **Browser**. **Use my Chrome for sites I’m signed in to** sits under **Browse websites** and shows only while browsing is on. Its checkbox stays unavailable until the extension is in place, and the line beneath it reads **Needs a one-time setup. Copus still asks you each time.**
   </Step>
   <Step title="Start the setup">
     Select **Set up**. Copus explains that it works in your Chrome through an extension published by the Playwright team at Microsoft, and offers **Install extension**.
@@ -93,7 +91,7 @@ Copus can work in your own Chrome instead, on sites you're already signed into t
   </Step>
 </Steps>
 
-Copus also offers this from a card above the message box, right after you sign into a site through the sign-in card. Select **Set this up** to begin, or **Use my Chrome** where the extension is already installed. Select **Not now** to leave it for a later sign-in, or **Don’t ask again** to stop Copus offering it. The setting stays on the **Built-in tools** page either way.
+Copus also offers this from a card above the message box, right after you sign into a site through the sign-in card. Select **Set this up** to begin, or **Use my Chrome** where the extension is already installed. Select **Not now** to leave it for a later sign-in, or **Don’t ask again** to stop Copus offering it. The setting stays on the **Browser** page either way.
 
 <Note>
   This works with Google Chrome only. Copus looks for the extension in Chrome's own profile folder, so installing it in another browser built on Chromium does not turn the setting on. Where the extension is installed but switched off in Chrome, Copus says so and the setting stays unavailable until you turn the extension back on there.
