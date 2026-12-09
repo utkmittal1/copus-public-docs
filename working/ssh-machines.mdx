@@ -60,6 +60,8 @@ Each time it connects, Copus copies these to the machine. You change them on you
 - Your skills, and which ones are switched on
 - The [secrets](/connections/secrets) you switched to **Available on SSH machines**. That switch shows on each secret once you add a machine, and starts off.
 
+A change in **Secrets** reaches each connected machine at once: switching a secret on or off, or editing or deleting one that is on. A model API key you change under **AI Providers** waits for the next connection.
+
 While the two are connected, Copus also keeps these the same on both sides, checking every minute:
 
 - The sign-ins of the apps you connected under **Integrations**, with each app's tool settings, apart from custom servers and apps that run a program on your Mac, such as AWS Documentation
@@ -88,7 +90,7 @@ Some work can't move on its own. A task or scheduled task in a project moves wit
 
 ## Remove a machine
 
-Select **Remove** on the machine's row in **Settings** > **SSH machines**. Copus stops connecting to it and forgets the key to its sign-ins. Copus already running on the machine keeps running, with its scheduled tasks and teams, until the machine restarts. After that, the encrypted file can't be read again. Everything else Copus left on the machine stays there.
+Select **Remove** on the machine's row in **Settings** > **SSH machines**. Copus stops connecting to it, forgets the key to its sign-ins, and stops Copus running there, ending any reply in progress and the machine's scheduled tasks and teams. The encrypted file can't be read again. If your Mac can't reach the machine, Copus still removes it from your Mac and says that Copus keeps running there until the machine restarts. Everything else Copus left on the machine stays there.
 
 ## Limitations
 
