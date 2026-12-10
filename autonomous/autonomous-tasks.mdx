@@ -62,11 +62,11 @@ Every run works from the instructions alone, so Copus writes them as a complete 
 
 A task that runs once does its work on one date you name, then stops. Ask for it the way you'd ask for any scheduled task, such as "Book the tennis court for me tomorrow at 2." Copus sets it up in the task's own conversation, with the same approval cards, and its schedule reads `Once · Sat Nov 7, 2:00 PM`.
 
-When the run delivers, the task's status becomes `Done`, and Copus tells you on the [Home page](/working/before-you-ask#messages-from-copus) what the run did, with a **Message in Home** notification. When the run fails for good, the status becomes `Failed`, and Copus tells you on Home what went wrong, with a notification too. To try again, select **Update task** and give the task a new date. **Run now** runs a task that runs once without using up its date, so the run on the date still happens.
+When the run delivers, the task's status becomes `Done`, and Copus tells you on the [Home page](/working/before-you-ask#messages-from-copus) what the run did, with a **Message in Home** notification, unless the run already told you itself. When the run fails for good, the status becomes `Failed`, and Copus tells you on Home what went wrong, with a notification too. To try again, select **Update task** and give the task a new date. **Run now** runs a task that runs once without using up its date, so the run on the date still happens.
 
 Before Copus makes a new scheduled task, it checks the tasks you already have. When one already does the work, Copus offers to reuse it, such as "Reuse your 'Book tennis court' task for Sat Nov 14, 2:00 PM?". Say yes, and the task gets the new date and keeps everything you approved for its runs, so you approve nothing new. Copus never reuses a task without your yes. For a repeating task you already have, Copus tells you so and makes no second copy.
 
-Every run of a repeating task reports to Home, including tasks you set up in other conversations. Copus decides whether each run is worth a message, such as a run that failed or didn't start. To hear back after each run, say so when you ask for the task, such as "every Friday, book the court, and let me know", or ask later in the task's own conversation. Copus then posts on Home after each run, with a notification. You can also ask a run to tell you something only when it happens, such as "tell me only if no court is free". The run then sends you a **Task tells you** notification at that moment.
+Every run of a repeating task reports to Home, including tasks you set up in other conversations. Copus decides whether each run is worth a message, such as a run that failed or didn't start. To hear back after each run, say so when you ask for the task, such as "every Friday, book the court, and let me know", or ask later in the task's own conversation. Copus then posts on Home after each run, with a notification. You can also ask a run to tell you something only when it happens, such as "tell me only if no court is free". Copus then posts the run's words on Home at that moment, headed with the task's name, with a **Task tells you** notification. For a task that runs once, or one you asked to hear back from, that message can be all you hear from the run, unless the run then fails.
 
 Copus's notifications about these runs also reach your iPhone if you paired one. For a task that runs once, or a repeating task you asked to hear back from, if your Mac is off, asleep, or has Copus closed at the run's time, your phone warns you five minutes later that the run didn't start. The task runs when Copus is back. See [Copus on your iPhone](/working/iphone#get-notifications-on-your-phone).
 
@@ -97,8 +97,8 @@ The **Tasks** page holds your tasks on five tabs. Select **View all** under **Ta
 |---|---|
 | **Tasks you started** | The tasks you started yourself, newest activity first, under headings such as **Today** and **Yesterday** |
 | **Tasks Copus started** | The tasks for the items Copus finds in your mail and Slack, and your meeting preps, under the headings **Needs your input**, **Ready for you**, **In progress**, **Meeting preps**, and **Earlier**. Select one to open it as a conversation. See [The Home page](/working/before-you-ask#act-on-an-item) |
-| **Scheduled** | Your scheduled tasks, apart from digests |
-| **Digests** | Your digests |
+| **Scheduled** | Your scheduled tasks, digests included |
+| **Digests** | Your digests alone |
 | **Reminders** | Your [reminders](/working/reminders) still to go off |
 
 On **Scheduled** and **Digests**, the tasks that need you come first, then the rest in the order they next run. The last column, **Next run**, shows how soon each task runs. On **Tasks you started** and **Tasks Copus started**, the last column is **Last active**, the time of the task's latest activity.
