@@ -30,7 +30,7 @@ Copus takes the project's name and its description from the two questions it ask
     Your answer to **What are you working on?** becomes the project's name. Your answer to **What are you trying to get done?** becomes its description, which Copus reads at the start of every task in the project, so write it as a full brief on the work. Copus needs both answers. You can't change the name or the description afterwards.
   </Step>
   <Step title="Choose where it lives">
-    Under **Where should it live?**, pick **New folder** to let Copus manage the project folder, or **Existing folder** to point the project at a folder of your own. Conversations in the project can then read and edit the files in your folder. Copus keeps everything it creates in one subfolder inside your folder. Copus refuses your home folder, its own `CopusData` folder, and any folder inside `CopusData`. Then select **Create**.
+    Under **Where should it live?**, pick **New folder** to let Copus manage the project folder, or **Existing folder** to point the project at a folder of your own. Conversations in the project can then read and edit the files in your folder. Copus keeps everything it creates in one subfolder inside your folder. Copus refuses your home folder, its own `CopusData` folder, and any folder inside `CopusData`. Once you add an [SSH machine](/working/ssh-machines), **Where does it run?** asks for **This Mac** or the machine. For a project on a machine, type the path of a folder there, such as `~/code/service`. Then select **Create**.
   </Step>
   <Step title="Start a task in it">
     On the project page, select **New task**, type what you need, and select **Send**. Copus opens the new task inside the project.
@@ -38,7 +38,7 @@ Copus takes the project's name and its description from the two questions it ask
 </Steps>
 
 <Note>
-  You can also move an existing task in later. Open the task, select **Task actions**, then **Add to project**. For a task already in a project, the item reads **Move to project**, and you select **Remove from project** underneath it to take the task back out. Copus disables both items while the task is running.
+  You can also move an existing task in later. Open the task, select **Task actions**, then **Add to project**. For a task already in a project, the item reads **Move to project**, and you select **Remove from project** underneath it to take the task back out. Copus disables both items while the task is running. A task joins only a project on the same machine as the task. To move a whole project to an SSH machine or back, select **Project actions**, then **Move to** and the machine's name. See [Move work to a machine and back](/working/ssh-machines#move-work-to-a-machine-and-back).
 </Note>
 
 ## The context every task shares
