@@ -127,13 +127,14 @@ A command you run this way has full access to your Mac, like a command you type 
 
 ### Allowed outside the sandbox
 
-A project or AI team can keep a list of commands its tasks may run outside the sandbox with no card, called **Allowed outside the sandbox**. Use it for the builds and tests an AI team needs while nobody is there to select **Run**, or for a command a project's conversations run often. The list sits in the project's **Settings**, or the team's **Settings** panel, under **Sandbox level**. Copus uses it at both levels, **Standard** and **Coding**.
+A project or AI team can keep a list of commands its tasks may run outside the sandbox with no card, called **Allowed outside the sandbox**. Use it for the builds and tests an AI team needs while nobody is there to select **Run**, or for a command a project's conversations run often. The list sits in the project's **Settings**, or the team's **Settings** panel, under **Sandbox level**. Copus uses it at both levels, **Standard** and **Coding**. A scheduled task keeps a list of its own, under **Commands** in the top bar of the task's page, once it has a command on it.
 
-You add a command to the list in one of three ways:
+You add a command to the list in one of these ways:
 
 - On a card for a command outside the sandbox, select **Always allow in this project**, or **Always allow in this team**. Copus runs the command and adds it to the list. The card shows exactly what the button saves: the command up to its first option, with arguments allowed after it, or, when cutting would leave too little, the whole command exactly. An option is a word that starts with `-`, such as `--grep`.
 - Select **Add command** under the list and type the command. To run it in a folder other than the one shown, paste the folder's path or select **Choose…**. Then select **Add command**.
 - In an AI team, the team can ask for a command under **Needs you**, or list one in its requirements. Approving the request or the requirements adds it.
+- For a scheduled task, approve the task's setup card, which lists the commands Copus ran while building the result with you, or approve a command a run asks for on the task's page.
 
 Copus keeps some commands off the list: one it always refuses or asks about every time, such as `git push`, one that reads a password file or a folder it keeps shut, and one it can't read in full, such as a command holding `$( )`. A card for one of these has no button to always allow it, and the **Add a command** window says why it can't join the list.
 
@@ -141,7 +142,7 @@ Each row on the list holds one command and the folder it runs in. The command ru
 
 Select a row to open it. There you can turn **Allow arguments** on or off, or select **Remove** to take the command off the list. Copus stops a run of that command if one is going.
 
-A command on the list runs with no card whether or not you're there, and the conversation shows it running with **Approved for** and the project's or team's name. With nobody there, Copus refuses every other command outside the sandbox. In an AI team, a teammate whose command Copus refused reports it to the team lead. The team lead asks you to approve the command under **Needs you**, and the teammate runs it once you do. When Copus can't put the command on the list, the team lead asks you to run it yourself. At **Standard**, Copus never shows the card, so a task can run only the commands on the list. A scheduled task sits outside every project, so its runs never use a list.
+A command on the list runs with no card whether or not you're there, and the conversation shows it running with **Approved for** and the name of the project, team, or scheduled task. With nobody there, Copus refuses every other command outside the sandbox. In an AI team, a teammate whose command Copus refused reports it to the team lead. The team lead asks you to approve the command under **Needs you**, and the teammate runs it once you do. When Copus can't put the command on the list, the team lead asks you to run it yourself. At **Standard**, Copus never shows the card, so a task can run only the commands on the list. A run of a scheduled task uses the task's own list, then the list of the project you set the task up in. When Copus refuses a run a command, the run asks you to approve it on the task's page, and **Approve** adds it to the task's list.
 
 <Warning>
   A command on the list runs with full access to your Mac and no card, even in a team with nobody watching. A test or build command runs whatever the project's files tell it to, and the project's tasks can change those files. Add only commands you would run yourself in that folder.
@@ -159,7 +160,7 @@ The sandbox controls where a task may write and what it may read. It also keeps 
 
 **Tasks in the same project can write each other's files.** They share the project folder by design. A task outside a project can still read another task's files, and can't write them. Two conversations you added the same folder to can both write in it.
 
-**A command you approve to run outside the sandbox has no sandbox.** A command you approve with **Run**, and a command on a project's or team's **Allowed outside the sandbox** list, runs with full access to your Mac and reaches any website. See [Allowed outside the sandbox](#allowed-outside-the-sandbox).
+**A command you approve to run outside the sandbox has no sandbox.** A command you approve with **Run**, and a command on a project's, team's, or scheduled task's **Allowed outside the sandbox** list, runs with full access to your Mac and reaches any website. See [Allowed outside the sandbox](#allowed-outside-the-sandbox).
 
 **A plugin you approve can open your keychain or certificate checks to its own programs.** A plugin you add in **Integrations** can bring its own Claude Code, or its own setup for Codex. When a task runs on either one, the programs the plugin names can use your Mac's keychain or check a website's certificate through macOS, and a command in that task can run those programs too. To check a certificate, macOS fetches addresses written inside it, so a check can reach websites outside the list Copus lets through.
 

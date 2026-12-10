@@ -16,6 +16,7 @@ This page covers how to:
 - [Read the schedule](#the-schedule-in-plain-english) Copus writes for you
 - [Find the task's folder](#the-tasks-folder) and what earlier runs left there
 - [Run, pause, and watch a task](#run-pause-and-watch-a-task)
+- [Answer a run that needs you](#when-a-run-needs-you), and approve what it asks for
 - [Make a task a digest](#digests), which Copus posts on the Home page and can read aloud
 - [Rename or delete a task](#rename-or-delete-a-task)
 
@@ -40,7 +41,7 @@ You set a task up by asking for it in an ordinary conversation. Copus creates th
     Confirm the time and timezone Copus proposes, or name a different zone. Your own zone is the default.
   </Step>
   <Step title="Check the task once it is saved">
-    Copus writes the instructions and asks you to approve them on a card. Once you approve, check what the task will do, when the first run happens, and where the result goes. Copus runs the task on your default AI provider, with the model set for **Scheduled tasks**. To run it on another model, use **Runs on** at the top of the task's page. See [AI providers](/concepts/ai-providers).
+    Copus writes the instructions and asks you to approve them on a card. Under **What runs may use**, the card lists the sites the task's runs may reach, and the saved secrets and commands Copus used while it built the result with you. Copus leaves off a secret or command it never used, and names it on the card. Once you approve, check what the task will do, when the first run happens, and where the result goes. Copus runs the task on your default AI provider, with the model set for **Scheduled tasks**. To run it on another model, use **Runs on** at the top of the task's page. See [AI providers](/concepts/ai-providers).
   </Step>
   <Step title="Approve who the task may reach">
     If the task emails or invites anyone, Copus shows a card headed **Who “task name” may reach**, listing their addresses. Remove anyone who shouldn't be there, then select **Approve**. A run emails nobody who isn't on that list, you included, so check that your own address is there when the task emails you.
@@ -63,7 +64,7 @@ A task that runs once does its work on one date you name, then stops. Ask for it
 
 When the run delivers, the task's status becomes `Done`, and Copus tells you on the [Home page](/working/before-you-ask#messages-from-copus) what the run did, with a **Message in Home** notification. When the run fails for good, the status becomes `Failed`, and Copus tells you on Home what went wrong, with a notification too. To try again, select **Update task** and give the task a new date. **Run now** runs a task that runs once without using up its date, so the run on the date still happens.
 
-Before Copus makes a new scheduled task, it checks the tasks you already have. When one already does the work, Copus offers to reuse it, such as "Reuse your 'Book tennis court' task for Sat Nov 14, 2:00 PM?". Say yes, and the task gets the new date and keeps the people and sites you approved for it, so you approve nothing new. Copus never reuses a task without your yes. For a repeating task you already have, Copus tells you so and makes no second copy.
+Before Copus makes a new scheduled task, it checks the tasks you already have. When one already does the work, Copus offers to reuse it, such as "Reuse your 'Book tennis court' task for Sat Nov 14, 2:00 PM?". Say yes, and the task gets the new date and keeps everything you approved for its runs, so you approve nothing new. Copus never reuses a task without your yes. For a repeating task you already have, Copus tells you so and makes no second copy.
 
 Every run of a repeating task reports to Home, including tasks you set up in other conversations. Copus decides whether each run is worth a message, such as a run that failed or didn't start. To hear back after each run, say so when you ask for the task, such as "every Friday, book the court, and let me know", or ask later in the task's own conversation. Copus then posts on Home after each run, with a notification. You can also ask a run to tell you something only when it happens, such as "tell me only if no court is free". The run then sends you a **Task tells you** notification at that moment.
 
@@ -85,7 +86,7 @@ Copus gives each run four things.
 Copus keeps the conversation you set the task up in out of every run, because that conversation can hold questions that have nothing to do with the task. Copus also keeps out the task's own conversation, the one you open with **Update task** on the task page.
 
 <Note>
-  Copus runs every scheduled run on **Autopilot**, because nobody is watching it. Copus acts without stopping for an ordinary approval. Copus decides from the instructions and what recent runs did, and records what it decided in the run's summary. When you write the instructions, say what Copus should do when something is ambiguous. A run can email and invite only the people you approved for the task. If the instructions call for anyone else, Copus sends nothing, and the run stops to name who it needed. Apart from emailing and inviting them, a run only reads your connected apps, so it can't post to Slack, update a Notion page, or share or comment on your Drive files. Copus also withholds the Chrome you're signed in to from every run, and refuses a stored secret or a sign-in Copus keeps outright, because nobody is there to approve them. [Approvals and permissions](/control/approvals-and-permissions) covers these rules.
+  Copus runs every scheduled run on **Autopilot**, because nobody is watching it. Copus acts without stopping for an ordinary approval. Copus decides from the instructions and what recent runs did, and records what it decided in the run's summary. When you write the instructions, say what Copus should do when something is ambiguous. A run uses only what you approved for its task: the people it may email and invite, the sites it may reach, the saved secrets, and the commands outside the sandbox on its list or its project's. A site can also be approved for typing, for your sign-in in Copus's browser, or for your Chrome when **Use my Chrome for sites I’m signed in to** is on. Copus refuses anything else. For a site, a person, a saved secret, or a command, the run [asks you for it](#when-a-run-needs-you). Apart from emailing and inviting people, a run only reads your connected apps, so it can't post to Slack, update a Notion page, or share or comment on your Drive files. [Approvals and permissions](/control/approvals-and-permissions) covers these rules.
 </Note>
 
 ## Where your tasks live
@@ -102,7 +103,7 @@ The **Tasks** page holds your tasks on five tabs. Select **View all** under **Ta
 
 On **Scheduled** and **Digests**, the tasks that need you come first, then the rest in the order they next run. The last column, **Next run**, shows how soon each task runs. On **Tasks you started** and **Tasks Copus started**, the last column is **Last active**, the time of the task's latest activity.
 
-**Status** on a scheduled task reads `Active`, `Running`, `Paused`, `Failed`, or `Done`. Copus adds a `Needs you` badge beside the status when a run stopped to ask you for something, and removes it once a later run delivers.
+**Status** on a scheduled task reads `Active`, `Running`, `Paused`, `Failed`, or `Done`. Copus adds a `Needs you` badge beside the status while a run's request waits for your answer, or after a run stopped on something only you can fix, until a later run delivers.
 
 Search a tab with **Search tasks…**. Copus matches your search against the name and the summary or description of each task on that tab, including tasks further down than you have scrolled. To search every kind of task at once, use **Search** at the top of the sidebar. Select **Pinned** to see only pinned tasks, and **All** to see every task again.
 
@@ -141,7 +142,9 @@ The second kind is what earlier runs delivered. Copus puts each run's result in 
 
 You can open and edit anything in that folder yourself, and Copus uses your changes on the next run. The folder sits under `CopusData/projects` in your home folder. Copus always keeps a scheduled task's folder there, even when you set it up from a conversation inside a project.
 
-The task's page shows what every run is given on its **Instructions** tab. Select **Memory** in the top bar to see the facts Copus keeps for this task alone. See [Memory](/context/memory). When the task has approved people, select **People** in the top bar to see who the task may email and invite, and to add or remove an address.
+The task's page shows what every run is given on its **Instructions** tab. Select **Memory** in the top bar to see the facts Copus keeps for this task alone. See [Memory](/context/memory).
+
+The top bar also holds what the task's runs may use, each once the task has one: **People**, **Sites**, **Secrets**, and **Commands**. Open one to see the list and to remove an entry. **People** adds an email address, **Sites** adds a site to reach, and **Secrets** adds a secret saved in **Settings** > **Secrets**. **Commands** adds a command to run outside the sandbox, as [a project's list](/control/sandbox#allowed-outside-the-sandbox) does. Typing on a site, using your sign-in there, or using your Chrome comes only from approving a card or a run's request.
 
 <Note>
   Copus keeps only a task's most recent runs. Past that limit, Copus deletes the oldest run's conversation and workspace, including that run's scratch files. Copus keeps everything a run delivered into the task's folder, so results outlive the runs that wrote them.
@@ -149,7 +152,7 @@ The task's page shows what every run is given on its **Instructions** tab. Selec
 
 ## Run, pause, and watch a task
 
-The task's page lists its runs on the **Runs** tab, newest first, and shows older runs as you scroll. Select a run to see what it reported, what it's waiting on, and the files it delivered. To read everything the run did, select **Open run**. When a run is waiting on you, the top of the page names it, with **Open run** beside it.
+The task's page lists its runs on the **Runs** tab, newest first, and shows older runs as you scroll. Select a run to see what it reported, what it's waiting on, and the files it delivered. To read everything the run did, select **Open run**. What a run needs from you shows at the top of the page. See [When a run needs you](#when-a-run-needs-you).
 
 Select **Run now** to start a run without waiting for the next slot. Select **Pause** to stop the schedule, and **Resume** to start it again. To change what the task does, select **Update task** to open the task's own conversation, and tell Copus what should be different.
 
@@ -168,6 +171,20 @@ If several runs of a repeating task fail in a row, Copus stops the task and sets
 </Warning>
 
 A scheduled task you set up from a conversation on an [SSH machine](/working/ssh-machines) lives on that machine, and runs there on time while your Mac is closed. A digest stays on your Mac, because the Home page does.
+
+## When a run needs you
+
+A request is a run asking you to approve something its task doesn't have yet. When Copus refuses a run something you could approve, such as a site, a person to email, a saved secret, or a command outside the sandbox, the run asks for it with a one-line reason. It finishes what it can without it, then stops. The task shows `Needs you`, and Copus sends you a **Task needs you** notification headed with the task's name.
+
+Each request shows at the top of the task's page: what the run wants, why, which run asked, and for a site or a person, the page or message Copus refused. Select **Approve** to add it to the task for every later run, or **Decline** to refuse it. Once you've answered every request waiting, Copus runs the task again, the way **Run now** does. A task you paused stays paused. A repeating task that stopped itself after failed runs resumes and runs.
+
+A run doesn't ask again for something waiting or something you declined, and it works around a declined one. Declined requests stay on the page under **Declined**, each with **Approve**, in case you change your mind. Approving one there runs the task again when nothing else waits.
+
+When a run needs you to sign in again on a site its task uses with your sign-in, its request shows **Sign in** in place of **Approve**. Select it and sign in in the window that opens. Finishing the sign-in answers the request. **Decline** on a sign-in only puts it off: Copus doesn't run the task again for it, and a later run can ask again. A run that stopped for any other reason only you can fix, such as your Chrome being closed, shows its message with **Run again** and **Open run**.
+
+A run that stops to ask for something new doesn't count toward the failed runs that stop a task. A run that meets only requests still waiting does count, so a task you never answer stops itself in time.
+
+Your paired iPhone shows how many requests wait on a task. You answer them in Copus on your Mac.
 
 ## Digests
 
