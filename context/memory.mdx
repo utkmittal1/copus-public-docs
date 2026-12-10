@@ -3,7 +3,7 @@ title: "Memory"
 description: "Copus keeps short facts about you between tasks, and rules it follows on every message. Choose the level a fact belongs at, see what Copus saved, and edit, move, or remove facts and rules."
 ---
 
-Copus keeps short facts about you between tasks, such as "Prefers concise answers" or "Anjali leads design." Copus also keeps rules, and follows each rule on every message. When you mention something worth keeping, Copus saves a fact while it replies. Copus also saves facts it learns from your mail and Slack and from what you do with the items on the Home page. You can add, edit, and remove facts yourself.
+Copus keeps short facts about you between tasks, such as "Prefers concise answers" or "Anjali leads design." Copus also keeps rules, and follows each rule on every message. When you mention something worth keeping, Copus saves a fact while it replies. Copus also saves facts it learns from your mail and Slack and from what you do with the items Copus finds there. You can add, edit, and remove facts yourself.
 
 This page covers how to:
 
@@ -38,7 +38,7 @@ A fact belongs at the narrowest level where it stays true.
 |---|---|---|
 | **Global** | What stays true about you everywhere: who you are, the people around you, what you prefer, how you like work done | Every task you start |
 | **Project** | Decisions and constraints for one project | Every task in that project |
-| **Session** | What applies to one conversation only, such as "use US spelling, just for this" | That conversation only |
+| **Session** | What applies to one conversation only, such as "use US spelling, just for this" | That conversation only. Home's session memory is also where Copus keeps your rules for its background work, which its checks, its weekly review, the tasks for your items and your meeting preps follow too. |
 
 Copus keeps a scheduled task's own facts on the task's page. Each run of the task reads your global facts and the task's own facts. A scheduled task sits in no project, so it reads no project's facts.
 
@@ -58,9 +58,9 @@ Copus files each global fact under one of these categories.
 | **Team** | Teammates, relationships, who does what around you |
 | **Preferences** | What you like: formats, tools, how answers should read |
 | **Work style** | How you plan, review, and want work run |
-| **Proactive help** | What Copus should put on the Home page or leave off, and which next steps it should offer |
+| **Proactive help** | Which emails and Slack conversations Copus should save as items or leave out, and which next steps it should offer |
 
-The **Memory** tab groups your facts under the first four categories. Facts under **Proactive help** show under **What Copus learned** on the **What Copus handles** page instead, which you open from **Customize** on the Home page. Copus reads them when it decides what to put on the Home page, and in the tasks you start from it and your meeting preps. Copus saves one when you say yes to a suggestion from its weekly review, or when you tell Copus in a conversation, and you can add your own there. See [The Home page](/working/before-you-ask#see-and-correct-what-copus-puts-on-home).
+The **Memory** tab groups your facts under the first four categories. Facts under **Proactive help** show under **What Copus learned** on the **What Copus handles** page instead, which you open from the **⋯** beside **Home** in the sidebar, then **Customize**. Copus reads them when it decides what to save as an item, and in the tasks for your items and your meeting preps. Copus saves one when you say yes to a suggestion from its weekly review, or when you tell Copus in a conversation, and you can add your own there. See [The Home page](/working/before-you-ask#see-and-correct-what-copus-puts-on-home).
 
 Project and session facts have the type **Fact** or **Rule** instead of a category.
 
@@ -78,7 +78,7 @@ Copus sends every rule to your AI provider with each message. Keep rules for pre
 
 When you mention something worth keeping, such as "I always want sources cited," Copus picks the level and saves the fact while it replies. Copus adds a note to the reply that lists each change, such as **Updated global memory** or **Removed from project memory**. When Copus can't save a fact, the note shows **Not saved to global memory** and gives the reason, such as "you deleted this before" or "already remembered".
 
-In work Copus runs with nobody watching, such as a scheduled task's run, Copus saves only session facts. It saves no rule there, and no global or project fact, including a scheduled task's own facts. The note gives the reason "saved only with you here". Copus's weekly review, and its first read of your mail and Slack, still save what they learn about you.
+In work Copus runs with nobody watching, such as a scheduled task's run, Copus saves only session facts. It saves no rule there, and no global or project fact, including a scheduled task's own facts. The note gives the reason "saved only with you here". Copus's weekly review, and its first read of your mail and Slack, still save what they learn about you. The work that decides what Copus tells you on Home saves facts and rules to Home's session memory, and nowhere else.
 
 Each saved change in the note has links:
 
@@ -144,8 +144,9 @@ Copus suggests cleanup for global and project facts only, and leaves rules as th
 
 ## Limitations
 
-- **Session memory has no page.** You see session facts and rules only in the notes on the replies where Copus saved them. To change a session fact, use **Undo** or **Edit** on the note, or ask Copus.
+- **Session memory has no page.** You see session facts and rules only in the notes on the replies where Copus saved them. To change a session fact, use **Undo** or **Edit** on the note, or ask Copus. Home's rules include ones saved with no note, such as a correction from **Correct this call** on the **What Copus handles** page, so ask Copus on Home to see them.
 - **You move a fact to another level only from a conversation.** Use **Edit** on the note on the reply where Copus saved the fact. A fact you add on the **Memory** page stays at the level you add it to.
+- **Your memory is the same on your SSH machines.** Copus keeps your memory on your Mac and on each [SSH machine](/working/ssh-machines) you add. A change on one side reaches the other within a minute while they're connected, or the next time they connect, and when both changed the same fact while apart, the later change wins. A project's or task's memory moves with it.
 - **Memory goes to your AI provider.** Copus stores your memory on your Mac. Copus sends your facts when a conversation starts, and your rules with every message. See [Your data stays local](/control/your-data-stays-local).
 
 ## Related

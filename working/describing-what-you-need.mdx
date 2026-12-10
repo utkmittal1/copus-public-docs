@@ -3,7 +3,7 @@ title: "The message box"
 description: "The message box is where you say what you need. Attach a file, add a folder Copus can change, dictate instead of typing, add a message while Copus is still working, and set how much a conversation does without asking."
 ---
 
-The message box is where you type what you want Copus to do. There is a message box at the bottom of every task, in the **Side chat** drawer, and on the Home page while it has no items. To start a task, select **New task** at the top of the sidebar, or press `⌘N` from anywhere in Copus, and type into the new task's box. Press Enter to send, and Shift+Enter to start a new line. If a message fails to send, Copus puts your text and attachments back in the box.
+The message box is where you type what you want Copus to do. There is a message box at the bottom of every task, in the **Side chat** drawer, and at the bottom of the conversation on the Home page. To start a task, select **New task** at the top of the sidebar, or press `⌘N` from anywhere in Copus, and type into the new task's box. Press Enter to send, and Shift+Enter to start a new line. If a message fails to send, Copus puts your text and attachments back in the box.
 
 The box formats markdown as you type. Type `**bold**` and the words turn bold while the asterisks disappear from view, but the asterisks are still there in what Copus receives, because Copus receives the markdown itself. Underscores are the exception. Markdown normally reads a pair of them as emphasis, so Copus's box switches that off and a name like `Q3_final_v2` reaches Copus exactly as you typed it.
 
@@ -43,7 +43,7 @@ Type while dictation is running and Copus sets recognition aside rather than end
 
 To talk with Copus out loud instead, select **Talk with Copus**, the waveform button next to **Voice input**. Copus listens, sends what you said when you pause, reads its reply aloud, and listens again until you select **End**.
 
-Copus can also read one of its replies aloud with the microphone off: hover the reply and select **Read aloud**, the speaker under it. It reads a digest the same way. See [Digests](/autonomous/autonomous-tasks#digests).
+Copus can also read one of its replies aloud with the microphone off: hover the reply and select **Read aloud**, the speaker under it. It reads a digest the same way. In voice mode on the Home page, ask Copus to read you a digest, and it speaks the digest's version written for listening. See [Digests](/autonomous/autonomous-tasks#digests).
 
 While Copus listens, for dictation or for voice mode, your Mac turns down other sound that's playing, such as music or a video, and brings it back when Copus stops listening.
 
@@ -87,7 +87,7 @@ A new task starts in the mode set by **New tasks start in**, which is **Manual**
 </Warning>
 
 <Note>
-  The approval dropdown appears in a task, including a new one you open with **New task**. The Home page's message box has none, so send your first message there, then set the mode.
+  The approval dropdown appears in a task, including a new one you open with **New task**, and under the message box on the Home page. Home's box has no model picker and no **Add folder**.
 </Note>
 
 ## Check how full the conversation is
@@ -96,7 +96,7 @@ Copus sends the whole conversation to the AI provider on every turn, and the pro
 
 When you switch to another model or provider while you're still working in a conversation, Copus carries the whole conversation over if the new model can hold it. If it can't, Copus summarizes the conversation first, then switches. When you pick the model under the message box and Copus already knows the conversation is too long for it, Copus asks you before it summarizes.
 
-When you come back to a long conversation after a break or after Copus restarts, Copus sends a shorter version of it to save tokens: its first messages, its latest messages and its summary if it has one. Copus does the same when you switch models after a break, and when the AI provider turns the conversation down as too long. It also sends the shorter version when it has to reconnect the conversation to the AI provider, for example after you change its folders, your integrations or the commands its project or team allows outside the sandbox, or after you attach a file from a folder it can't read yet. Copus reads the rest from the conversation when it needs it. A line in the conversation marks the spot.
+When you come back to a long conversation after a break or after Copus restarts, Copus sends a shorter version of it to save tokens: its first messages, its latest messages and its summary if it has one. Copus does the same when you switch models after a break, and when the AI provider turns the conversation down as too long. It also sends the shorter version when it has to reconnect the conversation to the AI provider, for example after you change its folders, your integrations or the commands its project or team allows outside the sandbox, or after you attach a file from a folder it can't read yet. Copus reads the rest from the conversation when it needs it. A line in the conversation marks the spot, except on Home.
 
 The ring appears once a task has a conversation to measure.
 

@@ -1,24 +1,28 @@
 ---
 title: "The Home page"
 sidebarTitle: "Home page"
-description: "Copus reads your mail and Slack and lists what needs you on the Home page, each item with a summary and up to three next steps. Copus starts nothing until you pick a step. Learn what Copus puts on Home, how to act on an item, what Copus learns from your choices, and how to stop it reading."
+description: "Home is your one standing conversation with Copus. Ask for anything there, and Copus posts a short message there when its background work finds an email or Slack thread waiting on you, publishes a digest, or finishes a task. Learn what Copus tells you on Home, how to act on a message, what Copus learns, and how to stop it reading your mail."
 ---
 
-The Home page lists what needs you in your mail and chat. Every 15 minutes, Copus reads what changed in your Gmail and Slack and writes an item for each thing waiting on you. An item is a short title, a summary, and up to three next steps, such as "Reply to Priya accepting Thursday". Copus starts no work and drafts nothing until you pick a step. Beside the list, **Coming up** shows your meetings and reminders for the rest of the day.
+Home is your one standing conversation with Copus. You ask for anything there, the way you would in any chat, and Copus answers in place or starts a task beside the conversation. Copus also posts its own short messages there when work it does in the background needs you or has finished: an email or Slack thread waiting on you, a digest, a scheduled task's run, or a task Home started. Beside the conversation, **Coming up** shows your meetings and reminders for the rest of the day.
 
-This page covers what Copus puts on Home, how to act on an item, and how to stop Copus reading your apps. For tasks you start yourself, see [How Copus works](/concepts/how-copus-works).
+Every 15 minutes, Copus reads what changed in your Gmail and Slack. For each thing waiting on you, it saves an item: a title, a summary, and up to three next steps, such as "Reply to Priya accepting Thursday". Copus starts no work and drafts nothing until you pick a step.
 
-- [See how an item works](#how-it-works), from an email to a reply you send
+This page covers how to:
+
+- [See how a message works](#how-it-works), from an email to a reply you send
+- [Talk to Copus on Home](#talk-to-copus-on-home)
+- [Read Copus's messages](#messages-from-copus), and see what Copus reports there
 - [Check which apps Copus reads](#apps-copus-reads), and what each app gives Copus
 - [Check the requirements](#requirements) before you connect
 - [Connect your apps](#connect-your-apps) from setup, the Home page, or Integrations
-- [See what Copus puts on Home](#what-copus-puts-on-home), and what it skips
+- [See what Copus finds in your mail and chat](#what-copus-finds-in-your-mail-and-chat), and what it skips
 - [Prepare for a meeting](#meetings) from **Coming up**
-- [Read the list](#the-list-on-the-home-page) and open an item
+- [Open an item](#open-an-item) beside the conversation
 - [Act on an item](#act-on-an-item) with a next step or your own words
-- [See when an item leaves Home](#when-an-item-leaves-home)
+- [See when Copus stops following an item](#when-copus-stops-following-an-item)
 - [See how Copus learns from your choices](#how-copus-learns-from-your-choices)
-- [See and correct what Copus puts on Home](#see-and-correct-what-copus-puts-on-home) on the **What Copus handles** page
+- [See and correct what Copus takes on](#see-and-correct-what-copus-puts-on-home) on the **What Copus handles** page
 - [Check when Copus reads your apps](#when-copus-checks)
 - [Pause Copus, or turn off one mailbox or chat](#stop-copus-reading-your-mail-and-chat)
 - [Limitations](#limitations)
@@ -27,15 +31,59 @@ This page covers what Copus puts on Home, how to act on an item, and how to stop
 
 Say a colleague emails to ask for a comparison of two vendors by Friday. Copus might:
 
-1. Read the thread and put an item on Home, titled "Dana wants a vendor comparison by Friday", with the deadline under the title.
-2. Offer next steps, such as "Compare the two vendors in a one-page analysis" and "Reply to Dana asking which criteria matter".
-3. Wait. Nothing happens until you open the item and select a step.
-4. Once you select the comparison, start a task for the item, research the vendors, and write the analysis in the item's chat.
-5. Draft the reply to Dana as a card in the same chat when you ask for it.
+1. Read the thread at its next check and save an item for it.
+2. Post a message on Home that says who wrote, what they need, and by when, with next steps to tap under it, such as "Compare the two vendors in a one-page analysis" and "Reply to Dana asking which criteria matter".
+3. Wait. Nothing happens until you tap a step or tell Copus what you want.
+4. Once you tap the comparison, start the item's task, research the vendors, and write the analysis in that task.
+5. Post on Home when the analysis is ready, with a link that opens it beside the conversation.
+6. Draft the reply to Dana as a card in the item's task when you ask for it.
 
-You read the analysis, select **Send** on the reply, and the item leaves Home.
+You read the analysis, select **Send** on the reply, and the item is done.
 
-Before its first check, Copus builds your People list from your sent mail and your own Slack messages, and writes a guide to how you write in each. Every week, Copus updates both from what you do on Home.
+Before its first check, Copus builds your People list from your sent mail and your own Slack messages, and writes a guide to how you write in each. Every week, Copus updates both from what you do.
+
+## Talk to Copus on Home
+
+Type in the message box at the bottom of Home, which reads "What can I do for you?" while it's empty. Copus answers questions in place. For bigger work, such as a deck, a brief, or research, Copus starts a task, says so in one line, and keeps working on it while you carry on talking. In **Manual**, Copus asks you before it starts the task. Select the task's link to open it in the panel beside the conversation. The task also shows on the **Tasks** page.
+
+Home is one conversation that lasts. Copus makes it once and keeps it: you can't delete it, it isn't listed among your chats in the sidebar, and a search that finds a message in it opens Home. Your DMs to [Copus in Slack](/working/slack-chat) and the Home screen of the [iPhone app](/working/iphone) reach the same conversation. Home has an approval mode like any chat, which you switch under the message box. It starts in the mode set by **New tasks start in**. See [Approvals and permissions](/control/approvals-and-permissions). Home has no model picker, so each message runs on whichever AI provider is your default at that moment.
+
+A follow-up Home sends to a task it started goes straight away, with no approval card. In any other chat, you approve each follow-up first.
+
+Home keeps its own memory, as any conversation does. When you tell Copus how you want to hear about something, such as "don't tell me about the launch channel", Copus saves it as one of Home's rules and follows it in the messages it posts. Home's rules also steer Copus's work in the background from its next run: the mail and chat check, the follow-up check, the meeting checks, the weekly review, the tasks for your items, and your meeting preps. So "never show me airline notices" also stops Copus saving them as items. Scheduled tasks and digests don't follow Home's rules; to change one, ask in the task's own conversation. See [Memory](/context/memory).
+
+To start a task with a clean conversation of its own, select **New task** at the top of the sidebar, or press `⌘N`.
+
+## Messages from Copus
+
+Copus reports into Home from these kinds of background work:
+
+| Work | When Copus may post |
+|---|---|
+| The 15-minute mail and chat check, and the daily follow-up check | They save an item, one message per item |
+| A task Home started | It finishes, fails, stops, or asks you something |
+| The task for an item | Its result is ready, it needs your answer, or it's stuck |
+| A scheduled task or a digest, including ones you set up in other chats | A run finishes, fails, or doesn't start, or Copus stops the task after runs fail |
+| The weekly review | It has suggestions, one message per suggestion |
+| The first read of a new mailbox or Slack | It finishes |
+| The checks of a mailbox or chat | They start failing, or its sign-in ends |
+
+AI teams report to their own team instead. See [AI teams](/autonomous/ai-teams).
+
+Copus decides which reports are worth a message. It leaves out what you told it to skip and what you were just discussing, and keeps a record of each report it let go, with the reason. Ask "why didn't you tell me about Dana's email?" and Copus answers from that record. Copus mentions a task's question, or anything else waiting on you, again each time it posts until it's dealt with. An email or Slack item is the exception. Copus tells you about it once, and again only when something new happens on it, such as a new message or its date drawing near.
+
+Each message starts with a line naming its kind and time, such as "Email · 9:06 AM", then says the point in a few lines: who wrote and what they need, a digest's main points, or what a task made and what's still open. A message about an item also has a round tick at its start, to mark the item done, and the thumbs up and down at the end of its first line. Under the message are up to three answers to tap, such as an item's next steps or "Try again" for a task that stopped, and one link. The link opens the whole thing in the panel beside the conversation, so you stay on Home:
+
+- An email or Slack thread opens its item, with **Summary** and **Messages**.
+- A digest opens the full digest, with its speaker to have it read aloud.
+- A task opens the file it made and its **Chat**. Select **Open as a full chat** there for the task's own page.
+- A sign-in that ended opens Google's sign-in over Home, or **Settings** > **Integrations** for another app.
+
+A tapped answer goes into the conversation as your own message, opening with a short quote of the message it answers. Copus then acts on it, as if you had typed it. Once you tap one, or the thing it's about is dealt with another way, the message's answers go. You can always type something else instead.
+
+A message Copus posts while it's still replying to you waits until that reply ends. When you come back to Home after being away, Home opens at the line **New since you last looked**, above the first message you haven't seen.
+
+Copus also decides which messages deserve a notification, and always notifies you about a scheduled task you asked to hear back from. While Home is on screen, Copus skips the notification. Selecting one opens Home at its message. See [Notifications](/working/notifications).
 
 ## Apps Copus reads
 
@@ -43,9 +91,9 @@ Copus finds what needs you in Gmail and Slack. Google Calendar fills **Coming up
 
 | App | What Copus does with it |
 |---|---|
-| Gmail | Reads every thread that changes, except mail Gmail files under Promotions, Social, or Forums, and writes an item when a thread waits on you |
-| Slack | Reads new messages in your DMs and group DMs, threads you started or replied in, and the channels Copus reads, plus any message that tags you. Writes an item when a conversation waits on you. Leaves out other channels, messages from bots unless they tag you, and your DM with Copus Chat, the app you [talk to Copus in Slack](/working/slack-chat) through |
-| Google Calendar | Shows today's meetings in the **Coming up** box on the Home page, each with its prep if you asked for one. Also checks a proposed event for clashes |
+| Gmail | Reads every thread that changes, except mail Gmail files under Promotions, Social, or Forums, and saves an item when a thread waits on you |
+| Slack | Reads new messages in your DMs and group DMs, threads you started or replied in, and the channels Copus reads, plus any message that tags you. Saves an item when a conversation waits on you. Leaves out other channels, messages from bots unless they tag you, and your DM with Copus Chat, the app you [talk to Copus in Slack](/working/slack-chat) through |
+| Google Calendar | Shows today's meetings in **Coming up** on the Home page, each with its prep if you asked for one. Also checks a proposed event for clashes |
 | Google Drive | Gives Copus access to your files while it works on a task |
 
 A plugin you add in **Settings** > **Integrations** can also bring a mailbox, a chat, or a calendar, such as a company's Outlook. Turn on **Email for Home** or **Messages for Home** on the plugin's app, and Copus reads it for Home too, as long as that source is also on under **Sources** on the **What Copus handles** page. Each one is on there until you turn it off. While it's off, the plugin's panel says "Copus doesn't check it on its own." Turn on **Calendar for Home** to show the plugin's meetings in **Coming up**. These switches decide only what Copus reads for Home. While the plugin is connected, a task you start can still use its mailbox, chat, and calendar.
@@ -74,15 +122,15 @@ To have Copus read Slack, connect Slack on its card in **Settings** > **Integrat
 When you first connect Google, Copus reads your mailbox once to learn about you:
 
 1. Copus reads your recent sent mail and builds your People list. The people you write to most, and most recently, rank highest.
-2. Copus reads your recent threads with the people at the top of your People list, and writes your first items from them, one for each ask still waiting on you. At the same time, Copus writes a guide to how you write and saves facts about you to your [memory](/context/memory).
+2. Copus reads your recent threads with the people at the top of your People list, and saves your first items from them, one for each ask still waiting on you. At the same time, Copus writes a guide to how you write and saves facts about you to your [memory](/context/memory).
 
-When **Messages for Home** turns on for Slack, Copus reads Slack once in the same way. It lists your channels, DMs, and group DMs, and reads up to 1,000 of your own messages from the last 90 days to rank your people and channels. Then it writes a guide to how you write in Slack, and writes its first items from the last 14 days of your DMs with people at the top of your People list, your threads, and messages that tag you.
+When **Messages for Home** turns on for Slack, Copus reads Slack once in the same way. It lists your channels, DMs, and group DMs, and reads up to 1,000 of your own messages from the last 90 days to rank your people and channels. Then it writes a guide to how you write in Slack, and saves its first items from the last 14 days of your DMs with people at the top of your People list, your threads, and messages that tag you.
 
-To see and edit what Copus learned, see [What Copus learns about you](/context/what-copus-learns).
+When the first read of a mailbox finishes, Copus tells you on Home what it learned. If you have no digest yet, that message also offers, once, to set one up. See [Digests](/autonomous/autonomous-tasks#digests). To see and edit what Copus learned, see [What Copus learns about you](/context/what-copus-learns).
 
-## What Copus puts on Home
+## What Copus finds in your mail and chat
 
-Copus writes an item only when an email thread or a Slack conversation waits on you:
+Copus saves an item only when an email thread or a Slack conversation waits on you:
 
 - Someone can't move until you decide, approve, review, or send something
 - Someone asks you a question or makes a request of you
@@ -96,29 +144,21 @@ Each item has one to three next steps. A step can be any kind of work: a reply, 
 
 One item can cover several emails and Slack conversations. Copus puts them on one item when you'd handle them together, such as messages from different people about the same event or plan, and keeps apart asks you'd answer separately. When an item covers more than one conversation, each step names the one it's for, such as "Accept Thursday · email to Priya".
 
-When a new message arrives on a conversation already on Home, Copus rewrites that item's title, summary, and steps. Copus takes the item off Home when the new message settles the ask, whether it's your own reply in Gmail or Slack or someone else's, or when the ask's moment has passed. If the conversation moved on and still waits on you, Copus rewrites the item to where it stands now.
+When a new message arrives on a conversation Copus already has an item for, Copus rewrites that item's title, summary, and steps. Copus stops following the item when the new message settles the ask, whether it's your own reply in Gmail or Slack or someone else's, or when the ask's moment has passed. If the conversation moved on and still waits on you, Copus rewrites the item to where it stands now.
 
-Once a day, Copus looks back over the last 7 days for conversations that went quiet: email threads with no reply for three days or more, and Slack and other chat conversations with none for a day or more. When someone is waiting on you, or you're waiting on someone, Copus writes an item with steps such as "Reply to Lee with the signed contract" or "Nudge Dan about the venue". Copus leaves a quiet conversation alone when the silence has a reason, such as a settled matter, and skips an ask that wasn't made to you.
+Once a day, Copus looks back over the last 7 days for conversations that went quiet: email threads with no reply for three days or more, and Slack and other chat conversations with none for a day or more. When someone is waiting on you, or you're waiting on someone, Copus saves an item with steps such as "Reply to Lee with the signed contract" or "Nudge Dan about the venue". Copus leaves a quiet conversation alone when the silence has a reason, such as a settled matter, and skips an ask that wasn't made to you.
+
+Copus also skips a conversation when, since its last message, you marked its item done or removed the item from Home. It skips one whose item you've seen since then, by opening the item or seeing Home's message about it, unless the item's date, such as "Reply by Friday", is today or tomorrow. An item you haven't seen gets one reminder until someone writes in the conversation again.
 
 ### Meetings
 
-**Coming up**, beside the list, shows the meetings still ahead today and the reminders due today. Copus doesn't prepare for meetings on its own. To have Copus write a prep document for a meeting, select **Prep this meeting** under it. Copus searches your mail, files, chats, and notes, reads what it knows about the people on the meeting, and shows the prep next to the meeting. The button shows on any meeting that hasn't started and has no prep yet, including one only you are invited to.
+**Coming up**, beside the conversation, shows the meetings still ahead today and the reminders due today. In a narrow window, it folds into one line at the top of Home. Copus doesn't prepare for meetings on its own. To have Copus write a prep document for a meeting, select **Prep this meeting** under it. Copus searches your mail, files, chats, and notes, reads what it knows about the people on the meeting, and shows the prep next to the meeting. The button shows on any meeting that hasn't started and has no prep yet, including one only you are invited to.
 
-See [Reminders](/working/reminders) for the reminders. Your digests have their own box under **Coming up**. See [Digests](/autonomous/autonomous-tasks#digests).
+See [Reminders](/working/reminders) for the reminders.
 
-## The list on the Home page
+## Open an item
 
-Each row shows who the item is from, with the Gmail or Slack logo on their picture, the item's title, and the time of its latest message. When you must act by a date, the date shows under the title, such as "RSVP by Nov 30". Copus groups the rows under **Today**, **Yesterday**, and **Earlier**, by each item's latest message. A row stands out as new until you first open it.
-
-The right of a row says where the item's work stands, once you've started some. A spinner shows while Copus works. **Reply ready** means a draft waits for you to send it, **Ready** means other finished work waits, and **Needs you** means Copus asked you something.
-
-The line under the greeting says how many email threads and Slack conversations Copus went through today, and how many items wait for you. Items stay on Home, whatever day they arrived, until they leave in one of the ways below.
-
-Home shows the message box and a few suggested tasks only when it has no items. To start a task of your own at any time, select **New task** at the top of the sidebar, or press `⌘N`.
-
-### Open an item
-
-Select a row to open the item beside the page. A row with a draft or a question waiting opens on **Chat**. Every other row opens on **Summary**.
+Select the link on an item's message to open the item beside the conversation. An item has up to three tabs:
 
 - **Summary** shows who the item is from, the summary, and the item's next steps. Under them, select **Something else…** to tell Copus what you want in your own words.
 - **Messages** shows each email and Slack conversation behind the item, laid out the way its app lays it out. Select **Open in Gmail** or **Open in Slack** to open it there. **Open in Slack** opens the channel, not the exact thread. A plugin's mailbox or chat has no such button.
@@ -128,29 +168,31 @@ Copus shows each email with its own layout and fonts, and never runs anything in
 
 ## Act on an item
 
-Select a next step to have Copus do it. Copus creates a task for the item, sends the step as your first message, and opens **Chat**. With your message, Copus gives the task the item's summary, its conversations, and the steps you didn't pick. To ask for something else, select **Something else…**, type what you want, and send it. Copus creates the task only when you send, so an item you leave without writing gets no task.
+Tap a next step under the item's message, or tell Copus in your own words, such as "draft a reply saying yes". In **Manual**, Copus asks you before it starts the item's task. Copus runs the step in the item's task: it creates the task the first time, and gives it the item's summary, its conversations, and the steps you didn't pick. A next step you select on the item's **Summary** goes into Home the same way. To have the item's task do something else, select **Something else…** on **Summary**, type what you want, and send it. Copus creates the task only when you send, so an item you leave without writing gets no task.
 
-Each item has one task. Every step you pick later, and every message you type in **Chat**, goes into that same task. After you pick a step, **Summary** says "You picked" with the step and **Open the chat**, and lists the rest under **Other next steps**. New messages on the item's conversations join its task, without starting any work.
+Each item has one task. Every step you pick later, and every message you type in its **Chat**, goes into that same task. After you pick a step, **Summary** says "You picked" with the step and **Open the chat**, and lists the rest under **Other next steps**. New messages on the item's conversations join its task, without starting any work. When the task has a draft or a result ready, needs your answer, or gets stuck, Copus tells you on Home.
 
-The item's task works like any other conversation. Copus drafts emails, Slack messages, events, and answers to invitations as cards in the chat, and sends, posts, or creates nothing until you select the button on the card. Files Copus makes show in the chat too. [What Copus hands back](/working/files-and-deliverables#use-the-actions-on-a-card) covers each card. When an app's tools are switched off, Copus says so in the chat rather than drafting a card for it. The task also shows in the sidebar and on the **Tasks Copus started** tab of the **Tasks** page. Select **Open as a full chat** to open it on its own page.
+The item's task works like any other conversation. Copus drafts emails, Slack messages, events, and answers to invitations as cards in the task's chat, and sends, posts, or creates nothing until you select the button on the card. Files Copus makes show in the chat too. [What Copus hands back](/working/files-and-deliverables#use-the-actions-on-a-card) covers each card. When an app's tools are switched off, Copus says so in the chat rather than drafting a card for it. The task also shows on the **Tasks Copus started** tab of the **Tasks** page. Select **Open as a full chat** to open it on its own page.
 
 The task runs in the approval mode set by **New tasks start in** when Copus creates it, and you can't switch its mode afterwards. It browses in Copus's own browser, never your Chrome, and you can't add a folder of your own to it. See [Approvals and permissions](/control/approvals-and-permissions).
 
-## When an item leaves Home
+## When Copus stops following an item
 
-An item leaves Home when:
+Copus stops following an item when:
 
-- You send an email or a Slack message from its chat.
-- You select **Done** at the top of the item. Its task stays in the sidebar.
-- You select the thumbs down beside **Was this worth showing?**, optionally say what should change, and select **Remove from Home**.
+- You send an email or a Slack message from its task.
+- You tick the item's message on Home, select **Done** at the top of the item, or tell Copus on Home that you've dealt with it. Its task stays on the **Tasks** page.
+- You select the thumbs down on the item's message, or beside **Was this worth showing?** in the item.
 - A new message settles it, from you or someone else, or shows its moment has passed, at the next check.
-- Seven days pass with no new message on it and no message from you in its chat.
+- Seven days pass with no new message on it and no message from you in its task.
 
-Saving a draft, creating an event, or answering an invitation from the item's chat leaves the item on Home. A later message on a conversation whose item left Home can bring a new item.
+Once Copus stops following an item, each of its messages on Home folds to one line that says how, such as "Done", "Removed from Home", or "You replied". Select the line to read the message again. Saving a draft, creating an event, or answering an invitation from the item's task leaves the item open. A later message on a conversation whose item was closed can bring a new item.
+
+After you tick a message or give an item a thumbs down, the folded line shows **Undo** for five seconds. Copus marks the item done or removes it when they pass, or as soon as you leave Home. After a thumbs down, the line also shows **Say why** for those five seconds. Select it to tell Copus what should change, and Copus holds the removal until you send your note or close it empty. Once the removal goes without a note, you can't add one.
 
 ## How Copus learns from your choices
 
-Copus records what you do with each item: the step you pick and the steps offered beside it, the words you write instead of a step, a change of course right after a step, your edits to a draft before you send it, your thumbs up or down and any note, **Done** on an item you never opened, and items you leave unopened for a week. Once a week, Copus reviews the week and updates:
+Copus records what you do with each item and what it told you: the step you pick and the steps offered beside it, the words you write instead of a step, a change of course right after a step, your edits to a draft before you send it, your thumbs up or down and any note, and **Done** on an item. It also records which reports it posted on Home, which it let go and why, and what you said back. Once a week, Copus reviews the week and updates:
 
 - **Your memory**, with facts about you and your work
 - **Your writing guides**, where your edits show a habit a guide doesn't describe yet
@@ -161,46 +203,48 @@ Copus saves a fact when it sees a pattern across the week. You find your writing
 
 A note you leave with a thumbs down takes effect sooner. The mail and chat check follows it from its next run, so "stop showing me airline notices" works within 15 minutes.
 
-The weekly review can also suggest up to four changes to what Copus puts on Home and the steps it offers, each asked as a yes-or-no question on the **Copus is learning** card on the Home page. Select **Yes** and Copus saves the change as a fact under **Proactive help**, which Copus reads when it decides what to put on Home, and in the tasks you start from it and your meeting preps. Select **No** and the review won't ask it again. A thumbs-down note lasts past the next weekly review only once you say yes to a change like it.
+The weekly review can also suggest up to four changes to what Copus takes on and the steps it offers. Copus posts each one on Home as a yes-or-no question, and lists them under **Copus suggests** on the **What Copus handles** page. Say yes and Copus saves the change as a fact under **Proactive help**, which Copus reads when it decides what to save as an item, and in the tasks you start from an item and your meeting preps. Say no and the review won't ask it again. A thumbs-down note lasts past the next weekly review only once you say yes to a change like it. For a change you want to keep, tell Copus on Home instead: one of Home's rules stays until you ask Copus to drop it.
 
 ### See and correct what Copus puts on Home
 
-**What Copus handles** is the page for what Copus does on its own: which mailboxes and chats it reads, what it put on Home in the last seven days and why, and what steers it. To open the page, select **Customize** in the menu beside **Checked** on the Home page, or **See what Copus handles** on the **Copus is learning** card.
+**What Copus handles** is the page for what Copus does on its own: which mailboxes and chats it reads, which items it saved in the last seven days and why, and what steers it. To open the page, select the **⋯** beside **Home** in the sidebar, then **Customize**.
 
 The **Sources** card at the top lists each connected mailbox and chat, such as Gmail, Slack, or a plugin's Outlook, with when Copus last checked it and a switch. Turn a source off when you don't want Copus reading it for Home, such as a personal Gmail on a work laptop. See [Stop Copus reading your mail and chat](#stop-copus-reading-your-mail-and-chat) for what changes when a source is off.
 
-Below the chart of the week, Copus lists each item it put on Home, with its reason, and each next step you picked. Select **On Home** or **You picked** to see only those. When the **Sources** card lists more than one source, the menu beside the filters starts on **All sources**. Pick one source there to see only what came from it, in the chart and in the list. Select **Skipped** to see each email or Slack conversation the 15-minute check read and left off Home, with who sent it and why Copus passed on it.
+Below the chart of the week, Copus lists each item it saved, with its reason, and each next step you picked. Select **On Home** or **You picked** to see only those. When the **Sources** card lists more than one source, the menu beside the filters starts on **All sources**. Pick one source there to see only what came from it, in the chart and in the list. Select **Skipped** to see each email or Slack conversation the 15-minute check read and passed over, with who sent it and why Copus passed on it.
 
-When Copus puts things on Home you'd rather it left off, skips things you want, or offers the wrong steps, select **Correct this call** on the row, and Copus follows the correction from its next check.
+When Copus got a row wrong, such as an item it saved, the steps it offered, or a meeting prep, select **Correct this call** on that row and say whether you want more or less like it. Copus adds your words to Home's rules, which steer what Copus tells you on Home and what its checks save and offer from their next run.
 
 ## When Copus checks
 
 | Schedule | What Copus does |
 |---|---|
 | Every 15 minutes | Reads what changed in each mailbox and chat Copus checks since the last check, in one run |
-| Daily, at 8 AM | Looks at quiet conversations in each mailbox and chat Copus checks, and writes items for the follow-ups |
-| Weekly | Reviews what you did on Home and updates your memory, writing guides, People list, and channel notes |
+| Daily, at 8 AM | Looks at quiet conversations in each mailbox and chat Copus checks, and saves items for the follow-ups |
+| Weekly | Reviews what you did with your items and what Copus told you, and updates your memory, writing guides, People list, and channel notes |
 
 On **What Copus handles**, the 15-minute check is **Mail and chat check** and the daily look at quiet conversations is **Follow-up check**. To run either straight away, select **Check now** under it there. To run the weekly review, select **Review now**.
 
 ## Stop Copus reading your mail and chat
 
-To stop Copus reading your mail and chat for a while, select **Pause checking**. On the Home page it sits in the menu beside the line that says when Copus last checked your mail, such as **Checked 5m ago**, and on the line itself when Home has no items. It's also on **What Copus handles**. While Copus is paused, it stops the 15-minute check of your mail and Slack, the daily look at quiet conversations, and its first read of your mailbox or Slack if that read hasn't finished. The Home page then reads **Checking paused**. Tasks you start, your scheduled tasks and digests, the **Coming up** box, and the weekly review keep running. Select **Resume** on Home, or **Resume checking** on **What Copus handles**, to start again. Copus checks your mail as soon as you resume.
+To stop Copus reading your mail and chat for a while, select the **⋯** beside **Home** in the sidebar, then **Pause checking**. It's also on **What Copus handles**. While Copus is paused, it stops the 15-minute check of your mail and Slack, the daily look at quiet conversations, and its first read of your mailbox or Slack if that read hasn't finished. Home then shows **Checking paused** at the top of the column beside the conversation, or above the conversation in a narrow window or while a panel is open beside it. Tasks you start, your scheduled tasks and digests, **Coming up**, and the weekly review keep running. Select **Resume** on Home, or **Resume checking** on **What Copus handles**, to start again. Copus checks your mail as soon as you resume.
 
-To stop Copus reading one mailbox or chat, turn that source off under **Sources** on **What Copus handles**. Copus then skips it in the mail and chat check and the follow-up check. Your own conversations, the tasks you start from Home, the cards in them, and **Coming up** still use the source. Copus drops the source's conversations from the items on the Home page, and an item with no conversation left leaves Home. When you turn a mailbox or Slack back on, the 15-minute check reads only what arrives from then on. The daily follow-up check still looks back over the last 7 days for quiet conversations, including ones from while the source was off. With every mailbox and chat off, the Home page reads **Not checking mail**, with **Customize** beside it.
+While checking works, Home shows nothing about it. When the checks of a mailbox or chat keep failing, or its sign-in ends, Copus posts a message saying so, and Home shows a warning in the same place until it's fixed, with the fix, such as **Sign in**.
+
+To stop Copus reading one mailbox or chat, turn that source off under **Sources** on **What Copus handles**. Copus then skips it in the mail and chat check and the follow-up check. Your own conversations, the tasks you start from an item, the cards in them, and **Coming up** still use the source. Copus drops the source's conversations from your items, and stops following an item with no conversation left. When you turn a mailbox or Slack back on, the 15-minute check reads only what arrives from then on. The daily follow-up check still looks back over the last 7 days for quiet conversations, including ones from while the source was off. With every mailbox and chat off, the Home page reads **Not checking mail**, with **Customize** beside it.
 
 To take Google out of Copus entirely, open the **Google** card in **Settings** > **Integrations** and select **Disconnect**. Copus then can't use Gmail, Google Calendar, or Google Drive in tasks you start either. To stop Copus reading Slack in the background and keep Slack for tasks you start, turn off **Messages for Home** on the **Slack** card.
 
 ## Limitations
 
-- **Copus reads only your mail and chat for Home.** That means Gmail and Slack, and a plugin's mailbox or chat you turned on for Home, each while it's on under **Sources**. Google Drive and your other connected apps support the tasks you start from an item.
+- **Copus reads only your mail and chat for items.** That means Gmail and Slack, and a plugin's mailbox or chat you turned on for Home, each while it's on under **Sources**. Google Drive and your other connected apps support the tasks you start from an item.
 - **Copus skips three Gmail tabs.** Mail that Gmail files under Promotions, Social, or Forums never becomes an item, including mailing-list mail that lands in Forums.
 - **Copus reads only some Slack channels.** It reads a channel's new posts only when the channel's importance is 4 or 5, and only channels you're in. See [Channels](/context/what-copus-learns#review-and-edit-your-channels).
-- **Copus works only while it's open.** Checks run only while Copus is open and your Mac is awake. When you open Copus after a missed check, Copus runs that check once. If the sign-in of a mailbox or of Slack ends, Copus stops checking it, and the Home page shows a warning naming it, with **Sign in**. Copus checks it again once you sign in. See [Troubleshooting](/reference/troubleshooting#when-background-work-stalls).
-- **Copus can misjudge a thread.** Copus sometimes puts something on Home you'd ignore, misses something you want, or offers steps you wouldn't take. It can also put two conversations on one item when they belong apart, or keep apart two that belong together. The weekly review reads your thumbs, your notes, and the steps you pick.
-- **Copus changes nothing in your connected apps on its own.** The checks only read your apps. You send every email and Slack message, create every event, and answer every invitation yourself, with the button on its card. Copus Chat's replies in its own DM with you are the one exception.
-- **The greeting's count can run low.** A check that fails records nothing, so the conversations it read are missing from the count.
-- **Your mail and Slack messages go to your AI provider.** To decide what needs you, Copus sends your mail and Slack messages to your AI provider. The first read of Gmail sends up to 60 of your most recent sent emails, and up to 40 threads from the last 14 days with the people at the top of your People list. The first read of Slack sends up to 300 of your own Slack messages, and up to 40 conversations from the last 14 days. Each 15-minute check sends every changed thread outside the Promotions, Social, and Forums tabs in full, as text, and each Slack conversation it keeps with its new messages and some earlier ones, with Copus's notes on the people in each, and your recent thumbs-down notes. It contacts your provider only when something has changed. The daily check sends the quiet conversations it looks at. A task you start from an item sends the item's title, summary, steps, and conversations. **Prep this meeting** sends the meeting's details and what Copus finds about it in your mail, files, chats, and notes. The checks and these tasks may also send what they find in your conversations, projects, and tasks in Copus. Copus shows an email's own layout only on your screen, reads it from Gmail each time you open the email, and never sends it to your provider. See [Your data stays local](/control/your-data-stays-local).
+- **Copus works only while it's open.** Checks run only while Copus is open and your Mac is awake. When you open Copus after a missed check, Copus runs that check once. If the sign-in of a mailbox or of Slack ends, Copus stops checking it until you sign in again.
+- **Copus can misjudge.** Copus sometimes saves something you'd ignore, misses something you want, or offers steps you wouldn't take. It can also put two conversations on one item when they belong apart, or keep apart two that belong together. And it can tell you about something you'd rather skip, or let go of something you wanted to hear. Tell Copus on Home what to change, and it saves that as one of Home's rules, which its checks follow too.
+- **Home's rules have no page.** Some show in the notes on the replies where Copus saved them, and some show nowhere, such as a correction from **Correct this call**. To see or change them, ask Copus on Home.
+- **Copus changes nothing in your connected apps on its own.** The checks only read your apps, and so does the work that decides what Copus tells you on Home. You send every email and Slack message, create every event, and answer every invitation yourself, with the button on its card. Copus Chat's replies in its own DM with you are the one exception.
+- **Your mail and Slack messages go to your AI provider.** To decide what needs you, Copus sends your mail and Slack messages to your AI provider. The first read of Gmail sends up to 60 of your most recent sent emails, and up to 40 threads from the last 14 days with the people at the top of your People list. The first read of Slack sends up to 300 of your own Slack messages, and up to 40 conversations from the last 14 days. Each 15-minute check sends every changed thread outside the Promotions, Social, and Forums tabs in full, as text, and each Slack conversation it keeps with its new messages and some earlier ones, with Copus's notes on the people in each, and your recent thumbs-down notes. It contacts your provider only when something has changed. The daily check sends the quiet conversations it looks at. To decide what to tell you on Home, Copus sends each report about its background work, such as an item's title, summary, and steps, a digest, or the start of what a task said, with a short list of what's still open, Home's rules, and your latest messages on Home. The weekly review also sends what Copus told you on Home that week, what it let go and why, and your messages on Home. A task you start from an item sends the item's title, summary, steps, and conversations. **Prep this meeting** sends the meeting's details and what Copus finds about it in your mail, files, chats, and notes. The checks, the weekly review, and these tasks send Home's rules too. The checks and these tasks may also send what they find in your conversations, projects, and tasks in Copus. Copus shows an email's own layout only on your screen, reads it from Gmail each time you open the email, and never sends it to your provider. See [Your data stays local](/control/your-data-stays-local).
 
 ## Related
 

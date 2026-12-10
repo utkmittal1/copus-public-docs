@@ -21,7 +21,7 @@ An integration is a connection between Copus and an app you already use. When yo
 
 Copus sets every tool that changes something to **Ask**, and leaves some tools switched off. You choose what each tool does from that app's panel afterwards. In **Manual**, Copus asks you before it runs a tool set to **Ask**. On **Autopilot** and **Full access**, Copus follows its own rules for each kind of change instead. When Copus works with nobody watching, such as in a scheduled task's run or a meeting prep, Copus uses only an app's read tools, whatever the tool's setting. See [Integrations](/connections/integrations#what-copus-may-do-once-an-integration-is-in-place).
 
-Copus also reads Gmail and Slack to list what needs you on the Home page, and Google Calendar to show your meetings there. Gmail, Google Calendar, and Google Drive connect together, with one Google sign-in, from **Connect Google** on the Home page or the **Google** card on the **Integrations** page. Slack connects from its own card there, through a Slack app you create in your workspace. See [The Home page](/working/before-you-ask).
+Copus also reads Gmail and Slack to find what needs you and tell you on the Home page, and Google Calendar to show your meetings there. Gmail, Google Calendar, and Google Drive connect together, with one Google sign-in, from **Connect Google** on the Home page or the **Google** card on the **Integrations** page. Slack connects from its own card there, through a Slack app you create in your workspace. See [The Home page](/working/before-you-ask).
 
 You can also point Copus at a service Copus has no built-in integration for, with **+ Add Custom** on the **Integrations** page.
 
@@ -52,6 +52,8 @@ Copus keeps credentials in two places. Copus never shows a stored credential bac
 | An integration | Your Mac's keychain, one item per integration, holding the access token or key Copus signs in with. For a custom server, the item also holds its address and launch config. AWS Documentation is the exception: it needs no account, so Copus stores nothing for it |
 | A secret | Your Mac's keychain, one item per field, where a field is one named piece of a credential such as a password or a host name |
 | A website sign-in | A file in Copus's own data folder, holding the cookies and stored site data the site handed Copus's browser. Copus reads that file to carry a sign-in into later tasks |
+
+On an [SSH machine](/working/ssh-machines), Copus keeps the integration sign-ins and secrets it copies there in an encrypted file, whose key stays in your Mac's keychain.
 
 ## Other ways Copus reaches outside your Mac
 

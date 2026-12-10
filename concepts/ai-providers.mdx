@@ -37,6 +37,8 @@ Anthropic and OpenAI sit under **Model APIs**. Each card shows **API key saved**
 
 If you don't finish signing in within a few minutes, Copus ends the sign-in and shows **This sign-in expired. Start again.** Select **Sign in** to start a new sign-in.
 
+On an [SSH machine](/working/ssh-machines), Claude Code and Codex sign in separately from your Mac, with a command Copus shows you to run in Terminal.
+
 Each model can hold only so much of a conversation, and Copus needs to know how much before you switch a long conversation to it. Copus sends one short message to each model whose limit it doesn't know, to learn that limit. It does this when you sign in to Claude Code or Codex, including one a plugin brings, and whenever it finds such a model on a provider you've signed in to. These messages use a little of your plan.
 
 ### Use Claude Code or Codex from a plugin
@@ -77,9 +79,9 @@ An [AI team](/autonomous/ai-teams#settings-and-permissions) runs on the provider
 
 ## What the default controls
 
-Your default provider runs everything you don't pick a provider for: new tasks, scheduled tasks, the tasks you start from the Home page, and Copus's checks of your mail and Slack. See [The Home page](/working/before-you-ask).
+Your default provider runs everything you don't pick a provider for: new tasks, scheduled tasks, the tasks for your items on the Home page, Copus's checks of your mail and Slack, and the work that decides what Copus tells you on Home. See [The Home page](/working/before-you-ask).
 
-[Side chat](/working/describing-what-you-need#ask-in-side-chat) also runs on the default provider. Each message you send there uses the provider that is the default at that moment.
+[Side chat](/working/describing-what-you-need#ask-in-side-chat) and the conversation on the Home page also run on the default provider, since neither has a model picker. Each message you send there uses the provider that is the default at that moment.
 
 To change the default, select **Change** on the **Default AI provider** card and pick another provider. You can pick only a provider you have signed in to or added a key for. One provider is always the default. The change applies to work that starts after it, and to AI teams that use the default.
 
@@ -87,7 +89,7 @@ To change the default, select **Change** on the **Default AI provider** card and
 
 Copus picks a model and an effort level for each kind of work on the default provider. Under **Models**, **Use defaults** is selected. Copus moves its picks to newer models as they come out.
 
-To choose your own, select **Customize**. The card lists each kind of work, such as **Conversations**, **Scheduled tasks**, and **Checking mail and chat**, with a model and level for each. **Follow-ups and meetings** covers the morning look at quiet conversations, and **Work Copus found** covers the tasks you start from a next step on the Home page and the meeting preps you ask for. Copus keeps its own picks for the ones you leave alone. Select **Reset** to put one back, or **Use defaults** to go back to Copus's picks for all of them. Select **Done** to keep your changes, or **Cancel** to undo them. Select **Customize** again to open or close the list. Copus keeps your choices for each provider, so they come back when you make that provider the default again.
+To choose your own, select **Customize**. The card lists each kind of work, such as **Conversations**, **Scheduled tasks**, and **Checking mail and chat**, with a model and level for each. **Conversations** covers the conversation on Home too, and **Checking mail and chat** also covers the work that decides what Copus tells you there. **Follow-ups** covers the morning look at quiet conversations, and **Tasks from Home** covers the tasks for your items and the meeting preps you ask for. Copus keeps its own picks for the ones you leave alone. Select **Reset** to put one back, or **Use defaults** to go back to Copus's picks for all of them. Select **Done** to keep your changes, or **Cancel** to undo them. Select **Customize** again to open or close the list. Copus keeps your choices for each provider, so they come back when you make that provider the default again.
 
 ## Next steps
 
