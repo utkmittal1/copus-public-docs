@@ -80,11 +80,11 @@ Jump to the group your problem sits in:
   </Accordion>
 
   <Accordion title="You want to remove a saved website sign-in">
-    Copus has no screen for reviewing or deleting a saved sign-in. Copus keeps a saved sign-in for that site for every later task. [Web and sign-ins](/connections/web-and-sign-ins) covers saved sign-ins.
+    Open **Settings** > **Browser**. Under **Signed in to**, select **Sign out** beside the site. [Web and sign-ins](/connections/web-and-sign-ins) covers saved sign-ins.
   </Accordion>
 
   <Accordion title="Copus can't use your own Chrome">
-    Copus works in your Chrome through an extension. Open **Settings** > **Built-in tools**, and find the setting **Use my Chrome for sites I’m signed in to**. If the extension is missing, the setting offers **Set up**. Select it, and Copus explains that the Playwright team at Microsoft publishes the extension and offers **Install extension**. Install the extension and come back, and Copus turns the setting on when the extension is installed. If the extension is installed but switched off, a warning under the setting says so, and you turn the extension back on in Chrome.
+    Copus works in your Chrome through an extension. Open **Settings** > **Browser**, and find the setting **Use my Chrome for sites I’m signed in to**. If the extension is missing, the setting offers **Set up**. Select it, and Copus explains that the Playwright team at Microsoft publishes the extension and offers **Install extension**. Install the extension and come back, and Copus turns the setting on when the extension is installed. If the extension is installed but switched off, a warning under the setting says so, and you turn the extension back on in Chrome.
   </Accordion>
 
   <Accordion title="Connecting AWS Documentation fails">
@@ -98,7 +98,7 @@ Jump to the group your problem sits in:
   <Accordion title="An approval card says Not answered">
     Copus waits 10 minutes for you to answer an approval card. After that, Copus skips the action and marks the card **Not answered**. Select **Check in** on the card, and Copus picks the task back up and asks you again.
 
-    In work that runs with nobody watching, Copus never waits for an answer. In that work, Copus refuses your own Chrome and sign-in files as soon as they come up. In a task on **Autopilot** or **Full access** with you present, Copus runs most actions without asking, and waits for your answer on the ones it still asks about, such as sign-in files and your own Chrome. [Approvals and permissions](/control/approvals-and-permissions) lists what each mode asks.
+    In work that runs with nobody watching, Copus never waits for an answer. In that work, Copus refuses sign-in files as soon as they come up, and refuses your own Chrome on any site you didn't approve for that work. A run of a scheduled task asks you on the task's page for what Copus refused it. See [Scheduled tasks](/autonomous/autonomous-tasks#when-a-run-needs-you). In a task on **Autopilot** or **Full access** with you present, Copus runs most actions without asking, and waits for your answer on the ones it still asks about, such as sign-in files and your own Chrome. [Approvals and permissions](/control/approvals-and-permissions) lists what each mode asks.
   </Accordion>
 
   <Accordion title="Copus says a tool is turned off">
@@ -132,7 +132,7 @@ Jump to the group your problem sits in:
   <Accordion title="A scheduled task shows Failed, or one of its runs needs you">
     **Failed** in red on the task means Copus stopped the task after several runs failed in a row. Copus also marks the run that broke with its own **Failed** badge. If that run opened a conversation, select the run to see what went wrong. Sort the cause, then select **Resume**.
 
-    These badges belong to a single run. **Needs you** in amber means a run is waiting on you, so select the run to see what for. **Trying again**, followed by when, means Copus tries the run again on its own at that time, and you don't need to act. When the task is paused, failed, or finished, the badge reads **Retry held** instead.
+    These badges belong to a single run. **Needs you** in amber means a run is waiting on you. The top of the task's page shows what for: a request to **Approve** or **Decline**, a **Sign in**, or a message with **Run again**. See [When a run needs you](/autonomous/autonomous-tasks#when-a-run-needs-you). **Trying again**, followed by when, means Copus tries the run again on its own at that time, and you don't need to act. When the task is paused, failed, or finished, the badge reads **Retry held** instead.
   </Accordion>
 
   <Accordion title="The Home page says Copus hasn't checked a mailbox or Slack">

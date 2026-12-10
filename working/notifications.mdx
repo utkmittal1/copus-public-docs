@@ -23,7 +23,7 @@ This page covers how to:
 | Connector broken | When a connected tool stops working, or a message can't reach your [Copus Chat DM in Slack](/working/slack-chat). |
 | Reminder | When a reminder you set goes off. Reminders come at their time, even outside your notification hours. |
 | Task tells you | When a run of a scheduled task finds something you asked to hear about at once. Copus also posts what the run said on Home, under the task's name. |
-| Run was refused something | When a run of a scheduled task needed a site or action you haven't approved for it. |
+| Task needs you | When a run of a scheduled task asks you to approve something it needs, such as a site, a person to email, a saved secret, or a command. |
 | Team needs you | When an AI team adds something to its Needs you, such as a question or something to approve. |
 | Ready for you | When a meeting prep is ready for you. |
 | Copus needs you | When a meeting prep is waiting on your answer or is stuck. |
@@ -32,6 +32,8 @@ This page covers how to:
 
 Copus tells you on the [Home page](/working/before-you-ask#messages-from-copus) when a scheduled run finishes, fails, or doesn't start, when a task stops itself, when the task for an item or a task Home started needs you, and when its checks find something waiting on you. Copus decides which of those messages deserve a **Message in Home** notification, and always sends one for a task you asked to hear back from, unless the run already told you itself with a **Task tells you**. See [Scheduled tasks](/autonomous/autonomous-tasks#run-a-task-once).
 
+A run that stops to ask you for something new raises one **Task needs you**, headed with the task's name and saying how many requests wait. See [Scheduled tasks](/autonomous/autonomous-tasks#when-a-run-needs-you).
+
 An AI team notifies you in two ways. **Team needs you** arrives when the team needs something from you, such as an answer, a design to approve, or requirements to review. It also arrives when a scheduled teammate can't run because its AI provider is signed out or out of credit. **Agent responded** and **Approval needed** arrive from your own conversations with the team. Finished work that the lead doesn't ask you about waits under **Ready** on the team screen and raises no notification.
 
 When you select a notification, Copus opens what the notification is about:
@@ -39,7 +41,7 @@ When you select a notification, Copus opens what the notification is about:
 - **Agent responded** and **Approval needed**: the conversation.
 - **Reminder**: the conversation you set the reminder in, or the Home page if you deleted that conversation.
 - **Message in Home** and **Task tells you**: the Home page, at that message.
-- **Run was refused something**: the task.
+- **Task needs you**: the task.
 - **Team needs you**: the team.
 - **Connector broken**: **Settings** > **Integrations**. For a message that couldn't reach Slack, the Home page.
 - **Ready for you** and **Copus needs you**: the Home page, with the meeting prep open beside the conversation.
