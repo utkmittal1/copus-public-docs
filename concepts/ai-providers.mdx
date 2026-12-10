@@ -47,7 +47,7 @@ A plugin you add in **Integrations** can bring its own Claude Code, or its own s
 
 A plugin's provider signs in with the plugin's company login instead of a Claude or ChatGPT account. Select its card, select **Sign in**, then finish signing in in the Terminal window that opens. Copus checks each plugin sign-in every minute, so the card shows **Needs sign-in** soon after the login ends, and **Signed in** again soon after you sign in, even when you sign in from your own Terminal. When the plugin's provider needs sign-in and is your default, or a task's message failed on it, Copus shows a red banner named after the plugin, such as "Acme needs sign-in." Select **Sign in** on the banner to start the same Terminal sign-in.
 
-When you remove a plugin, Copus moves the tasks, scheduled tasks, and AI teams on its providers to your default provider, and adds a note to each moved task's conversation. If one of the plugin's providers was your default, Copus's own Claude Code or Codex, whichever matches it, becomes the default.
+When you remove a plugin, Copus moves the tasks, scheduled tasks, and AI teams on its providers to your default provider, and adds a note to each moved task's conversation. If you picked one of its providers for Home, Home follows the default again. If one of the plugin's providers was your default, Copus's own Claude Code or Codex, whichever matches it, becomes the default.
 
 ## Add an API key
 
@@ -81,7 +81,9 @@ An [AI team](/autonomous/ai-teams#settings-and-permissions) runs on the provider
 
 Your default provider runs everything you don't pick a provider for: new tasks, scheduled tasks, the tasks for your items on the Home page, Copus's checks of your mail and Slack, and the work that decides what Copus tells you on Home. See [The Home page](/working/before-you-ask).
 
-[Side chat](/working/describing-what-you-need#ask-in-side-chat) and the conversation on the Home page also run on the default provider, since neither has a model picker. Each message you send there uses the provider that is the default at that moment.
+[Side chat](/working/describing-what-you-need#ask-in-side-chat) also runs on the default provider, since it has no model picker. Each message you send there uses the provider that is the default at that moment.
+
+The conversation on the Home page follows the default the same way, with the model set for **Conversations**, until you pick a model in Home's message box. Home keeps your pick when you change the default, and a task you ask Home to start runs on it. To have Home follow the default again, pick the model and level set for **Conversations** in Home's box.
 
 To change the default, select **Change** on the **Default AI provider** card and pick another provider. You can pick only a provider you have signed in to or added a key for. One provider is always the default. The change applies to work that starts after it, and to AI teams that use the default.
 
@@ -89,7 +91,7 @@ To change the default, select **Change** on the **Default AI provider** card and
 
 Copus picks a model and an effort level for each kind of work on the default provider. Under **Models**, **Use defaults** is selected. Copus moves its picks to newer models as they come out.
 
-To choose your own, select **Customize**. The card lists each kind of work, such as **Conversations**, **Scheduled tasks**, and **Checking mail and chat**, with a model and level for each. **Conversations** covers the conversation on Home too, and **Checking mail and chat** also covers the work that decides what Copus tells you there. **Follow-ups** covers the morning look at quiet conversations, and **Tasks from Home** covers the tasks for your items and the meeting preps you ask for. Copus keeps its own picks for the ones you leave alone. Select **Reset** to put one back, or **Use defaults** to go back to Copus's picks for all of them. Select **Done** to keep your changes, or **Cancel** to undo them. Select **Customize** again to open or close the list. Copus keeps your choices for each provider, so they come back when you make that provider the default again.
+To choose your own, select **Customize**. The card lists each kind of work, such as **Conversations**, **Scheduled tasks**, and **Checking mail and chat**, with a model and level for each. **Conversations** covers the conversation on Home too, until you pick a model there, and **Checking mail and chat** also covers the work that decides what Copus tells you there. **Follow-ups** covers the morning look at quiet conversations, and **Tasks from Home** covers the tasks for your items and the meeting preps you ask for. Copus keeps its own picks for the ones you leave alone. Select **Reset** to put one back, or **Use defaults** to go back to Copus's picks for all of them. Select **Done** to keep your changes, or **Cancel** to undo them. Select **Customize** again to open or close the list. Copus keeps your choices for each provider, so they come back when you make that provider the default again.
 
 ## Next steps
 
