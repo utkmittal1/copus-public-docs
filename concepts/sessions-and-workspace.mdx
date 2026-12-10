@@ -88,13 +88,13 @@ You can't add or remove a folder while Copus is replying. To give every conversa
   - a folder that holds the temporary files of Copus's tasks, such as `/tmp`
 - **Some places stay shut inside an added folder.** The files no task can write anywhere stay blocked in your added folders too. A folder that holds credentials, such as `~/.ssh`, stays shut inside a broader folder you add, and opens only when you add it by name. The sandbox page lists the [blocked files](/control/sandbox#files-no-task-can-write) and the [shut places](/control/sandbox#open-a-shut-folder).
 - **Scheduled tasks never get added folders.**
-- **Copus never moves, renames, or deletes an added folder.** Deleting the conversation leaves the folder where it is.
+- **Copus never moves, renames, or deletes an added folder.** Deleting the conversation leaves the folder where it is. Moving a task to an SSH machine copies a git folder there and leaves the one on your Mac as it was.
 
 ## Open the files a task made
 
 Select **Artifacts** in the top bar of a task. The files pane opens beside the conversation, with the task's folders on the left and the open file on the right. The task's finished deliverables in `final-output/` are open from the start. For a task in a project, the folders start from the project, with its shared `artifacts` folder above this task's folder. **Search files** finds a file by its name.
 
-Select **Open folder in Finder**, beside **Search files**, to open the task's whole folder on your Mac. The same item sits in the **Task actions** menu in the top bar.
+Select **Open folder in Finder**, beside **Search files**, to open the task's whole folder on your Mac. The same item sits in the **Task actions** menu in the top bar. Neither shows for a task on an [SSH machine](/working/ssh-machines), whose folder is on that machine.
 
 <Tip>
   Hover a file row to see the file's full path on your Mac. To find the file itself in Finder, use **Show in Folder** in the file viewer's **File actions** menu.
@@ -131,6 +131,9 @@ The **Tasks** page from **View all** splits your tasks into five tabs: **Tasks y
   </Step>
   <Step title="Move a task into a project">
     Select **Add to project** from the menu, then pick a project or select **Start a new project**. For a task already in a project, select **Move to project** to change it, or **Remove from project** to take it back out.
+  </Step>
+  <Step title="Move a task to an SSH machine">
+    Once you add an [SSH machine](/working/ssh-machines), select **Move to** and the machine's name from the same menu to run the task there, with its conversation and files. A task in a project moves with its project.
   </Step>
   <Step title="Delete a task">
     Select **Delete**, then confirm in the **Delete task?** dialog. Copus leaves the workspace folder on disk unless you tick **Also delete the folder from disk** first.
