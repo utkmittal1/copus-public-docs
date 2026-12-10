@@ -53,6 +53,8 @@ Copus keeps credentials in two places. Copus never shows a stored credential bac
 | A secret | Your Mac's keychain, one item per field, where a field is one named piece of a credential such as a password or a host name |
 | A website sign-in | A file in Copus's own data folder, holding the cookies and stored site data the site handed Copus's browser. Copus reads that file to carry a sign-in into later tasks |
 
+On an [SSH machine](/working/ssh-machines), Copus keeps the integration sign-ins and secrets it copies there in an encrypted file, whose key stays in your Mac's keychain.
+
 ## Other ways Copus reaches outside your Mac
 
 **Searching and reading web pages without a browser.** Copus searches and reads pages with a separate tool, **Web search & fetch**, which you switch on and off under **Settings**, then **Built-in tools**. That tool needs no integration and no sign-in card, and it uses neither browser. When you run a task on a model API with your own key, Copus's web search uses a key you store under **Secrets**. See [Built-in tools](/working/tools).
