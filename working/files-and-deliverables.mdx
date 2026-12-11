@@ -156,6 +156,10 @@ A review is a check of a file Copus made, run as a separate task without your co
 
 Copus allows more rounds for code, a spec, or an analysis than for a proposal, an article, or a deck. If the reviewer still hasn't approved after the last round, Copus lists the open points, with where each point sits in the file, for you to settle.
 
+The reviewer runs on the model set for **Session review** in [AI providers](/concepts/ai-providers#the-models-the-default-uses). When that model is on the same provider as your task, Copus shows a card with the review's name above the message box instead, such as "This would be reviewed on Claude Code, the same provider as this chat. Pick the model that reviews it." Pick a model from the card's menu to start the review. Copus uses your pick for every later review in that task.
+
+When the reviewer's provider is signed out, has no API key, or its key is out of credit, the review waits. Its card says what it waits for, such as "Waiting for you to sign in to Codex.", with **Sign in** for a signed-out provider, and Copus sends a **Review waiting** notification. Copus checks every minute and starts the review on its own once the provider can run again, even after Copus restarts. To start it sooner on another model, pick one from the card's menu. Select **Cancel** on the card to drop the review, and Copus tells the task that you cancelled it.
+
 Copus reviews only files on your Mac.
 
 ## Review work from the Home page

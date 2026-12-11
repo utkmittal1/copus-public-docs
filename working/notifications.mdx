@@ -29,12 +29,13 @@ This page covers how to:
 | Copus needs you | When a meeting prep is waiting on your answer or is stuck. |
 | Memory cleanup suggested | When memory is getting long and Copus has cleanup suggestions to review. |
 | Message in Home | When Copus tells you on Home about work it did in the background, such as an email that needs you, a digest, or a finished task, and it's worth your attention now. |
+| Review waiting | When a [review](/working/files-and-deliverables#get-a-second-review-of-a-file) can't start because its AI provider is signed out, has no API key, or its key is out of credit. Copus sends one for each provider, until that provider can run again. |
 
 Copus tells you on the [Home page](/working/before-you-ask#messages-from-copus) when a scheduled run finishes, fails, or doesn't start, when a task stops itself, when the task for an item or a task Home started needs you, and when its checks find something waiting on you. Copus decides which of those messages deserve a **Message in Home** notification, and always sends one for a task you asked to hear back from, unless the run already told you itself with a **Task tells you**. See [Scheduled tasks](/autonomous/autonomous-tasks#run-a-task-once).
 
 A run that stops to ask you for something new raises one **Task needs you**, headed with the task's name and saying how many requests wait. See [Scheduled tasks](/autonomous/autonomous-tasks#when-a-run-needs-you).
 
-An AI team notifies you in two ways. **Team needs you** arrives when the team needs something from you, such as an answer, a design to approve, or requirements to review. It also arrives when a scheduled teammate can't run because its AI provider is signed out or out of credit. **Agent responded** and **Approval needed** arrive from your own conversations with the team. Finished work that the lead doesn't ask you about waits under **Ready** on the team screen and raises no notification.
+An AI team notifies you in three ways. **Team needs you** arrives when the team needs something from you, such as an answer, a design to approve, or requirements to review. It also arrives when a scheduled teammate can't run because its AI provider is signed out or out of credit. **Review waiting** arrives when a review a teammate asked for can't start because of its AI provider. **Agent responded** and **Approval needed** arrive from your own conversations with the team. Finished work that the lead doesn't ask you about waits under **Ready** on the team screen and raises no notification.
 
 When you select a notification, Copus opens what the notification is about:
 
@@ -43,6 +44,7 @@ When you select a notification, Copus opens what the notification is about:
 - **Message in Home** and **Task tells you**: the Home page, at that message.
 - **Task needs you**: the task.
 - **Team needs you**: the team.
+- **Review waiting**: the task that asked for the review, or the team, at the teammate that asked.
 - **Connector broken**: **Settings** > **Integrations**. For a message that couldn't reach Slack, the Home page.
 - **Ready for you** and **Copus needs you**: the Home page, with the meeting prep open beside the conversation.
 - **Memory cleanup suggested**: **About you** > **Memory**, or the project or scheduled task whose memory is filling up.
