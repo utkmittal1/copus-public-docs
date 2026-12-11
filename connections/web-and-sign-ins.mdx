@@ -10,6 +10,7 @@ Copus can also work in the Chrome you use yourself, on sites you're already sign
 This page covers how to:
 
 - [Set up Copus's own browser](#copuss-own-browser) and see where it keeps a sign-in
+- [Watch a page and take it over](#watch-and-take-over-a-page) while Copus works
 - [Know when Copus asks](#when-copus-asks-before-it-acts-on-a-page) before it acts on a page, and how far one approval reaches
 - [Sign in to a site](#sign-in-to-a-site) through the sign-in card
 - [Use the Chrome you already use](#use-the-chrome-you-already-use), and see why Copus still asks every time
@@ -17,7 +18,7 @@ This page covers how to:
 
 ## Copus's own browser
 
-Copus's browser runs hidden, with no window, while Copus works. Copus runs every conversation in the same browser, with separate pages for each conversation, so two tasks can browse at the same time without interfering. Copus blocks ad networks and trackers on every page it opens. When a conversation has gone quiet for a while, Copus closes that conversation's pages.
+Copus's browser has no window of its own, so it never takes over your screen. You can still watch a task's page inside Copus, in the **Browser** view. Copus runs every conversation in the same browser, with separate pages for each conversation, so two tasks can browse at the same time without interfering. Copus blocks ad networks and trackers on every page it opens. When a conversation has gone quiet for a while, Copus closes that conversation's pages.
 
 That browser starts empty and stays separate from the browsers you use yourself. Once a task is over, Copus keeps only the sign-ins you gave through the sign-in card. Copus collects the cookies and stored site data from the window you signed in through and keeps them in a file in its own data folder. Copus seeds every later conversation's browser from that file.
 
@@ -28,6 +29,18 @@ Copus turns browsing on for a new install. When you switch browsing off, Copus t
 </Note>
 
 Once you sign in to a site, Copus stays signed in to it until you sign it out. The **Browser** page in **Settings** lists those sites under **Signed in to**. Select **Sign out** beside a site to clear its sign-in.
+
+## Watch and take over a page
+
+The **Browser** view is a live picture of the page a task has open in Copus's browser, beside the conversation. Use it to follow what Copus does on a site, or to step in on a page that needs you.
+
+**Browser** shows in the top bar of a task once the task has a page open in Copus's browser, and goes when Copus closes the page. It shows in every task, scheduled runs included, and not on Home or in an AI team's sessions. The view shows the newest tab or pop-up, such as a "Sign in with Google" window, and otherwise the tab Copus is working in. You can't pick another tab. Copus doesn't save the picture.
+
+Select **Take over** to use the page yourself. Your clicks, typing, scrolling and pastes go into the page. Copus leaves the browser alone until you give the page back, and can carry on with other work meanwhile. It also keeps the page open while you have it, even when the conversation goes quiet. Select **Hand back** when you're done. Copus also takes the page back when you close the view, open a file, **Artifacts** or **Instructions** in its place, or leave the task, and after 30 minutes with no click or key from you. Switching to another app keeps the page yours, so you can fetch a password from somewhere else. Once you hand back, Copus looks at the page before its next step, and if it was waiting for the browser, it carries on by itself.
+
+What you do in the view is yours, the same as in your own browser: what you submit goes to the site. When Copus looks again, it sees the page as you left it, including text you typed into a form and didn't send. A sign-in you complete in the view lasts only until Copus closes that task's pages. To keep a sign-in for later tasks, use the [sign-in card](#sign-in-to-a-site).
+
+The view has limits. A page's button for choosing a file doesn't work from it, and text you copy from the page doesn't reach your Mac's clipboard, though pasting in works. The view is on the Mac only, so the iPhone app doesn't show it.
 
 ## When Copus asks before it acts on a page
 
@@ -108,7 +121,7 @@ In your Chrome, Copus keeps each conversation's pages in a tab group, and a tab 
 | | Copus's own browser | Your Chrome |
 |---|---|---|
 | Where it runs | A separate Chromium in Copus's data folder | The Chrome you use yourself |
-| Visible | No, except the sign-in window | Yes, it is your browser |
+| Visible | In the **Browser** view beside a task, and in the sign-in window | Yes, it is your browser |
 | Signed in to | Only sites you signed into through the sign-in card | Whatever that Chrome profile is signed into |
 | Asks first | On a website it doesn't trust, on a site Copus holds a sign-in for, and before typing on any site | Every request |
 | Can you make it stop asking | Yes, with **Always allow in this conversation** | Yes, with **Always allow in this conversation** |
