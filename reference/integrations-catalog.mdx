@@ -9,7 +9,7 @@ An integration gives Copus the app's own tools, so Copus can search your mail or
 
 Jump to a category:
 
-- [Communication](#communication), [Design](#design), [Development](#development), [Documentation](#documentation)
+- [Communication](#communication), [Design](#design), [Development](#development)
 - [Forms](#forms), [Meetings](#meetings), [Payments](#payments), [Productivity](#productivity)
 - [Scheduling](#scheduling), [Web Research](#web-research), [Website](#website)
 
@@ -29,7 +29,6 @@ Open **Settings**, then **Integrations**, to find any entry below. Each entry li
 | Your own Slack app | The **Client id** and **Client secret** of a Slack app you create in your own workspace, from the app manifest the **Slack** panel shows. |
 | Browser sign-in | Nothing. Copus registers itself with the service when you connect, so you only approve the sign-in page. |
 | API key | A key or token you generate in that service. |
-| A command on your Mac | The `uvx` command, already installed on your Mac. You paste nothing. |
 
 Open a connected integration's panel to see its tools, under a **Read** group and a **Write** group, with a checkbox and an **Auto** or **Ask** control on every tool.
 
@@ -59,16 +58,6 @@ Open a connected integration's panel to see its tools, under a **Read** group an
 |---|---|---|
 | **GitHub** | Read repositories, issues, and pull requests; write branches, files, issues, and PRs. | A fine-grained personal access token, pasted into the **API key** box |
 
-## Documentation
-
-| Integration | What Copus can do | What it asks you for |
-|---|---|---|
-| **AWS Documentation** | Search and read official AWS documentation pages. | Nothing, once `uvx` is installed |
-
-<Note>
-  AWS Documentation is the only integration that asks for no account and no key. It runs on your own Mac through `uvx`, a developer tool that runs a program without installing it first. You may need someone technical to set it up. See [Integrations](/connections/integrations).
-</Note>
-
 ## Forms
 
 | Integration | What Copus can do | What it asks you for |
@@ -84,7 +73,7 @@ Open a connected integration's panel to see its tools, under a **Read** group an
 | **Otter.ai** | Search and read meeting transcripts, summaries, and account info. | Browser sign-in |
 
 <Note>
-  Otter.ai's tools only read your Otter.ai account. AWS Documentation and Firecrawl also only read.
+  Otter.ai's tools only read your Otter.ai account. Firecrawl's tools also only read.
 </Note>
 
 ## Payments
@@ -128,7 +117,7 @@ Open a connected integration's panel to see its tools, under a **Read** group an
 
 ## Which integrations make you paste something
 
-Most integrations take no credential from you. For a browser sign-in, you only approve the page. AWS Documentation needs only `uvx` on your Mac. Atlassian is a browser sign-in with one extra step, described at the end of this section.
+Most integrations take no credential from you. For a browser sign-in, you only approve the page. Atlassian is a browser sign-in with one extra step, described at the end of this section.
 
 These integrations take a credential you create yourself:
 

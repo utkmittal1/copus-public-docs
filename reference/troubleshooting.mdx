@@ -3,7 +3,7 @@ title: "Troubleshooting and FAQ"
 description: "Find the message Copus showed you, learn what it means, and make the fix yourself inside the app."
 ---
 
-This page lists the states Copus can end up in and the fix for each. Find the wording on your screen in a heading below, then follow the steps under it. You make most fixes inside Copus. You make three fixes outside Copus, and each of those entries says where to go: installing `uvx`, installing the Chrome extension, and allowing notifications in macOS.
+This page lists the states Copus can end up in and the fix for each. Find the wording on your screen in a heading below, then follow the steps under it. You make most fixes inside Copus. You make two fixes outside Copus, and each of those entries says where to go: installing the Chrome extension and allowing notifications in macOS.
 
 Jump to the group your problem sits in:
 
@@ -85,10 +85,6 @@ Jump to the group your problem sits in:
 
   <Accordion title="Copus can't use your own Chrome">
     Copus works in your Chrome through an extension. Open **Settings** > **Browser**, and find the setting **Use my Chrome for sites I’m signed in to**. If the extension is missing, the setting offers **Set up**. Select it, and Copus explains that the Playwright team at Microsoft publishes the extension and offers **Install extension**. Install the extension and come back, and Copus turns the setting on when the extension is installed. If the extension is installed but switched off, a warning under the setting says so, and you turn the extension back on in Chrome.
-  </Accordion>
-
-  <Accordion title="Connecting AWS Documentation fails">
-    AWS Documentation runs a helper program called `uvx` on your Mac, and Copus checks for `uvx` before connecting. If `uvx` is missing, Copus shows a message naming `uvx` and saves nothing. You install `uvx` outside Copus. Every other app in the catalog needs only a sign-in or a key.
   </Accordion>
 </AccordionGroup>
 

@@ -58,7 +58,7 @@ Gmail, Google Calendar, and Google Drive connect together, with one Google sign-
 
 ## What an integration asks you for
 
-Copus signs in to each integration in one of five ways, and the integration's panel shows which way.
+Copus signs in to each integration in one of four ways, and the integration's panel shows which way.
 
 | How Copus signs in | What you supply | Which integrations |
 |---|---|---|
@@ -66,7 +66,6 @@ Copus signs in to each integration in one of five ways, and the integration's pa
 | An app of your own | The **Client id** and **Client secret** of a Slack app you create in your own workspace | Slack |
 | A sign-in in your browser | Nothing. Select **Connect** and approve the sign-in page that opens | Most other apps, including Notion, Linear, Asana, Todoist, Miro, Canva, Stripe, and Airtable. Atlassian also needs an administrator of your Atlassian organization to add Copus's address once, in numbered steps the panel gives you |
 | A pasted key | An API key or access token you generate in that service. GitHub needs a fine-grained personal access token | Figma, Excalidraw, Firecrawl, and GitHub |
-| Nothing at all | No account and no key | AWS Documentation |
 
 ### Sign in to Google through your own app
 
@@ -109,10 +108,6 @@ To message Copus itself from Slack, you make a second Slack app, Copus Chat, whi
   Until Google finishes reviewing Copus, the Google sign-in page shows a warning that the app is unverified. Choose **Continue** to carry on. The sign-in then works as usual.
 </Note>
 
-<Warning>
-  AWS Documentation reads public documentation and needs no account, but it runs through a developer tool called `uvx` that has to be installed on your Mac already. Copus checks for `uvx` when you select **Connect**. Where `uvx` is missing, Copus names it and stops without saving the connection. Copus can't install `uvx` for you, so you may need someone technical to set this integration up.
-</Warning>
-
 ## What Copus may do once an integration is in place
 
 Open a connected integration's panel to see its tools under **Tools**, in two groups. Each group shows how many of its tools are enabled. The **Google** panel lists Gmail, Google Calendar, and Google Drive one after another, each with its own groups.
@@ -134,7 +129,7 @@ When Copus works with nobody watching, such as in a scheduled task's run or a me
   Copus leaves some tools switched off, including several tools that delete things. When Copus says in a task that it can't do something the app supports, open that integration's panel and switch the tool on.
 </Warning>
 
-Copus puts each integration's credentials in your Mac's keychain, one item per integration, and never shows them back to you. Once you add an [SSH machine](/working/ssh-machines), Copus copies the sign-ins of the apps on this page to it, so tasks there can use them. Custom servers, plugins, and integrations that run a program on your Mac stay on your Mac.
+Copus puts each integration's credentials in your Mac's keychain, one item per integration, and never shows them back to you. Once you add an [SSH machine](/working/ssh-machines), Copus copies the sign-ins of the apps on this page to it, so tasks there can use them. Custom servers and plugins stay on your Mac.
 
 Select **Disconnect** in an integration's panel to disconnect the app. Copus removes that app's tools and deletes the sign-in it stored, on your Mac and on your SSH machines, within a minute for a machine that's connected. You can set the integration up again at any time.
 
