@@ -21,23 +21,32 @@ This page covers how to:
 
 Copus connects with your own SSH settings and keys, so it asks you for nothing but the name. SSH has to work without typing a password, because Copus can't type one.
 
-1. Open **Settings** > **SSH machines**.
-2. Under **Add machine**, type the name you use with `ssh`, such as `dev-box`, and select **Add machine**.
-3. Watch the machine's row under **Machines**. It reads **Installing**, then asks you to [sign in to Claude](#sign-the-ai-in-on-the-machine) there, then reads **Connected**.
+1. Open **Settings** > **SSH machines** and select **Add machine**.
+2. Type the name you use with `ssh`, such as `dev-box`, and press Return or select **Add machine**.
+3. Watch the machine's row in the list. It reads **Installing**, then asks you to [sign in](#sign-the-ai-in-on-the-machine) there, then reads **Connected**.
 
-When the machine refuses Copus until you sign in to it, such as a work machine that needs your company sign-in first, the row reads **Needs you to sign in** and a banner says the same. Sign in the way you usually do, then select **Done**.
+The first time your Mac reaches a machine over ssh, the row reads **New machine**. The info icon on the row shows the machine's identity. Check it against the one your cloud provider or administrator gives you, then select **Trust and connect**. Copus adds the machine to your Mac's list of known machines, as typing "yes" in Terminal does, and connects. Until you trust it, Copus doesn't try to connect again. When your SSH settings say never to trust a new machine automatically, the row says so and offers no **Trust and connect**. Copus never trusts a machine whose identity changed: its row reads **Not connected** and shows ssh's warning.
 
-Before it starts Copus there, Copus checks that the machine can run tasks safely. On Linux, tasks run inside bubblewrap, a Linux sandbox. When the machine can't run it, the row reads **Can't run Copus**, says why, and usually shows a command to run on the machine. Run it, then select **Done**. Copus runs no task there until the check passes.
+When the machine refuses Copus until you sign in to it, such as a work machine that needs your company sign-in first, the row reads **Needs you to sign in** and a banner says the same. Sign in the way you usually do. Copus tries again every minute, or select **Check again** to try at once.
 
-The same check can warn that programs on the machine stop when you log out, which would stop its tasks when your Mac disconnects. The row then shows a command to run on the machine, which takes effect after the machine restarts. Until then, work there stops when your Mac goes away.
+Before it starts Copus there, Copus checks that the machine can run tasks safely. On Linux, tasks run inside bubblewrap, a Linux sandbox. When the machine can't run it, the row reads **Can't run Copus** and says why. Select **Fix it** when the row offers it, and Copus runs the fix on the machine and checks again. When the fix needs your password on the machine, Copus shows the command to run there instead, with **Check again** for when you've run it. Copus runs no task there until the check passes.
+
+The same check can warn that programs on the machine stop when you log out, which would stop its tasks when your Mac disconnects. Select **Fix it** under the row. The fix takes effect after the machine restarts, and until then, work there stops when your Mac goes away.
 
 Copus keeps one connection to each machine. When the connection drops, the row reads **Not connected** and Copus tries again every minute.
 
 ## Sign the AI in on the machine
 
-Claude Code and Codex on a machine sign in there, separately from your Mac. Copus asks for Codex only once your Mac is signed in to Codex.
+Claude Code and Codex on a machine sign in there, separately from your Mac. A machine runs new work on the AI behind your **Default AI provider**, and reviews on the AI and model you set for **Session review**, so it asks you to sign in to those. A change to either on your Mac reaches each connected machine at once. A provider you added an API key for, and a plugin's provider, can't run on a machine, so when either setting uses one, the machine uses Claude Code for that work.
 
-When the machine needs a sign-in, a banner reads, for example, "Sign in to Claude on dev-box, then select Done." Select **Copy command**, run the command in Terminal, and open the link it prints in your browser. For Claude Code, approve and paste the code your browser shows back into Terminal. For Codex, type the code Terminal shows into the page. Then select **Done** on the banner. The same commands show under the machine's row in **Settings** > **SSH machines**.
+When a machine needs a sign-in, a banner names the machine and the AI, such as "Sign in to Claude and Codex on dev-box." Select **Sign in** on the banner, or on the machine's row in **Settings** > **SSH machines**. Copus opens the same sign-in window your Mac uses, named for the machine:
+
+- **Claude Code.** Select **Open the sign-in page**, approve in your browser, paste the code into the window, and select **Submit code**.
+- **Codex.** Copus opens the sign-in page in your Mac's browser. Finish there, and the window closes. If a Codex sign-in for your Mac itself is open, finish or cancel it first.
+
+When several machines wait, one banner counts them. Select **Open SSH machines** and sign each one in from its row.
+
+A task or AI team on a machine that you set to another AI asks for it when it runs. Its chat says the AI is signed out on the machine, with **Sign in**. A review waiting on a task there, and a team's **Team paused** card, have the same **Sign in**.
 
 ## Start work on a machine
 
@@ -59,8 +68,9 @@ Each time it connects, Copus copies these to the machine. You change them on you
 - Your **Built-in tools** switches and whether each one asks first, and the switch for searching your knowledge sources
 - Your skills, and which ones are switched on
 - The [secrets](/connections/secrets) you switched to **Available on SSH machines**. That switch shows on each secret once you add a machine, and starts off.
+- Which AI your **Default AI provider** runs on, and the AI and model you set for **Session review**
 
-A change in **Secrets** reaches each connected machine at once: switching a secret on or off, or editing or deleting one that is on. A model API key you change under **AI Providers** waits for the next connection.
+A change in **Secrets** reaches each connected machine at once: switching a secret on or off, or editing or deleting one that is on. So does a change to your **Default AI provider** or **Session review**.
 
 While the two are connected, Copus also keeps these the same on both sides, checking every minute:
 
@@ -68,7 +78,7 @@ While the two are connected, Copus also keeps these the same on both sides, chec
 - Your Copus account sign-in
 - Your [memory](/context/memory), in both directions: a fact you add, change or remove on one side reaches the other
 
-These stay on your Mac: the Home page and what Copus finds in your mail and Slack, your People list, your [knowledge sources](/context/knowledge-sources), your **Folders Copus can read** list, plugins, [Talk to Copus in Slack](/working/slack-chat), and your default AI provider with its models.
+These stay on your Mac: the Home page and what Copus finds in your mail and Slack, your People list, your [knowledge sources](/context/knowledge-sources), your **Folders Copus can read** list, plugins, [Talk to Copus in Slack](/working/slack-chat), your API keys under **AI Providers**, and the models you pick for each kind of work other than **Session review**.
 
 On the machine, Copus keeps these sign-ins and secrets in an encrypted file in its data folder. Your Mac keeps the key in its keychain and sends it each time it connects, and the machine holds it only in memory. Anyone who copies the file can't read it without your Mac. An administrator of the machine can still read the key from memory while Copus runs there.
 
@@ -90,7 +100,7 @@ Some work can't move on its own. A task or scheduled task in a project moves wit
 
 ## Remove a machine
 
-Select **Remove** on the machine's row in **Settings** > **SSH machines**. Copus stops connecting to it, forgets the key to its sign-ins, and stops Copus running there, ending any reply in progress and the machine's scheduled tasks and teams. The encrypted file can't be read again. If your Mac can't reach the machine, Copus still removes it from your Mac and says that Copus keeps running there until the machine restarts. Everything else Copus left on the machine stays there.
+In **Settings** > **SSH machines**, point at the machine's row, select the trash icon, then select **Remove**. Copus stops connecting to it, forgets the key to its sign-ins, and stops Copus running there, ending any reply in progress and the machine's scheduled tasks and teams. The encrypted file can't be read again. If your Mac can't reach the machine, Copus still removes it from your Mac and says that Copus keeps running there until the machine restarts. Everything else Copus left on the machine stays there.
 
 ## Limitations
 
