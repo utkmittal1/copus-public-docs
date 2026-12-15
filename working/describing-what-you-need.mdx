@@ -47,10 +47,12 @@ Copus can also read one of its replies aloud with the microphone off: hover the 
 
 While Copus listens, for dictation or for voice mode, your Mac turns down other sound that's playing, such as music or a video, and brings it back when Copus stops listening.
 
-Dictation runs on your Mac. Copus transcribes your speech with a speech model it downloads once when the app starts and keeps on the machine, so your audio never leaves it.
+Dictation runs on your Mac, so your audio never leaves it. On macOS 26, Copus uses the speech recognition built into macOS, and macOS downloads its speech model from Apple the first time Copus starts. On older versions of macOS, Copus downloads a speech model of its own once, when the app starts, and keeps it on the Mac.
+
+On macOS 26, dictation listens in your Mac's language and region, or in US English when macOS can't recognize that language. Voice mode always listens in English, and so does dictation on older versions of macOS.
 
 <Note>
-  **Voice input** stays inactive until that download finishes, and its tooltip reads **Voice input is still being set up**. The button turns on by itself once the download is done.
+  **Voice input** stays inactive until the speech model is downloaded, and its tooltip reads **Voice input is still being set up**. The button turns on by itself once the download is done.
 </Note>
 
 <Warning>

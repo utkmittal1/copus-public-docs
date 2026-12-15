@@ -25,7 +25,7 @@ Copus keeps what it manages in one folder called `CopusData`, inside your home f
 | `projects/` | Project folders, the folder of every scheduled task, and every AI team's folder |
 | `logs/` | One log file, `copus.jsonl` |
 | `knowledge/models/` | The model Copus indexes your documents with |
-| `speech/models/` | The models Copus transcribes dictation with |
+| `speech/models/` | On macOS before macOS 26, the models Copus transcribes dictation with |
 | `speech/voice/` | The voice Copus speaks with in voice mode, and when it reads a digest aloud |
 | `runtime/` | The Python Copus runs scripts with, its own browser, and the logins for sites you signed in to |
 | `skills/` | Skills you added yourself |
@@ -38,7 +38,7 @@ Copus builds the search index for your Knowledge Sources on this machine. It rea
 
 On an [SSH machine](/working/ssh-machines), Copus keeps a `CopusData` folder of its own in your home folder there, holding the work that runs on that machine and the work you moved there, and keeps its own program in `.copus-remote`. A git folder you moved there lands where you chose in the move dialog.
 
-Speech stays on your devices too, with one exception on older iPhones. Copus turns what you say into text, for dictation and for voice mode, with a speech model it runs on your Mac. It speaks its replies with a voice model it also runs on your Mac. The iPhone app does both on the phone. On an iPhone with a version of iOS before iOS 26, and while a newer iPhone is still downloading Apple's speech model, Copus uses Apple's older speech recognition. If that iPhone can't run it on the phone, Apple turns your speech into text on its own servers. Otherwise your audio never leaves the device you speak into. Only the words you said reach your AI provider, as text, the same as a typed message.
+Speech stays on your devices too, with one exception on older iPhones. Copus turns what you say into text on your Mac, for dictation, voice mode and meeting recordings. On macOS 26 it uses the speech recognition built into macOS, and on older versions of macOS a speech model of its own. It speaks its replies with a voice model it also runs on your Mac. The iPhone app does both on the phone. On an iPhone with a version of iOS before iOS 26, and while a newer iPhone is still downloading Apple's speech model, Copus uses Apple's older speech recognition. If that iPhone can't run it on the phone, Apple turns your speech into text on its own servers. Otherwise your audio never leaves the device you speak into. Only the words you said reach your AI provider, as text, the same as a typed message.
 
 ### What the log file records
 
@@ -123,9 +123,9 @@ Copus fetches these files the first time it starts, then runs them from `CopusDa
 - pandoc, which the Word skill uses to read documents, from GitHub.
 - ffmpeg, which demo-studio uses to make videos, from ffmpeg.martin-riedl.de.
 - The model that indexes your documents, from Hugging Face.
-- The model that transcribes your dictation and meeting recordings, and a small model that tells your voice apart from background noise.
+- On macOS before macOS 26, the model that transcribes your dictation and meeting recordings, and a small model that tells your voice apart from background noise, from Hugging Face.
 
-Together these downloads come to about 1 GB.
+Together these downloads come to about 1 GB. On macOS 26, Copus has macOS download its own speech model from Apple instead, for the languages Copus listens in.
 
 When you add an SSH machine, your Mac downloads the parts that machine needs: Node.js from nodejs.org, and builds of Copus's parts for that kind of machine from the npm registry. Your Mac checks each one and copies it to the machine. The machine downloads Python from GitHub itself.
 
