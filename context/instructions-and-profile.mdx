@@ -27,7 +27,7 @@ Copus reads your instructions, your profile, and your memory at the start of eve
 
 Write an instruction for a direction you want followed in every task, such as how every report should open. Leave facts about you to memory, where Copus saves facts as you work and you can add your own. When you repeat a preference Copus stopped following, Copus keeps that preference in memory as a rule. See [Keep a preference as a rule](/context/memory#keep-a-preference-as-a-rule).
 
-The four controls for length, tone, formatting, and emoji sit on the same **Instructions** screen, above the instructions box. To set them, see [Response style](/context/response-style).
+Copus also follows a writing default of its own in every task. Where your instructions say something different about how Copus writes, your instructions win. See [How Copus writes](/context/how-copus-writes).
 
 ## Write your standing instructions
 
@@ -91,7 +91,7 @@ A project's instructions take priority over your standing instructions. The inst
 Copus saves each of the three panels the way it saves the **Settings** box: as you type, and again when you leave the box. See [Projects](/concepts/projects) for a project's panel and [Scheduled tasks](/autonomous/autonomous-tasks) for a task's.
 
 <Note>
-  When you ask Copus to have its work reviewed, Copus starts a separate review session titled **Review:** followed by the file's name. The review session runs without your standing instructions, your project's instructions, and your response style. Copus writes what you asked for, and the instructions set for the task or its project, into the review request instead.
+  When you ask Copus to have its work reviewed, Copus starts a separate review session titled **Review:** followed by the file's name. The review session runs without your standing instructions and your project's instructions. Copus writes what you asked for, and the instructions set for the task or its project, into the review request instead.
 </Note>
 
 ## What Copus refuses to store
@@ -110,7 +110,7 @@ Copus refuses these kinds of text:
 Copus matches the shape of the text, so Copus misses some credentials. Copus still saves a credential written as ordinary prose. Copus also refuses an ordinary sentence that carries a long identifier, such as a file hash.
 
 <Note>
-  Copus sends your instructions, your profile, your memory, and your response style to your [AI provider](/concepts/ai-providers) when a task connects. After you change any of them, Copus sends the new set with your next message. Copus stores all of them on your Mac, and copies them to each [SSH machine](/working/ssh-machines) you add. To see what leaves your Mac, see [Your data stays local](/control/your-data-stays-local).
+  Copus sends your instructions, your profile, and your memory to your [AI provider](/concepts/ai-providers) when a task connects. After you change any of them, Copus sends the new set with your next message. Copus stores all of them on your Mac, and copies them to each [SSH machine](/working/ssh-machines) you add. To see what leaves your Mac, see [Your data stays local](/control/your-data-stays-local).
 </Note>
 
 ## Next steps
@@ -119,8 +119,8 @@ Copus matches the shape of the text, so Copus misses some credentials. Copus sti
   <Card title="Memory" icon="brain" href="/context/memory">
     The facts and rules Copus keeps as you work, and how to review or remove them.
   </Card>
-  <Card title="Response style" icon="sliders" href="/context/response-style">
-    Length, tone, formatting, and emoji, set on the same screen.
+  <Card title="How Copus writes" icon="pen-nib" href="/context/how-copus-writes">
+    The writing default Copus follows, and how your instructions change it.
   </Card>
   <Card title="Projects" icon="folder-tree" href="/concepts/projects">
     Instructions that apply to one body of work.

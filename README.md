@@ -46,7 +46,7 @@ appears once and resolves to a real `.mdx`.
 |---|---|---|
 | Getting started | `getting-started/` | Overview, Set up Copus, Your first task |
 | Core concepts | `concepts/` | How Copus works, Tasks and the workspace, Projects, AI providers |
-| What Copus knows about you | `context/` | What Copus learns about you, Memory, Instructions and profile, Response style, Knowledge |
+| What Copus knows about you | `context/` | What Copus learns about you, Memory, Instructions and profile, How Copus writes, Knowledge |
 | Connecting your tools | `connections/` | Connecting your tools, Integrations, Secrets, Web and sign-ins |
 | Working with Copus | `working/` | Work Copus starts before you ask, The message box, What Copus hands back, Skills, Built-in tools, Reminders, Notifications, iPhone app, SSH machines, Copus in Slack, Appearance |
 | Copus on its own | `autonomous/` | Scheduled tasks, AI teams |
