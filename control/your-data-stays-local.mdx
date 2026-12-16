@@ -86,7 +86,7 @@ On an SSH machine, Copus keeps the integration sign-ins and secrets it copies th
 
 **To getcopus.ai, if you use Copus's built-in Google sign-in.** When you connect Google through Copus's built-in sign-in, Copus first asks getcopus.ai for Copus's own Google sign-in key, and sends nothing about your Google account. Copus then signs in to Google, and renews its access, directly with Google. When you connect Google with an app of your own, and whenever you connect Slack, Copus talks to Google or Slack directly. See [Integrations](/connections/integrations).
 
-**To Copus, for your Copus account.** When you sign in to Copus, Copus stores the name and email address on your Google account. Copus also records the days you use it and the version you run. See [Sign in to Copus](/getting-started/install#sign-in-to-copus).
+**To Copus, for your Copus account.** When you sign in to Copus, Copus stores the name and email address on your Google account. Copus also records the days you use it and the version you run. While you're signed in, Copus asks getcopus.ai for a newer version of itself when it starts and every four hours, which tells the server the version you run each time. The server stores nothing from these checks. See [Sign in to Copus](/getting-started/install#sign-in-to-copus).
 
 **To Copus and Apple, for your iPhone's notifications.** If you paired an iPhone and allowed its notifications, your Mac sends Copus's server each reminder, each message on Home that Copus notifies you about, anything a scheduled run tells you because you asked it to, and for tasks that tell you the warning your phone shows when a run is missed. A message on Home can quote your mail or Slack, such as who wrote and what they need. Your Mac encrypts the text with a key only your Mac and your phone hold, so the server can read only when each one is due and which phone it goes to. The server keeps your phone's address for Apple's push service, holds each reminder and warning until its time, then passes it to Apple, which delivers it to your phone. See [Reminders](/working/reminders#reminders-on-your-iphone).
 
@@ -109,7 +109,7 @@ A command can also send your data off your Mac. It can upload any file the task 
 </Warning>
 
 <Note>
-  Copus records the days you use it and the version you run. Copus collects no other usage data, analytics, or crash reports, and it doesn't check for its own updates.
+  Copus records the days you use it and the version you run, and asks getcopus.ai for new versions of itself, which it downloads from GitHub. Copus collects no other usage data, analytics, or crash reports.
 </Note>
 
 ## What Copus downloads on first launch
@@ -128,6 +128,8 @@ Copus fetches these files the first time it starts, then runs them from `CopusDa
 Together these downloads come to about 1 GB. On macOS 26, Copus has macOS download its own speech model from Apple instead, for the languages Copus listens in.
 
 When you add an SSH machine, your Mac downloads the parts that machine needs: Node.js from nodejs.org, and builds of Copus's parts for that kind of machine from the npm registry. Your Mac checks each one and copies it to the machine. The machine downloads Python from GitHub itself.
+
+When getcopus.ai tells Copus about a newer version of Copus, Copus downloads it from GitHub, with a link from getcopus.ai that works for only a few minutes. Copus sends GitHub nothing of yours, and installs the new version the next time you restart or quit Copus. See [Install Copus](/getting-started/install#install-copus).
 
 ## Remove what Copus keeps
 
