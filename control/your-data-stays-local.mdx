@@ -29,6 +29,7 @@ Copus keeps what it manages in one folder called `CopusData`, inside your home f
 | `speech/voice/` | The voice Copus speaks with in voice mode, and when it reads a digest aloud |
 | `runtime/` | The Python Copus runs scripts with, its own browser, and the logins for sites you signed in to |
 | `skills/` | Skills you added yourself |
+| `slides/` | The slides of the 30 presentations you opened most recently in the file viewer, kept as PDFs so each deck opens at once next time |
 | `.claude/` and `.codex/` | What Claude Code (Copus) and Codex (Copus) write as they run, including their sign-ins |
 | `engines/` | One folder for each Claude Code or Codex a plugin brings, holding what it writes as it runs |
 
@@ -119,7 +120,7 @@ Copus fetches these files the first time it starts, then runs them from `CopusDa
 - A copy of Python, from GitHub.
 - The Python packages the built-in skills need, from PyPI.
 - Its own browser, from Playwright.
-- LibreOffice, which the Word, Excel and slide skills use to convert files and draw pages, from The Document Foundation.
+- LibreOffice, which the Word, Excel and slide skills use to convert files and draw pages, and the file viewer uses to show a presentation's slides, from The Document Foundation.
 - pandoc, which the Word skill uses to read documents, from GitHub.
 - ffmpeg, which demo-studio uses to make videos, from ffmpeg.martin-riedl.de.
 - The model that indexes your documents, from Hugging Face.
