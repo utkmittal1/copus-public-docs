@@ -25,9 +25,9 @@ Copus connects with your own SSH settings and keys, so it asks you for nothing b
 2. Type the name you use with `ssh`, such as `dev-box`, and press Return or select **Add machine**.
 3. Watch the machine's row in the list. It reads **Installing**, then asks you to [sign in](#sign-the-ai-in-on-the-machine) there, then reads **Connected**.
 
-The first time your Mac reaches a machine over ssh, the row reads **New machine**. The info icon on the row shows the machine's identity. Check it against the one your cloud provider or administrator gives you, then select **Trust and connect**. Copus adds the machine to your Mac's list of known machines, as typing "yes" in Terminal does, and connects. Until you trust it, Copus doesn't try to connect again. When your SSH settings say never to trust a new machine automatically, the row says so and offers no **Trust and connect**. Copus never trusts a machine whose identity changed: its row reads **Not connected** and shows ssh's warning.
+The first time your Mac reaches a machine over ssh, the row reads **New machine**. The info icon on the row shows the machine's identity. Check it against the one your cloud provider or administrator gives you, then select **Trust and connect**. Copus adds the machine to your Mac's list of known machines, as typing "yes" in Terminal does, and connects. Until you trust it, Copus doesn't try to connect again. When your SSH settings say never to trust a new machine automatically, the row says Copus can't trust the machine from here, with ssh's reason behind its info icon, and offers no **Trust and connect**. Copus never trusts a machine whose identity changed: its row reads **Not connected**, with ssh's warning behind its info icon.
 
-When the machine refuses Copus until you sign in to it, such as a work machine that needs your company sign-in first, the row reads **Needs you to sign in** and a banner says the same. Sign in the way you usually do. Copus tries again every minute, or select **Check again** to try at once.
+When the machine refuses Copus until you sign in to it, such as a work machine that needs your company sign-in first, the row reads **Needs your SSH sign-in** and a banner says the same. Sign in the way you usually do. Copus tries again every minute, or select **Check again** to try at once.
 
 Before it starts Copus there, Copus checks that the machine can run tasks safely. On Linux, tasks run inside bubblewrap, a Linux sandbox. When the machine can't run it, the row reads **Can't run Copus** and says why. Select **Fix it** when the row offers it, and Copus runs the fix on the machine and checks again. When the fix needs your password on the machine, Copus shows the command to run there instead, with **Check again** for when you've run it. Copus runs no task there until the check passes.
 
@@ -46,13 +46,13 @@ When a machine needs a sign-in, a banner names the machine and the AI, such as "
 
 When several machines wait, one banner counts them. Select **Open SSH machines** and sign each one in from its row.
 
-A task or AI team on a machine that you set to another AI asks for it when it runs. Its chat says the AI is signed out on the machine, with **Sign in**. A review waiting on a task there, and a team's **Team paused** card, have the same **Sign in**.
+When a task or AI team on a machine needs an AI that isn't signed in there, its chat says the AI is signed out on the machine, with **Sign in**. A review waiting on a task there, and a team's **Team paused** card, have the same **Sign in**.
 
 ## Start work on a machine
 
-Once you add a machine, a picker beside the AI picker reads **This Mac**. Pick the machine there in **New task** before you send, and the task runs on the machine. **New project** asks **Where does it run?**, and **+ New team** lists **This Mac** and each machine.
+Once you add a machine, a picker beside the AI picker reads **This Mac**. Pick the machine there in **New task** before you send, and the task runs on the machine. **New project** asks **Where does it run?**, and **+ New team** lists **This Mac** and each machine. You can pick a machine only while its row in **Settings** > **SSH machines** reads **Connected**.
 
-A task, project, scheduled task or AI team on a machine shows in the same lists as your Mac's, with the machine's name as a tag on its page. While Copus can't reach a machine, the **Tasks** list leaves its tasks out and says so.
+A task, project, scheduled task or AI team on a machine shows in the same lists as your Mac's, with the machine's name as a tag on its page. Your Mac keeps no copy of a machine's work, so while Copus can't reach the machine, **Tasks**, **Projects**, **AI Teams** and the sidebar leave its work out and say so. The work shows again when Copus reconnects. A chat on the machine stays open in the meantime: you can read it and type, and Copus keeps what you typed in the message box until you can send it.
 
 - **Folders.** A project or task on a machine works with folders on the machine. Type the folder's path, such as `~/code/service`, and Copus checks it exists there. **Open folder in Finder** doesn't show for work on a machine.
 - **Files you attach.** Copus copies them to the machine.
@@ -86,7 +86,7 @@ On the machine, Copus keeps these sign-ins and secrets in an encrypted file in i
 
 Move a task, project, scheduled task or AI team when you want it to keep going with your Mac closed, or to bring it back. In its actions menu, **Task actions**, **Project actions** or **Team actions**, select **Move to** and the machine's name, such as **Move to dev-box…**. On a machine, the item reads **Move to This Mac…**.
 
-A dialog shows what moves before anything does: the conversations, Copus's files for them, and the files you attached. Under **Folders** it lists each folder you added, and a project's own folder when it lives in a folder of yours.
+The work's conversations move with Copus's files for them and the files you attached. Before anything moves, a dialog lists under **Folders** each folder you added, and a project's own folder when it lives in a folder of yours.
 
 - **A git repo** moves the git way: its commits, branches, worktrees and uncommitted changes. Packages, build output and whatever else the repo ignores stay behind. Type where it lands, `~/Copus/` and the folder's name unless you change it. To bring an existing copy up to date instead of making a new one, select **A copy of this repo is already there** and type that copy's path. Copus leaves alone a copy that has changes or commits of its own. When you move work back to your Mac, use this to update your original folder.
 - **A folder that isn't a git repo** can't move. Select **Set up git for me** to open a chat where Copus looks at the folder, writes a list of what git should leave out, shows it to you, and makes the first commit once you approve. Then select **Check again**.
@@ -100,7 +100,7 @@ Some work can't move on its own. A task or scheduled task in a project moves wit
 
 ## Remove a machine
 
-In **Settings** > **SSH machines**, point at the machine's row, select the trash icon, then select **Remove**. Copus stops connecting to it, forgets the key to its sign-ins, and stops Copus running there, ending any reply in progress and the machine's scheduled tasks and teams. The encrypted file can't be read again, so if you add the machine later, Copus replaces that file with a new one and copies your sign-ins and secrets there again. If your Mac can't reach the machine, Copus still removes it from your Mac and says that Copus keeps running there until the machine restarts. Everything else Copus left on the machine stays there.
+In **Settings** > **SSH machines**, point at the machine's row, select the trash icon, then select **Remove**. Copus stops connecting to it, forgets the key to its sign-ins, and stops Copus running there, ending any reply in progress and the machine's scheduled tasks and teams. The machine's tasks, projects and teams leave your lists until you add the machine again. The encrypted file can't be read again, so when you do, Copus replaces that file with a new one and copies your sign-ins and secrets there again. If your Mac can't reach the machine, Copus still removes it from your Mac and says that Copus keeps running there until the machine restarts. Everything else Copus left on the machine stays there.
 
 ## Limitations
 
