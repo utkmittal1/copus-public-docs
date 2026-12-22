@@ -106,7 +106,7 @@ A plugin you add in **Settings** > **Integrations** can also bring a mailbox, a 
 
 - You're signed in to an [AI provider](/concepts/ai-providers).
 - Google is connected, or Slack with **Messages for Home** on. **Coming up** needs Google Calendar or a plugin's calendar.
-- Copus is open, and your Mac is awake.
+- Copus is open, and your Mac is awake, unless an [SSH machine](/working/ssh-machines#keep-home-running-on-a-machine) runs Home.
 
 ## Connect your apps
 
@@ -244,7 +244,7 @@ To take Google out of Copus entirely, open the **Google** card in **Settings** >
 - **Copus reads only your mail and chat for items.** That means Gmail and Slack, and a plugin's mailbox or chat you turned on for Home, each while it's on under **Sources**. Google Drive and your other connected apps support the tasks you start from an item.
 - **Copus skips three Gmail tabs.** Mail that Gmail files under Promotions, Social, or Forums never becomes an item, including mailing-list mail that lands in Forums.
 - **Copus reads only some Slack channels.** It reads a channel's new posts only when the channel's importance is 4 or 5, and only channels you're in. See [Channels](/context/what-copus-learns#review-and-edit-your-channels).
-- **Copus works only while it's open.** Checks run only while Copus is open and your Mac is awake. When you open Copus after a missed check, Copus runs that check once. If the sign-in of a mailbox or of Slack ends, Copus stops checking it until you sign in again.
+- **Copus works only while it's open.** Checks run only while Copus is open and your Mac is awake. When you open Copus after a missed check, Copus runs that check once. To keep the checks going with your Mac closed, let an [SSH machine](/working/ssh-machines#keep-home-running-on-a-machine) run Home. A machine checks Gmail and Slack only, so a plugin's mailbox or chat waits for your Mac. If the sign-in of a mailbox or of Slack ends, Copus stops checking it until you sign in again.
 - **Copus can misjudge.** Copus sometimes saves something you'd ignore, misses something you want, or offers steps you wouldn't take. It can also put two conversations on one item when they belong apart, or keep apart two that belong together. And it can tell you about something you'd rather skip, or let go of something you wanted to hear. Tell Copus on Home what to change, and it saves that as one of Home's rules, which its checks follow too.
 - **Home's rules have no page.** Some show in the notes on the replies where Copus saved them, and some show nowhere, such as a correction from **Correct this call**. To see or change them, ask Copus on Home.
 - **Copus changes nothing in your connected apps on its own.** The checks only read your apps, and so does the work that decides what Copus tells you on Home. You send every email and Slack message, create every event, and answer every invitation yourself, with the button on its card. Copus Chat's replies in its own DM with you are the one exception.

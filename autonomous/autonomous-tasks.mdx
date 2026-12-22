@@ -68,7 +68,7 @@ Before Copus makes a new scheduled task, it checks the tasks you already have. W
 
 Every run of a repeating task reports to Home, including tasks you set up in other conversations. Copus decides whether each run is worth a message, such as a run that failed or didn't start. To hear back after each run, say so when you ask for the task, such as "every Friday, book the court, and let me know", or ask later on Home or in the task's own conversation. Copus then posts on Home after each run, with a notification. You can also ask a run to tell you something only when it happens, such as "tell me only if no court is free". Copus then posts the run's words on Home at that moment, headed with the task's name, with a **Task tells you** notification. For a task that runs once, or one you asked to hear back from, that message can be all you hear from the run, unless the run then fails.
 
-Copus's notifications about these runs also reach your iPhone if you paired one. For a task that runs once, or a repeating task you asked to hear back from, if your Mac is off, asleep, or has Copus closed at the run's time, your phone warns you five minutes later that the run didn't start. The task runs when Copus is back. See [Copus on your iPhone](/working/iphone#get-notifications-on-your-phone).
+Copus's notifications about these runs also reach your iPhone if you paired one. For a task that runs once, or a repeating task you asked to hear back from, if your Mac is off, asleep, or has Copus closed at the run's time, your phone warns you five minutes later that the run didn't start. The task runs when Copus is back. When an SSH machine runs your scheduled tasks, the warning names the machine instead of your Mac. See [Copus on your iPhone](/working/iphone#get-notifications-on-your-phone).
 
 <Note>
   If the task's AI provider is signed out or out of credit at the run's time, a task that runs once stays due, and runs as soon as the provider works again. If the date passes before you approve the task's setup, the task doesn't run, and Copus asks you for a new date when you approve.
@@ -170,7 +170,7 @@ If several runs of a repeating task fail in a row, Copus stops the task and sets
   Copus runs a scheduled task on your Mac only while Copus is open and your Mac is on and awake. When you open Copus after it missed a slot, Copus runs the task once to catch up, then returns to the schedule. After a long gap with many missed slots, Copus still runs one catch-up run. For a task that runs once, or one you asked to hear back from, your iPhone tells you when a run is missed.
 </Warning>
 
-A scheduled task you set up from a conversation on an [SSH machine](/working/ssh-machines) lives on that machine, and runs there on time while your Mac is closed. A digest stays on your Mac, because the Home page does.
+A scheduled task you set up from a conversation on an [SSH machine](/working/ssh-machines) lives on that machine, and runs there on time while your Mac is closed. A machine can also run Home, and then your scheduled tasks and digests run wherever Home runs, apart from tasks that need something only one side has, such as your Chrome. Each of those has an info icon beside its tags that says where it runs and why. See [Keep Home running on a machine](/working/ssh-machines#keep-home-running-on-a-machine).
 
 ## When a run needs you
 
