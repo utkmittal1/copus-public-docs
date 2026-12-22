@@ -54,7 +54,7 @@ Your iPhone needs three things to receive reminders:
 - You allowed notifications when the Copus app first asked, or later in the iPhone's **Settings**.
 - Your Mac is signed in to Copus. Copus sends reminders to your phone through Copus's server, using your Copus account.
 
-Your Mac encrypts each reminder's text with a key that only your Mac and your phone hold, then sends it to Copus's server. When an SSH machine runs Home, the machine does this instead, with the same key, which your Mac gives it for a phone paired through **Copus relay**. The server holds it until its time and sends it through Apple's push service, which delivers it to your phone. Neither the server nor Apple can read the text. See [Your data stays local](/control/your-data-stays-local#what-leaves-your-mac).
+Your Mac encrypts each reminder's text with a key held by your Mac, your phone and, for a phone paired through **Copus relay**, your SSH machines, then sends it to Copus's server. When an SSH machine runs Home, the machine does this instead. The server holds it until its time and sends it through Apple's push service, which delivers it to your phone. Neither the server nor Apple can read the text. See [Your data stays local](/control/your-data-stays-local#what-leaves-your-mac).
 
 <Note>
   For a repeating reminder, Copus sends the server the dates in the next 60 days, up to 48 of them, and sends more whenever Copus starts, and whenever Home moves between your Mac and an SSH machine. If Copus doesn't start on either for longer than that, the phone stops getting that reminder until it does. If your Mac is offline when you set or cancel a reminder, Copus sends the change once it's back online, so a reminder you cancelled offline can still reach your phone.
