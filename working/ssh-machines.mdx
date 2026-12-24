@@ -15,6 +15,7 @@ This page covers how to:
 - [See what the machine takes from your Mac](#what-the-machine-takes-from-your-mac)
 - [Move work to a machine and back](#move-work-to-a-machine-and-back)
 - [Keep Home running on a machine](#keep-home-running-on-a-machine) while your Mac is off
+- [Update Copus on a machine](#update-copus-on-a-machine)
 - [Remove a machine](#remove-a-machine)
 - [Limitations](#limitations)
 
@@ -53,7 +54,7 @@ When a task or AI team on a machine needs an AI that isn't signed in there, its 
 
 Once you add a machine, a picker beside the AI picker reads **This Mac**. Pick the machine there in **New task** before you send, and the task runs on the machine. **New project** asks **Where does it run?**, and **+ New team** lists **This Mac** and each machine. You can pick a machine only while its row in **Settings** > **SSH machines** reads **Connected**.
 
-A task, project, scheduled task or AI team on a machine shows in the same lists as your Mac's, with the machine's name as a tag on its page. Your Mac keeps no copy of a machine's work, unless the machine [runs Home](#keep-home-running-on-a-machine), so while Copus can't reach the machine, **Tasks**, **Projects**, **AI Teams** and the sidebar leave its work out and say so. The work shows again when Copus reconnects. A chat on the machine stays open in the meantime: you can read it and type, and Copus keeps what you typed in the message box until you can send it.
+A task, project, scheduled task or AI team on a machine shows in the same lists as your Mac's, with the machine's name as a tag on its page. Your Mac keeps no copy of a machine's work, unless the machine [runs Home](#keep-home-running-on-a-machine), so while Copus can't reach the machine, **Tasks**, **Projects**, **AI Teams** and the sidebar leave its work out and say so. The work shows again when Copus reconnects. A machine's work also leaves your lists while the machine [has to update Copus first](#when-a-machine-has-to-update-first). A chat on the machine stays open in the meantime: you can read it and type, and Copus keeps what you typed in the message box until you can send it.
 
 - **Folders.** A project or task on a machine works with folders on the machine. Type the folder's path, such as `~/code/service`, and Copus checks it exists there. **Open folder in Finder** doesn't show for work on a machine.
 - **Files you attach.** Copus copies them to the machine.
@@ -109,7 +110,7 @@ To choose where it runs, open **Settings** > **SSH machines** and pick an option
 - **dev-box when this Mac is off**: they run on your Mac while it's on and connected to the machine, and move to the machine while your Mac is off or closed.
 - **Always dev-box**: they run on the machine, whether your Mac is on or not.
 
-With either machine option, Copus keeps a copy of your data on the machine as well as on your Mac, including your tasks, projects, AI teams, Home, People and memory. Copus asks first, and says how big the copy is. The row shows the first copy's progress, and Home stays on your Mac until it finishes. After that, a change on either side reaches the other within seconds while they're connected, and changes made while they're apart cross when they reconnect. Because your Mac has the machine's work too, that work stays in your lists while Copus can't reach the machine, and you can open and read it. A reply to it waits until the machine is back.
+With either machine option, Copus keeps a copy of your data on the machine as well as on your Mac, including your tasks, projects, AI teams, Home, People and memory. Copus asks first, and says how big the copy is. The row shows the first copy's progress, and Home stays on your Mac until it finishes. While the first copy runs, some of the machine's work can be missing from your lists, and a line above them says so. Once it finishes, a change on either side reaches the other within seconds while they're connected, and changes made while they're apart cross when they reconnect. Because your Mac has the machine's work too, that work stays in your lists while Copus can't reach the machine, and you can open and read it. A reply to it waits until the machine is back.
 
 Only one machine can run Home. To pick another, set the first one back to **This Mac**. Copus needs the machine connected for that, because it brings back everything from the machine before it stops the copy.
 
@@ -131,7 +132,7 @@ On the machine, Home checks Gmail and Slack. A plugin's mailbox or chat, and [Ta
 While the machine runs Home, your Mac doesn't take Home back on its own if it can't reach the machine, because the machine may still be running it. What Home shows depends on whether your Mac is online:
 
 - **Your Mac is offline.** Home says "You're offline. Home keeps running on dev-box." You can still read Home.
-- **Your Mac is online.** Home says why Copus can't reach the machine, as the machine's row does, with the row's fix, such as **Check again** or **Fix it**, and **Run Home on this Mac**.
+- **Your Mac is online.** Home says why Copus can't reach the machine or work with it, as the machine's row does, with the row's fix, such as **Check again**, **Fix it** or **Update now**, and **Run Home on this Mac**.
 
 Messages you send on Home in the meantime wait, and Copus sends them once it reaches the machine.
 
@@ -144,6 +145,20 @@ Select **Run Home on this Mac** when the machine is down and you need Home now. 
 
 Afterwards, with **Always dev-box**, Home goes back to the machine. With **when this Mac is off**, your Mac keeps it.
 
+## Update Copus on a machine
+
+Each machine runs its own copy of Copus, which gets new versions from your Mac. After Copus on your Mac updates, it sends the new version to the machine in the background, and the machine keeps working on the version it has. Its tasks, projects and teams stay in your lists, and you can send messages and start work there as before.
+
+The machine changes to the new version by itself once nothing has run there for five minutes. A machine where an AI team works all day may not be quiet for that long, so you can also choose the time yourself: select **Update now** on the machine's row in **Settings** > **SSH machines**. If work is running or waiting there, Copus asks first, because updating stops any reply in progress. After the update, an AI team's sessions carry on by themselves, and a chat whose reply was stopped waits for your next message.
+
+Until the machine updates, anything only the new version can do has to wait, and Copus says so when you ask for it. After some updates, that includes moving work to or from the machine. Changes to your memory can wait too, and reach the other side once the machine has updated.
+
+### When a machine has to update first
+
+Sometimes the new version on your Mac can't work with the older one on the machine. Your lists then say the machine needs to update Copus before its work shows, with **Update now**. Replies, AI teams and scheduled tasks there keep going, but from your Mac you can't see that work, send messages, start work or answer approval cards until the machine updates. It updates as soon as nothing is running or waiting there, without the five-minute wait. If the machine [runs Home](#keep-home-running-on-a-machine), its work stays in your lists, as it was when the two sides last exchanged changes.
+
+If the machine has a newer version than your Mac, such as after another Mac of yours updated it, the lists may ask you to update Copus on this Mac instead.
+
 ## Remove a machine
 
 In **Settings** > **SSH machines**, point at the machine's row, select the trash icon, then select **Remove**. Copus stops connecting to it, forgets the key to its sign-ins, and stops Copus running there, ending any reply in progress and the machine's scheduled tasks and teams. The machine's tasks, projects and teams leave your lists until you add the machine again. The encrypted file can't be read again, so when you do, Copus replaces that file with a new one and copies your sign-ins and secrets there again. If the machine ran Home, Home comes back to your Mac. If your Mac can't reach the machine, Copus still removes it from your Mac and says that Copus keeps running there until the machine restarts. For a machine that ran Home, that means it keeps checking your mail, running your scheduled tasks and notifying your phone until then. Everything else Copus left on the machine stays there, including the copy of your data when the machine ran Home.
@@ -152,6 +167,7 @@ In **Settings** > **SSH machines**, point at the machine's row, select the trash
 
 - **A move needs both sides connected.** When a move fails partway, Copus usually undoes it at once, says why, and the work carries on where it was. When Copus can't tell whether the work arrived, or can't undo it yet, the move stays paused, and Copus settles it once the machine answers again.
 - **A restart of the machine stops its work.** Copus starts again there the next time your Mac connects. That includes Home, your scheduled tasks and your reminders, when the machine runs Home.
+- **A machine updates only while your Mac is connected to it.** The change takes a few seconds. If your Mac sleeps or goes offline in that time, nothing runs on the machine until your Mac connects again.
 - **Some tools aren't on a Linux machine.** Copus's own browser, and the document tools some skills use, such as LibreOffice, run only on a Mac. Without LibreOffice, Copus can't show a presentation's slides for work on the machine.
 - **The sandbox on Linux works differently.** See [The sandbox](/control/sandbox#on-an-ssh-machine).
 - **Your phone shows a machine through your Mac.** With your Mac off, a phone paired through the relay switches to the machine on its own. See [Copus on your iPhone](/working/iphone#work-on-an-ssh-machine).
