@@ -98,7 +98,7 @@ For an AI team, the dialog also lists the secrets the team uses that aren't yet 
 
 Select **Move**. Once the machine confirms everything arrived, the work shows there and leaves your Mac's lists, or stays in them with the machine's tag when the machine runs Home. Copus moves its own folders for the work to your Mac's Trash, and leaves your folders on the Mac as they were. The next reply runs on the machine, with the whole conversation. Packages a repo needs have to be installed again there, as after a fresh copy; ask Copus to do it.
 
-Some work can't move on its own. A task or scheduled task in a project moves with its project. A scheduled task's own conversations move with the scheduled task. A task Copus started from the Home page has no **Move to**, and neither do reviews. A project holding a digest can move only to the machine that runs Home. Copus doesn't move work while it's replying.
+Some work can't move on its own. A task or scheduled task in a project moves with its project. A scheduled task's own conversations move with the scheduled task. A task Copus started from the Home page has no **Move to**, and neither do reviews. A project holding a digest can move only to the machine that runs Home. When you choose a machine to [run Home](#keep-home-running-on-a-machine), you can move work to it only after the first copy of your data finishes. Copus doesn't move work while it's replying.
 
 ## Keep Home running on a machine
 
@@ -110,7 +110,11 @@ To choose where it runs, open **Settings** > **SSH machines** and pick an option
 - **dev-box when this Mac is off**: they run on your Mac while it's on and connected to the machine, and move to the machine while your Mac is off or closed.
 - **Always dev-box**: they run on the machine, whether your Mac is on or not.
 
-With either machine option, Copus keeps a copy of your data on the machine as well as on your Mac, including your tasks, projects, AI teams, Home, People and memory. Copus asks first, and says how big the copy is. The row shows the first copy's progress, and Home stays on your Mac until it finishes. While the first copy runs, some of the machine's work can be missing from your lists, and a line above them says so. Once it finishes, a change on either side reaches the other within seconds while they're connected, and changes made while they're apart cross when they reconnect. Because your Mac has the machine's work too, that work stays in your lists while Copus can't reach the machine, and you can open and read it. A reply to it waits until the machine is back.
+With either machine option, Copus keeps a copy of your data on the machine as well as on your Mac, including your tasks, projects, AI teams, Home, People and memory. Copus asks first, and says how big the copy is.
+
+Home stays on your Mac until the first copy finishes, and the machine's row shows the copy's progress. If the machine has to [update Copus](#update-copus-on-a-machine) first, the copy starts after the update. While the copy runs, some of the machine's work can be missing from your lists, and a line above them says so. If the connection drops, your Mac sleeps or you quit Copus, the copy continues when your Mac reconnects. You can go back to **This Mac** before the copy finishes, as long as the machine is connected.
+
+Once the first copy finishes, a change on either side reaches the other within seconds while they're connected, and changes made while they're apart cross when they reconnect. Because your Mac has the machine's work too, that work stays in your lists while Copus can't reach the machine, and you can open and read it. A reply to it waits until the machine is back.
 
 Only one machine can run Home. To pick another, set the first one back to **This Mac**. Copus needs the machine connected for that, because it brings back everything from the machine before it stops the copy.
 
