@@ -136,7 +136,7 @@ Copus's commits come back with its files. If you've made commits of your own mea
 
 If you and Copus both changed the same file, nothing changes until you choose what to do. **Combine both** fits the two versions together and shows you the result before you save it. If you both changed the same lines, Copus combines them on the machine, so it first sends your edits to the machine. **Keep them apart** puts one version on its own branch and leaves your files alone. Pictures, other files that aren't text, and files that may hold passwords can only be kept apart.
 
-Bringing changes back waits for replies working in the folder to finish. Your Mac has to be awake and connected to the machine. A worktree, such as an AI team's teammate may work in, comes back only once its changes are committed.
+Bringing changes back waits for replies working in the folder to finish. It also waits while a conversation that uses the folder has a command running [outside the sandbox](/control/sandbox#commands-in-the-background), until the command ends or you select **Stop** on its card. Your Mac has to be awake and connected to the machine. A worktree, such as an AI team's teammate may work in, comes back only once its changes are committed.
 
 If you delete the work, remove the folder from it or remove the machine while changes are waiting, Copus asks whether to bring them back first. It can't ask while the machine isn't connected, because it can't tell what is waiting there. The copy itself stays on the machine until you delete it there.
 
@@ -194,7 +194,7 @@ Some work has to stay on your Mac:
 - **Work on a plugin's AI provider.** The provider works only on your Mac. Pick another provider for the task, team or review that Copus names, then move it.
 - **A scheduled task that [needs your Mac](#what-follows-home),** and a project or AI team that holds one.
 
-Some work can't move on its own. A task or scheduled task in a project moves with its project. A scheduled task's own conversations move with the scheduled task. A task Copus started from the Home page has no **Move to…**, and neither do reviews. A scheduled task that follows Home can't move to the machine while Home is on your Mac. A project holding a digest can move only to the machine that runs Home. When you choose a machine to [run Copus](#run-copus-on-a-machine), you can move work to it only after the first copy of your data finishes. Copus doesn't move work while it's replying, or while a command it started [outside the sandbox](/control/sandbox#commands-in-the-background) is still running. Wait for the command to end, or stop it, then move the work.
+Some work can't move on its own. A task or scheduled task in a project moves with its project. A scheduled task's own conversations move with the scheduled task. A task Copus started from the Home page has no **Move to…**, and neither do reviews. A scheduled task that follows Home can't move to the machine while Home is on your Mac. A project holding a digest can move only to the machine that runs Home. When you choose a machine to [run Copus](#run-copus-on-a-machine), you can move work to it only after the first copy of your data finishes. Copus doesn't move work while it's replying, or while a command it started is still running [in the background](/control/sandbox#commands-in-the-background). Wait for the command to end, or stop it, then move the work.
 
 ## Keep Home running on a machine
 
