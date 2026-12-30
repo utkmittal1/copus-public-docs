@@ -53,7 +53,7 @@ Copus keeps credentials in two places. Copus never shows a stored credential bac
 | A secret | Your Mac's keychain, one item per field, where a field is one named piece of a credential such as a password or a host name |
 | A website sign-in | A file in Copus's own data folder, holding the cookies and stored site data the site handed Copus's browser. Copus reads that file to carry a sign-in into later tasks |
 
-On an [SSH machine](/working/ssh-machines), Copus keeps the integration sign-ins and secrets it copies there in an encrypted file, whose key stays in your Mac's keychain.
+On an [SSH machine](/working/ssh-machines), Copus keeps the integration sign-ins and secrets it copies there in an encrypted file. Your Mac's keychain holds the key. If you run Copus on the machine, the [key is saved there too](/working/ssh-machines#the-key-saved-on-the-machine).
 
 ## Other ways Copus reaches outside your Mac
 

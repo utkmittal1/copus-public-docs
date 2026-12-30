@@ -170,7 +170,12 @@ If several runs of a repeating task fail in a row, Copus stops the task and sets
   Copus runs a scheduled task on your Mac only while Copus is open and your Mac is on and awake. When you open Copus after it missed a slot, Copus runs the task once to catch up, then returns to the schedule. After a long gap with many missed slots, Copus still runs one catch-up run. For a task that runs once, or one you asked to hear back from, your iPhone tells you when a run is missed.
 </Warning>
 
-A scheduled task you set up from a conversation on an [SSH machine](/working/ssh-machines) lives on that machine, and runs there on time while your Mac is closed. A machine can also run Home, and then your scheduled tasks and digests run wherever Home runs, apart from tasks that need something only one side has, such as your Chrome. Each of those has an info icon beside its tags that says where it runs and why. See [Keep Home running on a machine](/working/ssh-machines#keep-home-running-on-a-machine).
+To keep scheduled tasks and digests running with your Mac closed, [run Copus on an SSH machine](/working/ssh-machines#run-copus-on-a-machine), such as a cloud desktop. They then run there with Home, apart from two kinds of task:
+
+- **A task that needs your Mac stays on it**, such as one that uses a plugin, your knowledge sources, Copus's browser or your Chrome, or that runs on a plugin's AI provider, even when it only follows your **Default AI provider**. An info icon on the task's page says why.
+- **A task in a project runs where the project runs.**
+
+See [What follows Home](/working/ssh-machines#what-follows-home) for the full list. On a machine that doesn't run Copus, a scheduled task you set up there still runs on time, but Copus doesn't tell you on Home how it went.
 
 ## When a run needs you
 

@@ -4,7 +4,7 @@ sidebarTitle: "iPhone app"
 description: "Pair the Copus iPhone app with Copus on one or more Macs, through Copus's relay or over your private Tailscale network. Talk with Copus on Home, act on what it found in your mail and Slack, approve actions, manage tasks and projects, and answer and follow your AI teams from your phone."
 ---
 
-The Copus iPhone app connects to Copus on your Mac, through Copus's relay or over your private Tailscale network. From your phone, you talk with Copus on Home and act on what it found in your mail and Slack, start and continue conversations, answer approvals, manage tasks and projects, give your AI teams what they wait on you for, and follow each teammate's work. Copus still does the work on your Mac, so your Mac has to be awake with Copus open. Two things don't wait for your Mac: work on an [SSH machine](/working/ssh-machines), including your whole Home when a machine runs it, and your reminders, which reach your phone at their time even when your Mac is off. One phone can pair with several Macs, such as a home Mac and a work laptop, and shows one Mac at a time.
+The Copus iPhone app connects to Copus on your Mac, through Copus's relay or over your private Tailscale network. From your phone, you talk with Copus on Home and act on what it found in your mail and Slack, start and continue conversations, answer approvals, manage tasks and projects, give your AI teams what they wait on you for, and follow each teammate's work. Copus does the work on your Mac, so your Mac has to be awake with Copus open, unless you [run Copus on an SSH machine](/working/ssh-machines#run-copus-on-a-machine), such as a cloud desktop. The phone then connects to that machine, and Home and the work there carry on with your Mac asleep. Your reminders reach your phone at their time either way. One phone can pair with several Macs, such as a home Mac and a work laptop, and shows one Mac at a time.
 
 This page covers how to:
 
@@ -13,7 +13,7 @@ This page covers how to:
 - [Pair your iPhone](#pair-your-iphone)
 - [Pair another Mac and switch between Macs](#pair-another-mac-and-switch-between-macs)
 - [See what you can do from your phone](#what-you-can-do-from-your-phone)
-- [Work on an SSH machine](#work-on-an-ssh-machine)
+- [Use Copus on an SSH machine](#work-on-an-ssh-machine), and move work from your phone
 - [Get notifications on your phone](#get-notifications-on-your-phone)
 - [Revoke or unpair a phone](#revoke-or-unpair-a-phone)
 - [Fix a phone that can't connect](#fix-a-phone-that-cant-connect)
@@ -21,7 +21,7 @@ This page covers how to:
 
 ## Requirements
 
-- Copus is open on your Mac, and your Mac is awake.
+- Copus is open on your Mac, and your Mac is awake. Once the phone is paired, it can also use Copus on an [SSH machine](#work-on-an-ssh-machine) while your Mac is asleep.
 - Your iPhone runs iOS 18 or later.
 - You have set up an AI provider on your Mac.
 - With **Copus relay** picked, your Mac is signed in to Copus.
@@ -56,7 +56,7 @@ Pair each Mac you run Copus on, such as a home Mac and a work laptop, to reach a
 2. On the phone, open the app's menu, and select the row at the bottom to open **Your Mac**.
 3. Select **Pair another Mac**, and scan the code on the other Mac.
 
-With two or more Macs paired, the sheet is called **Your Macs** and lists each Mac by its name. To change Macs, select **Switch** on the one you want. The menu's bottom row names the Mac on screen, and the app opens on the Mac you used last.
+With two or more Macs paired, the sheet is called **Your Macs** and lists each Mac by its name. To change Macs, select **Switch** on the one you want. The menu's bottom row names the Mac on screen, and the app opens on the Mac you used last. When one of your Macs runs Copus on an SSH machine, the sheet is called **Your Copus**, and that Mac and its machine share one row, marked **With your cloud desktop**.
 
 ## What you can do from your phone
 
@@ -73,9 +73,32 @@ With two or more Macs paired, the sheet is called **Your Macs** and lists each M
 
 ## Work on an SSH machine
 
-When your Mac has an [SSH machine](/working/ssh-machines), the phone lists the machine's tasks, projects and teams with the rest, each tagged with the machine's name. To start a task there, pick the machine in the picker beside the message box, which reads **This Mac** until you change it. While your Mac can't reach a machine, or the machine [has to update Copus first](/working/ssh-machines#when-a-machine-has-to-update-first), the phone behaves as your Mac does: it leaves the machine's work out of its lists and says so, doesn't let you pick the machine for a new task, and keeps what you type in a chat there until you can send it. The work of a machine that runs Home stays in the lists. You update Copus on a machine, and move work between your Mac and a machine, only on your Mac.
+When you [run Copus on an SSH machine](/working/ssh-machines#run-copus-on-a-machine), such as a cloud desktop, the phone shows the work on the machine and on your Mac as one list, with one Home. You pair nothing more: your Mac hands the phone the machine. An icon beside each task, project and team shows where it runs, a laptop for your Mac and a cloud for the machine.
 
-A phone paired through **Copus relay** can also reach the machine with your Mac off. Your Mac hands the phone the machine when the two connect, and the machine then shows under **Your Macs** by its SSH name. When the relay says your Mac has been off for 10 seconds, the phone switches to the machine, and the banner reads, for example, "Can't reach Work MacBook. Showing dev-box…". There the phone shows only the machine's own tasks, projects and teams. When the machine [runs Home](/working/ssh-machines#keep-home-running-on-a-machine), it shows your whole Home instead, and all your work, with your Mac's work tagged with your Mac's name. You can read your Mac's work there, and reply once your Mac is back. It checks for your Mac every 30 seconds and switches back once your Mac answers. A phone paired over **Tailscale** reaches the machine only through your Mac.
+A phone paired through **Copus relay** connects to the machine first, and straight to your Mac for work that runs there. What you can do depends on which of the two it can reach:
+
+- **Your Mac is asleep.** Home and the work on the machine carry on as usual. You can read your Mac's work and reply once your Mac is awake.
+- **The machine can't be reached.** After 10 seconds, the phone switches to your Mac and says "Can't reach your cloud desktop. Using your Mac for now." It checks for the machine every 30 seconds and switches back once it answers. Home waits for the machine unless you select **Run Home on your Mac**, and new tasks start on your Mac.
+
+A phone paired over **Tailscale** always connects to your Mac, so it reaches the machine's work only while your Mac is awake.
+
+### Choose where work runs
+
+A new task starts where your Mac would start it. To run it somewhere else, select the icon beside its title and pick a place under **Runs on**. Your pick applies to that task only. You can't pick a place the phone can't reach.
+
+To move a task, project, team or scheduled task, open it, select the same icon, pick the other place and select **Move**. Your Mac carries out the move, so it has to be awake. A git folder that has no place on your Mac yet goes where your Mac suggests.
+
+When Copus has changed a [copied folder](/working/ssh-machines#use-a-mac-folder-on-a-machine), **Runs on** also says how much is waiting to come back. Moving the work to your Mac brings the changes with it. To bring them back without moving the work, to settle files that changed on both sides, or to add a folder, use your Mac.
+
+When work on the machine needs something only your Mac has, the phone shows the same card as your Mac, with **Move to your Mac** or, on Home, **Start a task on your Mac**. See [Continue on your Mac when work needs it](/working/ssh-machines#continue-on-your-mac-when-work-needs-it).
+
+### Machines that don't run Copus
+
+The phone reaches any other SSH machine through your Mac. It lists the machine's work with the rest while it's connected to your Mac, with the machine's name beside the cloud icon if you have several machines. The work isn't listed while the phone is connected to a machine that runs Copus.
+
+While your Mac can't reach such a machine, or the machine [has to update Copus first](/working/ssh-machines#when-a-machine-has-to-update-first), the phone leaves its work out of the lists and says so, doesn't let you pick it for a new task, and keeps what you type in a chat there until you can send it. You update Copus on a machine only from your Mac.
+
+If no machine runs Copus and your Mac has been off for 10 seconds, a phone paired through **Copus relay** switches to a machine and shows only that machine's own work. The banner reads, for example, "Can't reach Work MacBook. Showing dev-box…". The phone switches back once your Mac answers.
 
 ## Get notifications on your phone
 
@@ -89,7 +112,7 @@ Every other notification stays in the bell on **Home**, where you see it when yo
 
 To cut a phone off, open **Settings** > **Remote access** on your Mac, select the **iPhone app** card, find the phone under **Paired phones**, and select **Revoke**. Copus removes the phone and refuses its next request, which closes the phone's connection. Revoking on one Mac cuts the phone off from that Mac only, and stops that Mac's notifications. The next time the phone connects to that Mac, it shows **Access was revoked from the Mac.**, and **Your Macs** shows that Mac as **Revoked**. You can pair the phone again with a new code.
 
-To unpair from the phone, open the app's menu, select the row at the bottom to open **Your Mac**, and select **Unpair** on the Mac's row. The phone forgets that Mac, and the Mac keeps the phone in its **Paired phones** list. Revoke the phone on that Mac as well. Until you do, the phone still receives that Mac's reminders and other notifications. An SSH machine's row has **Unpair** too, but your Mac hands the machine back the next time the phone connects to it. To stop using a machine, remove it on your Mac in **Settings** > **SSH machines**.
+To unpair from the phone, open the app's menu, select the row at the bottom to open **Your Mac**, and select **Unpair** on the Mac's row. The phone forgets that Mac, and the Mac keeps the phone in its **Paired phones** list. Revoke the phone on that Mac as well. Until you do, the phone still receives that Mac's reminders and other notifications. A Mac's SSH machines have no row of their own to unpair. To stop using a machine, remove it on your Mac in **Settings** > **SSH machines**.
 
 ## Fix a phone that can't connect
 
@@ -97,7 +120,7 @@ To unpair from the phone, open the app's menu, select the row at the bottom to o
 |---|---|
 | **Copus couldn't reach your Mac through the relay. Check that it's awake with Copus open.** | Wake your Mac, open Copus, and in the **iPhone app** card's panel in **Settings** > **Remote access**, check that **Allow iPhone access** is on and **Relay** reads **Connected**. |
 | The phone can't reach your Mac over Tailscale when you scan the code | Wake your Mac, open Copus, check that **Allow iPhone access** is on in the **iPhone app** card's panel, and check that Tailscale is running on both devices. |
-| **Can't reach your Mac. Trying again…**, or the same line with your Mac's name | The phone keeps trying on its own. Wake that Mac and open Copus. To use another paired Mac meanwhile, select **Switch** on it under **Your Macs**. |
+| **Can't reach your Mac. Trying again…**, or the same line with your Mac's name or your cloud desktop | The phone keeps trying on its own. Wake that Mac and open Copus. To use another paired Mac meanwhile, open the app's menu, select the row at the bottom, and select **Switch** on that Mac. |
 | **Pairing failed. Show a fresh code and try again.** | On your Mac, select **New code**, or **Show pairing code** if the code has expired, and scan again. |
 | **That code is not a Copus pairing code.** | Scan the code under **Pair a phone** in the **iPhone app** card's panel in **Settings** > **Remote access**. |
 | **Access was revoked from the Mac.** | Pair the phone again with a new code. |
@@ -115,10 +138,10 @@ If **Tailscale** reads **Not running**, **Published to your devices** reads **No
 - **Some steps happen only on your Mac.** Signing in to a website for a task, signing in to the AI provider a review waits on, adding a skill Copus built to your library, and reconnecting an integration need your Mac. The phone says so where the step comes up.
 - **Most notifications wait in the app.** The phone notifies you only of reminders, of the messages on Home that Copus notifies you about, of missed runs, and of what a run tells you because you asked it to. To be told of everything else as it happens, let your Mac notify you.
 - **Snooze is on the phone notification.** The bell on the phone's **Home** has no Snooze. Press and hold a reminder's notification to snooze it.
-- **Files you attach from your phone are copied to your Mac.** Copus keeps the copies in its data folder on your Mac. From the phone, you attach only files and photos that are on the phone, or a photo you take with its camera.
+- **Files you attach from your phone are copied to where the task runs.** Copus keeps the copies in its data folder on your Mac or on the SSH machine. From the phone, you attach only files and photos that are on the phone, or a photo you take with its camera.
 - **The pairing stays on one phone.** Copus keeps the pairing in your iPhone's keychain, and the pairing doesn't move to a new phone or an iCloud backup.
 - **A Mac connects one way at a time.** Each Mac uses **Copus relay** or **Tailscale**, never both at once. One phone can still reach one Mac through the relay and another over Tailscale.
-- **The phone shows one Mac at a time.** You see a Mac's tasks, projects, and Home only while that Mac is on screen. When the phone can't reach the Mac on screen, it keeps trying that Mac until you switch, unless that Mac handed it an [SSH machine](#work-on-an-ssh-machine).
+- **The phone shows one Mac at a time.** You see a Mac's tasks, projects, and Home only while that Mac is on screen. When the phone can't reach that Mac, or an [SSH machine](#work-on-an-ssh-machine) it handed the phone, it keeps trying until you switch.
 - **Each Mac pairs with its own code.** To add a Mac, scan the code on that Mac, even when another Mac on the same Copus account is already paired. The code carries that Mac's key, which is what keeps the relay from reading your messages.
 
 ## Related

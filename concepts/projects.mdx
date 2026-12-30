@@ -30,7 +30,11 @@ Copus takes the project's name and its description from the two questions it ask
     Your answer to **What are you working on?** becomes the project's name. Your answer to **What are you trying to get done?** becomes its description, which Copus reads at the start of every task in the project, so write it as a full brief on the work. Copus needs both answers. You can't change the name or the description afterwards.
   </Step>
   <Step title="Choose where it lives">
-    Under **Where should it live?**, pick **New folder** to let Copus manage the project folder, or **Existing folder** to point the project at a folder of your own. Conversations in the project can then read and edit the files in your folder. Copus keeps everything it creates in one subfolder inside your folder. Copus refuses your home folder, its own `CopusData` folder, and any folder inside `CopusData`. Once you add an [SSH machine](/working/ssh-machines), **Where does it run?** asks for **This Mac** or the machine. For a project on a machine, type the path of a folder there, such as `~/code/service`. Then select **Create**.
+    Under **Where should it live?**, pick **New folder** to let Copus manage the project folder, or **Existing folder** to point the project at a folder of your own. Conversations in the project can then read and edit the files in your folder. Copus keeps everything it creates in one subfolder inside your folder. Copus refuses your home folder, its own `CopusData` folder, and any folder inside `CopusData`.
+
+    Once you add an [SSH machine](/working/ssh-machines), such as a cloud desktop, choose where the project's tasks run under **Where does it run?**. For a project on a machine, the second choice reads **Folder from this Mac**. Copus [copies that folder to the machine](/working/ssh-machines#use-a-mac-folder-on-a-machine), and the project works in the copy.
+
+    Then select **Create**.
   </Step>
   <Step title="Start a task in it">
     On the project page, select **New task**, type what you need, and select **Send**. Copus opens the new task inside the project.
@@ -38,7 +42,7 @@ Copus takes the project's name and its description from the two questions it ask
 </Steps>
 
 <Note>
-  You can also move an existing task in later. Open the task, select **Task actions**, then **Add to project**. For a task already in a project, the item reads **Move to project**, and you select **Remove from project** underneath it to take the task back out. Copus disables both items while the task is running. A task joins only a project on the same machine as the task. To move a whole project to an SSH machine or back, select **Project actions**, then **Move to** and the machine's name. See [Move work to a machine and back](/working/ssh-machines#move-work-to-a-machine-and-back).
+  You can also move an existing task in later. Open the task, select **Task actions**, then **Add to project**. For a task already in a project, the item reads **Move to project**, and you select **Remove from project** underneath it to take the task back out. Copus disables both items while the task is running. A task joins only a project on the same machine as the task. To move a whole project to an SSH machine or back, select the laptop or cloud icon beside its name. See [Move work to a machine and back](/working/ssh-machines#move-work-to-a-machine-and-back).
 </Note>
 
 ## The context every task shares
@@ -73,7 +77,7 @@ Where those folders sit depends on the choice you made when you created the proj
 
 ### Add a folder to every conversation in a project
 
-Add a folder to the project when the project's work changes files outside it, such as a code repository. Select the folder name in the top bar, then **Add folder**, choose the folder, and confirm. Every conversation in the project can change files in that folder from its next message, including conversations you start later.
+Add a folder to the project when the project's work changes files outside it, such as a code repository. Select the folder name in the top bar, then **Add folder**, choose the folder, and confirm. Every conversation in the project can change files in that folder from its next message, including conversations you start later. For a project on an SSH machine, Copus asks whether to [copy the folder there](/working/ssh-machines#use-a-mac-folder-on-a-machine) or move the project to your Mac.
 
 In a conversation, the project's folder carries the label **From project** and has no **Remove**. To remove it, select the folder name in the top bar, then **Remove** next to the folder. The removal applies to every conversation in the project. A conversation you move out of the project loses the project's folders. [Add a folder Copus can change](/concepts/sessions-and-workspace#add-a-folder-copus-can-change) covers what Copus does in an added folder.
 

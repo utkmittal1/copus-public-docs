@@ -26,6 +26,8 @@ Select **New task** at the top of the sidebar, or press `⌘N` from anywhere, th
 
 Copus names the task for you. Copus uses your first message as the title straight away, shortened if the message is long. A moment later, Copus replaces that stand-in with a short title it writes from the same message. When you rename a task yourself, Copus keeps your title, because Copus replaces only the stand-in title. If Copus can't write a title, Copus keeps the stand-in title.
 
+A task runs on your Mac unless you add an [SSH machine](/working/ssh-machines), such as a cloud desktop, and choose to [run Copus there](/working/ssh-machines#run-copus-on-a-machine). To run one task somewhere else, select the place beside the **New task** title before you send your first message. A task in a project runs where the project runs.
+
 ## Choose which kind of task to start
 
 Most tasks are conversations. You ask, Copus works, and you read the result and ask for the next thing. The rest of this page describes conversations.
@@ -72,6 +74,8 @@ To add a folder:
 1. Select the plus button under the message box, then **Add folder**. The **Task actions** menu in the top bar has the same **Add folder** item.
 2. Choose the folder.
 3. Select **Allow** when Copus asks you to confirm.
+
+For a task on an SSH machine, Copus asks instead whether to copy the folder to the machine or move the task to your Mac. In a copy, Copus's changes stay on the machine until you bring them back. See [Use a Mac folder on a machine](/working/ssh-machines#use-a-mac-folder-on-a-machine).
 
 Select the folder icon in the message box to see the folders you added. Select a folder's name to open it in Finder. The list has two actions:
 
@@ -136,8 +140,8 @@ The **Tasks** page from **View all** splits your tasks into five tabs: **Tasks y
   <Step title="Move a task into a project">
     Select **Add to project** from the menu, then pick a project or select **Start a new project**. For a task already in a project, select **Move to project** to change it, or **Remove from project** to take it back out.
   </Step>
-  <Step title="Move a task to an SSH machine">
-    Once you add an [SSH machine](/working/ssh-machines), select **Move to** and the machine's name from the same menu to run the task there, with its conversation and files. A task in a project moves with its project.
+  <Step title="Move a task to an SSH machine or back">
+    Once you add an [SSH machine](/working/ssh-machines), a laptop or cloud icon beside the task's title shows where it runs. Select the icon, or **Move to…** in the same menu, to [move the task](/working/ssh-machines#move-work-to-a-machine-and-back) with its conversation and files. A task in a project moves with its project.
   </Step>
   <Step title="Delete a task">
     Select **Delete**, then confirm in the **Delete task?** dialog. Copus leaves the workspace folder on disk unless you tick **Also delete the folder from disk** first.
