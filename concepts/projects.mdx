@@ -38,7 +38,7 @@ Copus takes the project's name and its description from the two questions it ask
 </Steps>
 
 <Note>
-  You can also move an existing task in later. Open the task, select **Task actions**, then **Add to project**. For a task already in a project, the item reads **Move to project**, and you select **Remove from project** underneath it to take the task back out. Copus disables both items while the task is running. A task joins only a project on the same machine as the task. To move a whole project to an SSH machine or back, select **Project actions**, then **Move to** and the machine's name. See [Move work to a machine and back](/working/ssh-machines#move-work-to-a-machine-and-back).
+  You can also move an existing task in later. Open the task, select **Task actions**, then **Add to project**. For a task already in a project, the item reads **Move to project**, and you select **Remove from project** underneath it to take the task back out. Copus disables both items while the task is running. Copus also refuses the move while a command it started [outside the sandbox](/control/sandbox#commands-in-the-background) is still running, until the command ends or you select **Stop** on its card. A task joins only a project on the same machine as the task. To move a whole project to an SSH machine or back, select **Project actions**, then **Move to** and the machine's name. See [Move work to a machine and back](/working/ssh-machines#move-work-to-a-machine-and-back).
 </Note>
 
 ## The context every task shares
