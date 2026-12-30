@@ -52,6 +52,8 @@ Say you keep a list of changes you want in an app's code, and you want each one 
 
 The team lead owns the quality of what reaches you. It keeps the requirements true as the task moves, reads each teammate's work as you would, and sends back what falls short with what to change. A teammate can also ask for an independent review, which runs as a separate session that checks the work and reports back. You choose where reviews run under **Reviews run on** in the team's settings or, for a team on the default provider, under **Session review**. A review in the team starts without asking you, except in a chat you're in with the team while reviews follow Copus's own pick for **Session review** and land on the team's own provider. That chat asks you to pick the reviewer until you set **Reviews run on** or **Session review**. When the reviewer's provider can't run, such as while Copus is signed out of it, the review waits and Copus sends a **Review waiting** notification. When a reviewer fails, such as on a usage limit, Copus tells the teammate that asked which provider and model the review ran on and why it failed, and the teammate passes the reason on in its update.
 
+The lead can also message a teammate while it works, such as to correct its course. The teammate normally reads the message when its current step ends, takes it into account and carries on. When carrying on would waste work or cause harm, the lead can stop the teammate and everything it's running, so that it reads the message at once. **Updates** shows what the lead stopped and why.
+
 Decisions that matter stay with you. The requirements, every teammate and every change to one, each session in **Collaborate**, and each website, saved secret or command the team may use while you're away wait for you to approve them. When the lead needs a decision it can't make within the requirements, it asks you under **Needs you**.
 
 ## Start a team
@@ -79,6 +81,8 @@ To rename the team, select **Team actions** > **Rename team**.
 A teammate is a lasting role on the team, such as Writer or Developer, that does its work in sessions. Only the team lead proposes a teammate. You approve it under **Needs you**: select **Add to team** on a **New teammate** card, or **Approve** on a **Change to a teammate** card.
 
 Select a teammate's tile to open its page, then **Standing instructions and memory** to read what it follows and what it learned. You can edit the instructions and correct the memory there.
+
+A teammate can do other work while a long command outside the sandbox, such as an app's tests, runs [in the background](/control/sandbox#commands-in-the-background). When the teammate has nothing else to do, it waits for the result. While it waits, it still counts as working and keeps its place under **Sessions at once**. The team lead can stop the commands a teammate has running when they're no longer needed, and the teammate itself carries on. **Updates** shows which commands the lead stopped and why.
 
 A scheduled teammate runs on its schedule only while the team is in **Autonomous**. On its page, select **Run now** to start a run at once. A teammate has one run going at a time, so when a slot comes round while its last run is still going or waiting to try again, Copus skips the slot and says so under **Updates**. After four failed runs in a row, Copus stops the schedule, and the page shows **Start the schedule again**.
 
