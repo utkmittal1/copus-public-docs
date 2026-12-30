@@ -121,7 +121,7 @@ To use a folder that's already on the machine, select **Add folder on your cloud
 
 - **Files git ignores.**
 - **Installed packages and build caches**, such as `node_modules` and `.venv`, even when git doesn't ignore them. Copus installs the packages again on the machine when the work needs them.
-- **Files that may hold passwords**, such as `.env.local` or `credentials.json`. Copus names them before it copies the folder. To send them too, select **Copy them too**.
+- **Files that may hold passwords**, such as `credentials.json`. Copus names the ones git doesn't ignore before it copies the folder. To send those too, select **Copy them too**.
 
 Anything already committed goes with the project's history, including packages and password files. Copus names the committed files that may hold passwords. It removes any user name and password written into the web address of a git remote.
 
@@ -134,7 +134,7 @@ When a copied folder has changes to bring back, a count shows beside the cloud i
 
 Copus's commits come back with its files. If you've made commits of your own meanwhile, Copus's changes arrive uncommitted, and its commits go on a branch of their own. Copus never rewrites your commits.
 
-If you and Copus both changed the same file, nothing changes until you choose what to do. **Combine both** fits the two versions together and shows you the result before you save it. **Keep them apart** puts one version on its own branch and leaves your files alone. Pictures, other files that aren't text, and files that may hold passwords can only be kept apart.
+If you and Copus both changed the same file, nothing changes until you choose what to do. **Combine both** fits the two versions together and shows you the result before you save it. If you both changed the same lines, Copus combines them on the machine, so it first sends your edits to the folder there. **Keep them apart** puts one version on its own branch and leaves your files alone. Pictures, other files that aren't text, and files that may hold passwords can only be kept apart.
 
 Bringing changes back waits for replies working in the folder to finish. Your Mac has to be awake and connected to the machine. A worktree, such as an AI team's teammate may work in, comes back only once its changes are committed.
 
@@ -241,10 +241,10 @@ A restart stops the work on a machine. On the machine that runs Copus, Copus sta
 Copus keeps your sign-ins on the machine in an encrypted file. To start by itself, it has to open that file without your Mac, so it saves the key on the machine too, in `.copus-remote` in your home folder. The encrypted file holds the sign-ins of your integrations, such as Google and Slack, your Copus account sign-in, the secrets you made **Available on SSH machines**, and the key your phone uses to reach the machine.
 
 <Warning>
-  Anyone who can read the saved key could use it to open those sign-ins and secrets, and read your mail and Slack. That includes an administrator of the machine, anyone who gets into your account there, and anyone who gets a copy or a backup of its disk. If you don't want that risk, keep Copus on your Mac and move single tasks to the machine instead.
+  Anyone who can read the saved key could open that file, use the secrets in it, and read and make changes in your mail, Slack and other connected apps as you. That includes an administrator of the machine, anyone who gets into your account there, and anyone who gets a copy or a backup of its disk. If you don't want that risk, keep Copus on your Mac and move single tasks to the machine instead.
 </Warning>
 
-Only your own account on the machine can open the key's file, and Copus's sandbox keeps every task there away from it. Copus deletes the key when you choose **This Mac** under **Run Copus on**, and when you [remove the machine](#remove-a-machine).
+Only your own account on the machine can open the key's file, and Copus's sandbox keeps tasks there away from it. A command you approve to run [outside the sandbox](/control/sandbox#on-an-ssh-machine) has your account's full access, so it could read the key. Copus deletes the key when you choose **This Mac** under **Run Copus on**, and when you [remove the machine](#remove-a-machine). A backup of the disk made before then can still hold it.
 
 If the machine doesn't let your account start programs by itself, Copus saves no key. The machine's row then says "After a restart, Copus there waits for this Mac to connect."
 
@@ -278,7 +278,7 @@ If your Mac can't reach the machine, removing it can't stop Copus there. What ha
 
 **With a saved key**, as on the machine that runs Copus, Copus there starts again after every restart. It goes on reading your mail and running your scheduled tasks. Because Home also runs on your Mac again, both may act on the same email or task. Copus says so before you confirm. The machine's row in **Settings** > **SSH machines** then reads, for example, "Removing dev-box", while your Mac tries to connect every minute. As soon as it gets through, it deletes the key and stops Copus there for good.
 
-To end it sooner, delete the machine itself, such as in your cloud provider's console. This also deletes the work that runs there and any changes you haven't brought back. To keep them, wait until your Mac can reach the machine, add it again, and move the work to your Mac first. If you can't delete the machine, remove Copus's access in your Google and Slack accounts. Copus there can then no longer read them, and you have to connect them again on your Mac.
+To end it sooner, delete the machine itself, such as in your cloud provider's console. This also deletes the work that runs there and any changes you haven't brought back. To keep them, wait until your Mac can reach the machine, add it again, and move the work to your Mac first. If you can't delete the machine, remove Copus's access in your Google and Slack accounts. Copus on the machine keeps running and can still use your other connected apps until you remove its access to them too, but it can no longer read your mail and Slack. You then have to connect Google and Slack again on your Mac.
 
 Once you've deleted the machine, select **Stop trying** on its row. If the machine still exists, nothing stops Copus there after that.
 
